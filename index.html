@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBAYA · obaya.kr</title>
+<meta name="description" content="obaya.kr — 나만의 서재와 다양한 기록을 담을 공간을 준비하고 있습니다.">
+<meta name="theme-color" content="#090d16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OBAYA · obaya.kr">
+<meta property="og:description" content="나만의 서재와 다양한 기록을 담을 공간을 차곡차곡 만들고 있습니다. 곧 멋진 모습으로 찾아뵙겠습니다.">
+<meta property="og:url" content="https://obaya.kr">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%237c8cff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#090d16;
+    --bg-soft:#0d1220;
+    --line:rgba(255,255,255,.09);
+    --ink:#eef1f7;
+    --muted:#8d97ad;
+    --accent:#7c8cff;
+    --accent-2:#38d9c6;
+  }
+
+  *{box-sizing:border-box}
+  html,body{height:100%}
+
+  body{
+    margin:0;
+    min-height:100%;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:clamp(24px,5vw,64px);
+    position:relative;
+    overflow-x:hidden;
+  }
+
+  /* 은은한 글로우 배경 */
+  .glow{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    background:
+      radial-gradient(48rem 32rem at 18% 12%, rgba(124,140,255,.18), transparent 62%),
+      radial-gradient(42rem 30rem at 84% 82%, rgba(56,217,198,.11), transparent 64%),
+      radial-gradient(36rem 26rem at 62% 46%, rgba(150,120,255,.08), transparent 70%);
+    filter:blur(6px);
+    animation:breathe 14s ease-in-out infinite alternate;
+  }
+  @keyframes breathe{
+    from{opacity:.75; transform:scale(1)}
+    to{opacity:1; transform:scale(1.06)}
+  }
+
+  /* 미세한 그리드 + 노이즈 */
+  .grid{
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 45%, #000 0%, transparent 72%);
+    -webkit-mask-image:radial-gradient(circle at 50% 45%, #000 0%, transparent 72%);
+    opacity:.7;
+  }
+
+  main{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:720px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:clamp(20px,3.4vw,32px);
+  }
+
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:.55em;
+    padding:.62em 1.12em;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:rgba(255,255,255,.04);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    color:#c8d0e2;
+    font-size:clamp(.78rem,1.9vw,.88rem);
+    font-weight:500;
+    letter-spacing:.02em;
+    box-shadow:0 1px 0 rgba(255,255,255,.06) inset, 0 12px 32px -18px rgba(124,140,255,.6);
+  }
+  .dot{
+    width:.44em;height:.44em;border-radius:50%;
+    background:var(--accent-2);
+    box-shadow:0 0 0 0 rgba(56,217,198,.55);
+    animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(56,217,198,.5)}
+    70%{box-shadow:0 0 0 .55em rgba(56,217,198,0)}
+    100%{box-shadow:0 0 0 0 rgba(56,217,198,0)}
+  }
+
+  h1{
+    margin:0;
+    font-size:clamp(3.2rem,13vw,6.4rem);
+    line-height:.92;
+    font-weight:800;
+    letter-spacing:.22em;
+    /* letter-spacing 뒤쪽 여백 보정 */
+    text-indent:.22em;
+    background:linear-gradient(180deg,#ffffff 0%,#c9d3ee 58%,#8f9ec2 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 18px 44px rgba(124,140,255,.28));
+  }
+
+  .rule{
+    width:clamp(48px,12vw,84px);
+    height:1px;
+    border:0;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);
+  }
+
+  .subtitle{
+    margin:0;
+    font-size:clamp(.95rem,2.6vw,1.12rem);
+    font-weight:500;
+    color:#aeb8ce;
+    letter-spacing:.01em;
+    word-break:keep-all;
+  }
+  .subtitle .domain{
+    color:var(--ink);
+    font-weight:600;
+    letter-spacing:.04em;
+  }
+  .subtitle .sep{color:#4b5570;margin:0 .5em}
+
+  .body{
+    margin:0;
+    max-width:34rem;
+    font-size:clamp(.9rem,2.4vw,1rem);
+    line-height:1.85;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+
+  footer{
+    position:relative;
+    z-index:1;
+    margin-top:clamp(28px,6vw,56px);
+    padding-top:0;
+  }
+  .copy{
+    font-size:.78rem;
+    letter-spacing:.12em;
+    color:#5d6780;
+    text-transform:none;
+  }
+
+  /* 진입 애니메이션 */
+  .fade{opacity:0;transform:translateY(14px);animation:fadeUp .9s cubic-bezier(.22,.61,.36,1) forwards}
+  .d1{animation-delay:.05s}
+  .d2{animation-delay:.16s}
+  .d3{animation-delay:.3s}
+  .d4{animation-delay:.44s}
+  .d5{animation-delay:.58s}
+  @keyframes fadeUp{to{opacity:1;transform:none}}
+
+  @media (prefers-reduced-motion:reduce){
+    .glow,.dot{animation:none}
+    .fade{opacity:1;transform:none;animation:none}
+  }
+
+  @media (max-width:480px){
+    h1{letter-spacing:.18em;text-indent:.18em}
+    .rule{margin:2px 0}
+  }
+</style>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+
+  <main>
+    <span class="badge fade d1"><span class="dot" aria-hidden="true"></span>🚧 사이트 오픈 준비 중</span>
+
+    <h1 class="fade d2">OBAYA</h1>
+
+    <hr class="rule fade d3">
+
+    <p class="subtitle fade d3"><span class="domain">obaya.kr</span><span class="sep">·</span>새로운 공간을 준비하고 있어요</p>
+
+    <p class="body fade d4">나만의 서재와 다양한 기록을 담을 공간을 차곡차곡 만들고 있습니다. 곧 멋진 모습으로 찾아뵙겠습니다.</p>
+  </main>
+
+  <footer class="fade d5">
+    <div class="copy">© 2026 obaya.kr</div>
+  </footer>
+</body>
+</html>
