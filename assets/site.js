@@ -212,7 +212,7 @@
   function playDoorSound() {
     try {
       var sfx = new Audio(DOOR_SOUND);
-      sfx.volume = 0.28;
+      sfx.volume = 0.15;
       var pr = sfx.play();
       if (pr && typeof pr.catch === 'function') pr.catch(function () {});
     } catch (e) {}
