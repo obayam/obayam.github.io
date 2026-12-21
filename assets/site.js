@@ -186,7 +186,7 @@
   var brIssue = document.getElementById('brIssue');
 
   var TYPE_LABEL = { bug: '버그 신고', idea: '아이디어·제안', q: '질문' };
-  var MAIL_TO = 'rebirthosy@gmail.com';
+  var MAIL_TO = 'support@obaya.co.kr';
   var ISSUE_BASE = 'https://github.com/obayam/obayam.github.io/issues/new';
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -274,7 +274,7 @@
       e.preventDefault();
       return;
     }
-    setFormMsg('메일 앱이 열립니다. 메일 앱이 없다면 [내용 복사]를 눌러 rebirthosy@gmail.com으로 보내 주세요.', true);
+    setFormMsg('메일 앱이 열립니다. 메일 앱이 없다면 [내용 복사]를 눌러 support@obaya.co.kr로 보내 주세요.', true);
   });
 
   brIssue.addEventListener('click', function (e) {

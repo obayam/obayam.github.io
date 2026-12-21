@@ -127,12 +127,12 @@
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
               <h3>세트·시리즈 관리</h3>
-              <p>같은 시리즈는 한 묶음으로 정리됩니다. ≡ 손잡이로 순서를 끌어 옮기면 1, 2, 3… 권 번호가 바로 다시 매겨지고, 이미 가진 권은 건너뛰고 이어서 추가해요.</p>
+              <p>같은 시리즈는 한 묶음으로 정리됩니다. ≡ 손잡이로 순서를 끌어 옮기면 1, 2, 3… 권 번호가 바로 다시 매겨지고, 이미 가진 권은 건너뛰고 이어서 추가해요. 대표책 카드에서 바로 수정하고, 체크박스로 고른 권만 선택삭제하거나 세트 통째로 다른 세트에 합쳐요.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🛒</span>
               <h3>소장 · 위시 관리</h3>
-              <p>이북(E-Book) · PDF · 실물책 · 대여 · 구독으로 어디에 있는 책인지 나눠 담고, 플랫폼(리디북스, Vflat, 예스24, 카카오페이지, 네이버 시리즈, 교보문고, 알라딘, 밀리의서재…)도 표시해요. <span class="pill soon">🛒 위시 · 다음 업데이트</span></p>
+              <p>이북(E-Book) · PDF · 실물책 · 대여 · 구독 · 🛒 위시로 어디에 있는 책인지 나눠 담고, 플랫폼(리디북스, Vflat, 예스24, 카카오페이지, 네이버 시리즈, 교보문고, 알라딘, 밀리의서재…)도 표시해요. 아직 구매 전인 책은 🛒 위시에 미리 담아 두고, 사고 나면 소장 구분만 바꿔요.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">👑</span>
@@ -140,14 +140,19 @@
               <p>✓ 읽음을 누르면 완독, 다시 읽을 때마다 n회차가 쌓여요. 가장 많이 읽은 책에는 상단 왕관 배너와 표지 위 👑 왕관이 붙습니다.</p>
             </article>
             <article class="card">
+              <span class="card-ico" aria-hidden="true">🏆</span>
+              <h3>트로피 · 칭호 <span class="pill soon">예정</span></h3>
+              <p>등록 · 완독 · 다독 권수에 따라 단계별 트로피와 칭호를 모으는 기능을 준비하고 있어요. 책이 쌓이고 읽은 기록이 늘 때마다 새 트로피와 칭호가 하나씩 열려요.</p>
+            </article>
+            <article class="card">
               <span class="card-ico" aria-hidden="true">🎬</span>
               <h3>영화·드라마 표시</h3>
-              <p>내가 가진 책이 영화나 드라마가 되었다면? 표지 위에 🎬 아이콘을 띄워 흥미를 더해요. <span class="pill soon">다음 업데이트</span></p>
+              <p>내가 가진 책이 영화나 드라마가 되었다면? 책 수정이나 상세에서 영상화를 켜면 표지 위에 🎬 아이콘을 띄워 흥미를 더해요.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🔍</span>
               <h3>찾기 쉬운 검색 · 필터</h3>
-              <p>장르 · 형태 · 소장 · 플랫폼 · 상태를 칩으로 골라 좁히고, 제목 · 저자 · 출판사 · 메모에서 찾아요. 결과는 &lsquo;소설 · 120묶음 · 360권&rsquo;처럼 바로 요약돼요.</p>
+              <p>장르 · 형태 · 소장 · 플랫폼 · 상태를 칩으로 골라 좁히고, 제목 · 저자 · 출판사 · 메모에서 찾아요. 띄어 쓴 단어는 모두 포함(AND)해야 하고 01↔1은 같은 숫자로 봐요. 결과는 &lsquo;소설 · 120묶음 · 360권&rsquo;처럼 바로 요약돼요.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">✨</span>
@@ -353,7 +358,7 @@
             <ul>
               <li>책을 연 뒤 <b>✏️ 정보 수정</b>에서 <b>표지 검색</b> 또는 <b>표지 업로드</b>로 바꿔요.</li>
               <li>상세 창의 줄거리는 <b>더보기</b>로 끝까지 펼쳐 보고, 비어 있으면 <b>줄거리 다시 불러오기</b>로 다시 찾아와요.</li>
-              <li>세트는 시리즈 창의 <b>🎨 각 권 표지 자동 채우기</b>로 1권부터 차례로 표지와 빈 줄거리를 채워요.</li>
+              <li>세트는 시리즈 창의 <b>🎨 표지 &amp; 줄거리 일괄 가져오기</b>로 1권부터 차례로 표지와 줄거리를 채워요.</li>
               <li>표지를 누르면 <b>확대 팝업</b>(핀치 줌 · 드래그 · 더블탭)이 열려요.</li>
             </ul>
           </div>
@@ -440,7 +445,7 @@
           <ul>
             <li><b>장르</b> — 소설 · 인문/사회 · 경제/경영 · 자기계발 · 에세이 · IT/과학 · 코믹스 · 웹툰 · 웹소설 · 기타</li>
             <li><b>형태</b> — 단권 / 세트·시리즈</li>
-            <li><b>소장</b> — 이북(E-Book) · PDF · 실물책 · 대여 · 구독 (다음 업데이트에서 <b>🛒 위시</b> 추가)</li>
+            <li><b>소장</b> — 이북(E-Book) · PDF · 실물책 · 대여 · 구독 · 🛒 위시</li>
             <li><b>플랫폼</b> — 리디북스 · Vflat · 예스24 · 카카오페이지 · 네이버 시리즈 · 교보문고 · 알라딘 · 밀리의서재 · ＋ 편집</li>
             <li><b>상태</b> — 읽음 / 미완독</li>
             <li>여러 조건을 동시에 켤 수 있고, 접힌 필터 줄에는 <b>&lsquo;소설 · 120묶음 · 360권&rsquo;</b>처럼 지금 조건의 결과 요약이 보여요.</li>
@@ -451,7 +456,7 @@
             <li>제목 · 저자 · 출판사 · 메모 · 코멘트에서 찾아요.</li>
             <li>검색을 확정(Enter 또는 <b>검색</b> 버튼)하면 필터가 자동으로 접히고 결과가 크게 보여요.</li>
             <li>검색창 <b>✕</b>: 검색어가 있으면 한 번에 지우고, 이미 비어 있으면 한 번 더 눌러 검색창을 닫아요.</li>
-            <li><span class="pill soon">다음 업데이트</span> 띄어 쓴 단어를 <b>모두 포함(AND)</b>하는 검색과 <b>01 ↔ 1</b> 숫자 통일이 더해져요.</li>
+            <li>띄어 쓴 단어를 <b>모두 포함(AND)</b>하는 검색과 <b>01 ↔ 1</b> 숫자 통일이 적용돼요.</li>
           </ul>
           <figure style="margin:18px auto 0;max-width:280px">
             <div class="phone"><img src="assets/shots/filter.jpg" width="480" height="1039" loading="lazy" alt="폰 화면의 필터 요약 — 필터 줄에 묶음 수와 권수 합계가 표시돼 있다."></div>
@@ -512,14 +517,14 @@
             <li><b>📋 담기 → ≫ 이동 · ＋ 추가</b> — 다른 목록 · 상세 · 확대 팝업의 📋 버튼으로 책을 담아 두면 화면 아래 클립바에 개수가 보여요. 시리즈 창에서 <b>≫ 이동</b>으로 옮기거나 <b>＋ 추가</b>로 사본을 넣어요.</li>
             <li><b>＋ 추가(이어서 등록)</b> — 시리즈 창에서 열면 시리즈 이름이 자동으로 채워지고, 이미 있는 권수는 건너뛰고 다음 권부터 이어서 등록해요.</li>
             <li><b>🧩 정리</b> — 같은 시리즈의 중복 권수나 &lsquo;(4,5권)&rsquo;처럼 합본으로 들어온 통짜 세트를 찾아 <b>한 권으로 합치기</b> 또는 <b>N·M권으로 나누기</b>. 합치기 전에 DB를 자동으로 백업해요.</li>
-            <li><b>🎨 각 권 표지 자동 채우기 / 표지 &amp; 줄거리 일괄 가져오기</b> — 1권부터 차례로 그 권에 맞는 표지와 빈 줄거리를 찾아 채워요. 진행 표시와 <b>중단</b> 버튼이 있어요.</li>
+            <li><b>🎨 표지 &amp; 줄거리 일괄 가져오기</b> — 1권부터 차례로 그 권에 맞는 표지와 줄거리를 찾아 채워요. 진행 표시와 <b>중단</b> 버튼이 있어요.</li>
             <li><b>✏️ 정보 수정</b> — 제목 · 저자 · 출판사 · 장르 · 소장 · 플랫폼 · 시리즈 묶음 · 권수 · 별점 · 메모 · 인용구를 고쳐요. 제목에 &lsquo;3권&rsquo;이 들어 있으면 권수를 맞춰 주기도 해요.</li>
             <li><b>상세 · 수정 · 시리즈 창의 ✕</b>는 원래 보던 자리와 스크롤 위치를 그대로 돌려줘요. 상세 → 정보 수정 → ✕ 하면 상세로, 상세에서 ✕ 하면 시리즈로 돌아와요.</li>
-            <li><span class="pill soon">v0.98 예정</span> 대표책 카드에서 바로 수정 · 체크박스 선택 일괄 삭제 · 세트 통째로 다른 세트로 이동·합치기 · 🛒 위시</li>
+            <li><b>✏️ 대표책 수정 · ☑ 선택삭제 · 🔀 세트 통째 이동·합치기</b> — 시리즈 창의 대표책 카드에서 바로 수정하고, 체크박스로 고른 권을 한 번에 지우고, 세트 전체를 다른 세트로 옮기거나 합쳐요. 아직 구매 전인 책은 소장 구분 <b>🛒 위시</b>로 담아 둬요.</li>
           </ul>
           <figure style="margin:18px auto 0;max-width:280px">
             <div class="phone"><img src="assets/shots/coverfill.jpg" width="480" height="1039" loading="lazy" alt="시리즈 창에서 각 권 표지를 자동으로 채우는 진행 화면."></div>
-            <figcaption>🎨 각 권 표지 자동 채우기</figcaption>
+            <figcaption>🎨 표지 &amp; 줄거리 일괄 가져오기</figcaption>
           </figure>
         </div>
 
@@ -544,7 +549,7 @@
               <p>중국어 서재처럼 Google Books 결과가 부족할 때 무료 API 키를 넣으면 더 안정적으로 찾아요. 키는 내 기기 브라우저(localStorage)에만 저장돼요. 비워 두면 기본 검색만 써요.</p>
             </article>
           </div>
-          <p class="small-note"><span class="pill soon">v0.98 예정</span> 설정 창 우상단에 <b>✕</b> 닫기 버튼이 더해져요.</p>
+          <p class="small-note">설정 창 우상단의 <b>✕</b> 닫기 버튼으로도 닫을 수 있어요.</p>
         </div>
 
         <div class="manual-sec" id="sec-read">
@@ -554,7 +559,7 @@
             <li><b>👑 왕관</b> — 가장 많이 완독한 책에 상단 왕관 배너 <b>[n회차 읽음]</b>과 표지 위 <b>×n</b>이 붙고, 전체 1위 책 하나에 👑가 붙어요.</li>
             <li><b>★ 별점</b> — 5개 별, 반 별까지. 커버플로우 표지 위 오른쪽에 표시돼요.</li>
             <li><b>메모 · 인용구</b> — 책마다 나만의 메모와 인용구를 남겨요. 메모 내용은 검색에도 걸려요.</li>
-            <li><b>🎬 영화 · 드라마 표시</b> <span class="pill soon">v0.98 예정</span> — 책 수정/상세에서 영화화 체크를 하면 커버플로우 표지 상단 중앙에 🎬 영화/드라마 아이콘이 표시되고, 모든 보기에서 배지 모양과 크기가 통일돼요.</li>
+            <li><b>🎬 영화 · 드라마 표시</b> — 책 수정/상세에서 영상화를 켜면 커버플로우 표지 상단 중앙에 🎬 영화/드라마 아이콘이 표시되고, 모든 보기에서 배지 모양과 크기가 통일돼요.</li>
           </ul>
         </div>
 
@@ -568,7 +573,7 @@
             <li><b>인터넷이 없을 때</b> — 이미 저장된 서재는 열리지만, 새 책 검색 · 표지 · 줄거리 조회는 인터넷이 필요해요.</li>
           </ul>
           <div class="callout">
-            <b>다음 업데이트(v0.98) 미리 보기</b> — 리디북스 기본 선택 제거 · 비도서 검색 차단 · 표지 16장 이상일 때 제목 잘림 수정 · 검색 AND &amp; 01↔1 · 표지 캐시 새로고침 · 대표책 직접 수정 · 설정 ✕ · 세트 선택 삭제 · 🎬 영화/드라마 아이콘 · 커버플로우 세트 빠른 버튼 · &lsquo;이북&rsquo; → &lsquo;E-Book&rsquo; · 세트 통째 이동 · 🛒 위시.
+            <b>최신 업데이트(v0.98)에서 더해진 것</b> — 리디북스 기본 선택 제거 · 비도서 검색 차단 · 표지 16장 이상일 때 제목 잘림 수정 · 검색 AND &amp; 01↔1 · 표지 캐시 새로고침 · 대표책 직접 수정 · 설정 ✕ · 세트 선택 삭제 · 🎬 영화/드라마 아이콘 · 커버플로우 세트 빠른 버튼 · &lsquo;이북&rsquo; → &lsquo;E-Book&rsquo; · 세트 통째 이동 · 표지 &amp; 줄거리 일괄 가져오기 · 🛒 위시.
           </div>
         </div>
       </div>
@@ -670,7 +675,7 @@
         </div>
 
         <div class="callout cyan" style="margin-bottom:24px">
-          이 페이지는 서버가 없는 <b>정적 페이지</b>예요. 적은 내용이 자동으로 전송되지는 않고, 위 버튼을 눌렀을 때 <b>메일 앱이 열리거나</b> 내용이 <b>클립보드에 복사</b>되거나 <b>GitHub 새 이슈 창</b>이 열립니다. 메일 없이 보내려면 복사한 내용을 <a href="mailto:rebirthosy@gmail.com" style="color:var(--link);font-weight:700">rebirthosy@gmail.com</a>으로 보내 주세요.
+          이 페이지는 서버가 없는 <b>정적 페이지</b>예요. 적은 내용이 자동으로 전송되지는 않고, 위 버튼을 눌렀을 때 <b>메일 앱이 열리거나</b> 내용이 <b>클립보드에 복사</b>되거나 <b>GitHub 새 이슈 창</b>이 열립니다. 메일 없이 보내려면 복사한 내용을 <a href="mailto:support@obaya.co.kr" style="color:var(--link);font-weight:700">support@obaya.co.kr</a>로 보내 주세요.
         </div>
 
         <div class="br-grid">
@@ -706,11 +711,11 @@
 
             <p class="form-msg" id="brMsg" role="status" aria-live="polite"></p>
             <div class="actions">
-              <a class="btn primary" id="brSend" href="mailto:rebirthosy@gmail.com">✉️ 메일로 보내기</a>
+              <a class="btn primary" id="brSend" href="mailto:support@obaya.co.kr">✉️ 메일로 보내기</a>
               <button class="btn" id="brCopy" type="button">📋 내용 복사</button>
               <a class="btn" id="brIssue" href="https://github.com/obayam/obayam.github.io/issues/new" target="_blank" rel="noopener">🐙 GitHub 이슈로 열기</a>
             </div>
-            <p class="small-note">메일 주소: <a href="mailto:rebirthosy@gmail.com" style="color:var(--link)">rebirthosy@gmail.com</a> · GitHub: <a href="https://github.com/obayam/obayam.github.io/issues" target="_blank" rel="noopener" style="color:var(--link)">obayam/obayam.github.io/issues</a></p>
+            <p class="small-note">메일 주소: <a href="mailto:support@obaya.co.kr" style="color:var(--link)">support@obaya.co.kr</a> · GitHub: <a href="https://github.com/obayam/obayam.github.io/issues" target="_blank" rel="noopener" style="color:var(--link)">obayam/obayam.github.io/issues</a></p>
           </div>
 
           <aside class="preview-box" aria-label="보낼 내용 미리보기">
