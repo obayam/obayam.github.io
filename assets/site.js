@@ -4,13 +4,16 @@
 (function () {
   'use strict';
 
-  var ROUTES = ['about', 'tutorial', 'manual', 'qna', 'bug'];
+  /* 'devnote'(개발자 노트)는 내부 아카이브 — 추후 일반 공개할 때 이 라우트만 별도 잠금 예정.
+     ([data-internal="true"] 가 붙은 탭·섹션만 잠그면 된다.) */
+  var ROUTES = ['about', 'tutorial', 'manual', 'qna', 'bug', 'devnote'];
   var TITLES = {
     about: '어플소개',
     tutorial: '튜토리얼',
     manual: '매뉴얼',
     qna: 'QnA',
-    bug: '버그리포트'
+    bug: '버그리포트',
+    devnote: '개발자 노트'
   };
   var COVER_TITLE = 'OBAYA · obaya.co.kr';
   var SECRET_CLICKS = 21;
@@ -51,6 +54,15 @@
       if (t.getAttribute('data-route') === route) t.setAttribute('aria-current', 'page');
       else t.removeAttribute('aria-current');
     });
+    /* 폰처럼 탭 줄이 가로 스크롤되는 화면에서도 지금 페이지 탭이 보이게 (탭 줄만 움직임) */
+    var tabsEl = document.querySelector('.tabs');
+    var curTab = tabsEl && tabsEl.querySelector('.tab[data-route="' + route + '"]');
+    if (tabsEl && curTab) {
+      var tr = tabsEl.getBoundingClientRect();
+      var cr = curTab.getBoundingClientRect();
+      if (cr.left < tr.left + 4) tabsEl.scrollLeft += cr.left - tr.left - 4;
+      else if (cr.right > tr.right - 4) tabsEl.scrollLeft += cr.right - tr.right + 4;
+    }
     document.title = TITLES[route] + ' · OBAYA My Library';
     if (!opts.noScroll) window.scrollTo(0, 0);
     if (opts.focus) {
@@ -118,7 +130,7 @@
   });
 
   /* ------------------------------------------------------------------
-     라우팅 (#/about #/tutorial #/manual #/qna #/bug)
+     라우팅 (#/about #/tutorial #/manual #/qna #/bug #/devnote)
      ------------------------------------------------------------------ */
   function handleHash() {
     var route = parseRoute();
