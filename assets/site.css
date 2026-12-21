@@ -19,7 +19,8 @@ body {
 }
 body.locked { overflow: hidden; height: 100vh; }
 [hidden] { display: none !important; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
+html, body { overflow-x: clip; }
 
 /* ==========================================================================
    1) 첫 화면 — '공사중' (기존 화면 보존)
@@ -624,6 +625,7 @@ figcaption {
   margin-bottom: 18px;
   box-shadow: 0 24px 48px -38px rgba(0, 0, 0, .9);
 }
+.step > * { min-width: 0; }
 .step.wide { grid-template-columns: 78px minmax(0, 1fr) minmax(280px, 46%); }
 .step-num {
   font-family: var(--serif);
@@ -655,7 +657,7 @@ figcaption {
   box-shadow: var(--shadow);
   line-height: 0;
 }
-.phone img { display: block; width: 100%; border-radius: 24px; }
+.phone img { display: block; width: 100%; height: auto; border-radius: 24px; }
 .step.wide .photo-frame { border-radius: 18px; }
 @media (max-width: 960px) {
   .step, .step.wide { grid-template-columns: 58px minmax(0, 1fr); }
@@ -816,6 +818,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
 }
 .contact-line { margin-top: 14px; color: var(--dim); font-size: .95rem; line-height: 1.75; word-break: keep-all; }
 .contact-line a { color: var(--link); font-weight: 700; }
+.contact-line a, .small-note a, .qa-body a, .manual-sec a, .step-body a, .callout a { overflow-wrap: anywhere; }
 .small-note { color: var(--dim); font-size: .92rem; line-height: 1.75; margin: .8em 0 0; word-break: keep-all; }
 
 /* Footer */
