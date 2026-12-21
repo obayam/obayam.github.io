@@ -211,7 +211,9 @@
   /* 마지막 A2 탭의 클릭 핸들러(사용자 제스처) 안에서 바로 호출 → 자동재생 차단을 피한다 */
   function playDoorSound() {
     try {
-      var pr = new Audio(DOOR_SOUND).play();
+      var sfx = new Audio(DOOR_SOUND);
+      sfx.volume = 0.28;
+      var pr = sfx.play();
       if (pr && typeof pr.catch === 'function') pr.catch(function () {});
     } catch (e) {}
   }
