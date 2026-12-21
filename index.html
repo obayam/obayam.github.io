@@ -19,8 +19,10 @@
 <body class="locked">
 
 <!-- =====================================================================
-     첫 화면 — 기존 '공사중' 화면 (그대로 유지)
-     가운데 구분선(#secretTrigger .rule)을 21번 누르면 동굴 문이 열린다.
+     첫 화면 — '공사중' 화면 (겉모습은 그대로)
+     비밀의 문: OBAYA의 첫 번째 A = 한국시간(Asia/Seoul) 이번 달 횟수,
+                 두 번째 A = 한국시간 오늘 날짜 횟수만큼 차례로 누르면 동굴 문이 열린다.
+     (월 → 일 순서 고정 · 순서가 어긋나거나 다른 곳을 누르면 조용히 처음부터)
      ===================================================================== -->
 <div id="cover" role="main">
   <div class="glow" aria-hidden="true"></div>
@@ -31,7 +33,7 @@
 
     <h1 class="fade d2">OBAYA</h1>
 
-    <button id="secretTrigger" class="fade d3" type="button" aria-label="obaya.co.kr 구분선"><span class="rule"></span></button>
+    <hr class="rule fade d3" aria-hidden="true">
 
     <p class="subtitle fade d3"><span class="domain">obaya.co.kr</span><span class="sep">·</span>새로운 공간을 준비하고 있어요</p>
 
@@ -736,8 +738,7 @@
           <h1 id="title-devnote">만들어 온 기록을, <em>차곡차곡.</em></h1>
           <p class="lead">버전별 변화 기록과, 덜어냈거나 보류한 기능들을 모아 두는 내부 아카이브예요. 나중에 일반 공개할 때는 이 페이지만 따로 잠글 예정입니다.</p>
           <div class="dn-meta">
-            <span class="pill gold">최신 배포 v0.98</span>
-            <span class="pill soon">🚧 v0.99 작업 중</span>
+            <span class="pill gold">최신 배포 v0.99</span>
             <span class="pill cyan">기록 기준 2026-12-22</span>
           </div>
         </div>
@@ -747,7 +748,7 @@
           <button type="button" data-scroll="dn-held">💡 보류 · 아이디어</button>
           <button type="button" data-scroll="dn-timeline">🕰️ 최신 버전 타임라인</button>
           <button type="button" data-scroll="dn-early">🗂️ 초기 버전 (v1 ~ v21)</button>
-          <button type="button" data-scroll="dn-wip">🚧 진행 중</button>
+          <button type="button" data-scroll="dn-wip">🧭 다음 버전</button>
         </nav>
 
         <!-- ---------- 1) 제거 · 변경된 기능 아카이브 ---------- -->
@@ -784,7 +785,7 @@
               <div class="dn-tags"><span class="pill cyan">변경</span><span class="pill">v20 · v21</span></div>
               <h3>표지 위 👑 왕관 → 작은 <code>×n</code>만</h3>
               <p>2회차 이상 모든 책에 금색 왕관이 붙어 표지 제목을 가려서, 왕관은 전체 다독 1위 배너 한 곳에만 남기고 표지는 어두운 <code>×n</code>만. 상단 배너도 <code>3회차</code> + <code>읽음</code>을 <code>[n회차 읽음]</code> 한 배지로 합쳤어요.</p>
-              <p class="dn-hook"><b>포인트</b> — <code>readBadge(n, isCrown)</code> · <code>crownBook()</code>. (v0.99에서 <code>×n</code> 좌상단 · <code>🎬</code> 중앙 · <code>★</code> 우상단 한 줄 정렬 작업 중)</p>
+              <p class="dn-hook"><b>포인트</b> — <code>readBadge(n, isCrown)</code> · <code>crownBook()</code>. (v0.99에서 <code>×n</code> 좌상단 · <code>🎬</code> 중앙 · <code>★</code> 우상단 한 줄 정렬 완료)</p>
             </article>
             <article class="card dn-arch">
               <div class="dn-tags"><span class="pill cyan">변경</span><span class="pill">v0.91</span></div>
@@ -859,10 +860,10 @@
         <div class="dn-sec" id="dn-held">
           <span class="kicker">HELD · IDEAS</span>
           <h2>💡 보류 · 아이디어 창고 <span class="pill soon">아직 구현 전</span></h2>
-          <p class="dn-intro">바로 하지 않았거나 “나중에”로 남겨 둔 것들입니다. 결정만 되면 다시 꺼내 시작할 수 있는 후보들이에요.</p>
+          <p class="dn-intro">바로 하지 않았거나 “나중에”로 남겨 둔 것들입니다. 결정만 되면 다시 꺼내 시작할 수 있는 후보들이에요. (🏆 트로피는 v0.99에서 임시로 먼저 들어갔고, 문구 · 칭호는 정식으로 다듬을 예정입니다.)</p>
           <div class="dn-arch-grid">
             <article class="card dn-arch">
-              <div class="dn-tags"><span class="pill soon">v0.99 작업 중</span><span class="pill gold">코드 플래그</span></div>
+              <div class="dn-tags"><span class="pill gold">v0.99 임시 배포</span><span class="pill soon">정식 다듬기 전</span><span class="pill gold">코드 플래그</span></div>
               <h3>🏆 트로피 · 명예의 전당 — <code>TROPHY_ENABLED</code></h3>
               <p>등록 권수 · 완독 권수 · 다독 회차 · 시리즈 완성 · 영상화 작품 · 위시/메모 등 단계별 트로피와 칭호. 상단 <code>🏆 명예의 전당</code>에서 획득/미획득을 <b>전체 · 획득순 · 진행률순 · 분야별</b>로 정렬해 보여 줘요(임시 문구 — 추후 다듬기).</p>
               <p class="dn-hook"><b>바뀐 점</b> — 원래 <code>⚙️ 설정</code>에 On/Off 토글을 둘 구상이었는데, <code>const TROPHY_ENABLED = true;</code> <b>코드 레벨 플래그</b> 하나로 정리했어요. 정식 출시 기본 항상 ON이라 설정 UI에 토글은 노출하지 않아요.</p>
@@ -926,10 +927,21 @@
         <div class="dn-sec" id="dn-timeline">
           <span class="kicker">VERSION TIMELINE · LATEST</span>
           <h2>🕰️ 버전별 업데이트 타임라인 <span class="pill gold">최신순</span></h2>
-          <p class="dn-intro">2026-12-19 ~ 22에 걸친 v0.98 ~ v0.9 흐름입니다. v21 ~ v1 초기 기록은 아래 <b>🗂️ 초기 버전</b> 아코디언에 접어 두었어요.</p>
+          <p class="dn-intro">2026-12-19 ~ 22에 걸친 v0.99 ~ v0.9 흐름입니다. v21 ~ v1 초기 기록은 아래 <b>🗂️ 초기 버전</b> 아코디언에 접어 두었어요.</p>
           <div class="dn-timeline">
             <article class="dn-ver">
-              <div class="dn-ver-head"><span class="dn-ver-badge">v0.98</span><span class="dn-ver-date">2026-12-22</span><span class="pill gold">최신 배포</span></div>
+              <div class="dn-ver-head"><span class="dn-ver-badge">v0.99</span><span class="dn-ver-date">2026-12-22</span><span class="pill gold">최신 배포</span></div>
+              <h3>커버플로우 배지 한 줄 정렬(×N · 🎬 · ★) · 📚 시리즈 N권 복원 · 이미지 업로드 192KB 한도 수정 · 🏆 트로피 · 명예의 전당(임시)</h3>
+              <ul>
+                <li><b>커버플로우 표지 배지</b> — 표지 상단 한 줄에 <b>좌 <code>×N</code> · 중앙 <code>🎬</code> · 우 <code>★</code></b>를 같은 규격으로 정렬하고, 하단 중앙에 <b><code>📚 시리즈 N권</code></b> 알약을 복원(폰 · 태블릿 동일, 4개국어).</li>
+                <li><code>🎬</code>이 어두운 배지 위에서 묻히던 문제를 금빛 바탕 배지로 해결 — 시리즈 대표권 또는 멤버 중 한 권이라도 영상화면 표시.</li>
+                <li><b>이미지 업로드 192KB 한도 수정</b> — <code>resizeImageFile</code>이 품질(0.78→0.48)과 폭(720→480)을 단계적으로 줄여 요청 한도 안에 들게 하고, 표지 파일은 고유 이름(<code>&lt;id&gt;-&lt;ms&gt;.jpg</code>)으로 저장해 다른 책과 공유하던 파일을 지키도록 수정.</li>
+                <li><b>🏆 트로피 · 명예의 전당(임시)</b> — <code>TROPHY_ENABLED</code> 코드 플래그 하나로 켜고 끄며, 상단 <code>🏆 명예의 전당</code>에서 <b>전체 · 획득순 · 진행률순 · 분야별</b>로 정렬해 보여 줘요(문구 · 아이콘은 임시안).</li>
+                <li>실 DB 1,367권 · 스키마 변경 없음.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v0.98</span><span class="dn-ver-date">2026-12-22</span></div>
               <h3>영상화 🎬 · 위시 · E-Book · 세트 선택삭제 · 표지 &amp; 줄거리 일괄 가져오기 — 16항목</h3>
               <ul>
                 <li><b>🎬 영화/드라마화</b>(<code>screen_adapt</code> 컬럼) — 편집 폼 세그 · 상세 토글, 모든 보기 배지 통일.</li>
@@ -1094,11 +1106,11 @@
           </div>
         </div>
 
-        <!-- ---------- 5) 진행 중 안내 ---------- -->
+        <!-- ---------- 5) 다음 버전 안내 ---------- -->
         <div class="dn-sec" id="dn-wip">
           <div class="callout cyan dn-wip">
-            <span class="pill soon">🚧 v0.99 작업 중</span>
-            <span>다음 버전(<b>v0.99</b>)을 다듬고 있어요 — 완료 · 배포되면 위 타임라인에 기록합니다.</span>
+            <span class="pill gold">✅ 최신 배포 v0.99</span>
+            <span>v0.99 배포를 마쳤어요 — 바뀐 내용은 위 타임라인의 <b>v0.99</b> 카드에 정리했습니다. 다음 버전은 트로피 · 명예의 전당의 문구와 칭호를 정식으로 다듬는 것부터 이어갑니다.</span>
           </div>
         </div>
       </div>

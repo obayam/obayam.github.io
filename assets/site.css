@@ -1,7 +1,8 @@
 /* ==========================================================================
    obaya.co.kr — OBAYA · My Library(마이라이브러리) 비공개 미리보기
    - #cover : 기존 '공사중' 첫 화면 (원형 그대로 보존)
-   - #app   : 비밀의 문(21탭)을 연 뒤 보이는 본 홈페이지 (5개 페이지)
+   - 비밀의 문 : OBAYA의 두 A 글자(첫 A = KST 이번 달, 두 번째 A = KST 오늘 날짜)
+   - #app   : 비밀의 문을 통과한 뒤 보이는 본 홈페이지 (6개 페이지)
    ========================================================================== */
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -121,29 +122,15 @@ html, body { overflow-x: clip; }
   background-clip: text;
   color: transparent;
   filter: drop-shadow(0 18px 44px rgba(124, 140, 255, .28));
-}
-/* 비밀의 문 트리거: 기존 가운데 구분선(.rule)이 그대로 보이는 투명 버튼.
-   56px 높이의 누르기 쉬운 영역을 주되, 음수 여백으로 원래 레이아웃 자리를 유지한다. */
-#secretTrigger {
-  appearance: none;
-  -webkit-appearance: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: clamp(140px, 36vw, 220px);
-  height: 56px;
-  margin: calc((56px - 1px) / -2) 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
+  /* 비밀의 문: OBAYA는 텍스트 그대로(커닝·그라디언트 보존). 두 A 글자는 site.js가
+     글자 좌표로 판별한다. 커서·선택·하이라이트는 기존과 다르게 보이지 않는다. */
   cursor: default;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   user-select: none;
   -webkit-user-select: none;
-  outline: none;
 }
-#secretTrigger .rule {
+#cover .rule {
   width: clamp(48px, 12vw, 84px);
   height: 1px;
   border: 0;
@@ -151,7 +138,6 @@ html, body { overflow-x: clip; }
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .4), transparent);
   pointer-events: none;
 }
-#secretTrigger:focus-visible .rule { background: linear-gradient(90deg, transparent, #9fb0ff, transparent); }
 #cover .subtitle {
   margin: 0;
   font-size: clamp(1rem, 2.6vw, 1.18rem);
@@ -951,8 +937,6 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
 }
 @media (max-width: 480px) {
   #cover h1 { letter-spacing: .18em; text-indent: .18em; }
-  #cover .rule { margin: 2px 0; }
-  #secretTrigger .rule { margin: 0; }
   .header-note { display: none; }
   .brand-text b { font-size: 1.2rem; }
   .brand-text small { font-size: .74rem; }
