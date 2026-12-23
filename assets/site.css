@@ -156,6 +156,12 @@ html, body { overflow-x: clip; }
   color: #8d97ad;
   word-break: keep-all;
 }
+/* 좁은 세로 화면: 두 문장이 지금처럼 자연스럽게 흐르도록 그대로 둔다.
+   넓은 화면(태블릿 가로·데스크톱): 문장마다 한 줄씩 끊어서 보여 준다. */
+@media (min-width: 640px) {
+  #cover .body { max-width: 100%; }
+  #cover .body .line { display: block; }
+}
 #cover footer {
   position: relative;
   z-index: 1;
