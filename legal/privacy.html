@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ko" data-doc="privacy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 · My Library for Book</title>
+<meta name="description" content="My Library for Book(개인 서재 관리 앱) 개인정보처리방침 — 서재 데이터는 이용자 기기 안에만 저장되며, 운영자는 개인정보를 수집하지 않습니다.">
+<meta name="theme-color" content="#070b13">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://obaya.co.kr/legal/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://obaya.co.kr/legal/privacy.html#ko">
+<link rel="alternate" hreflang="en" href="https://obaya.co.kr/legal/privacy.html#en">
+<link rel="alternate" hreflang="ja" href="https://obaya.co.kr/legal/privacy.html#ja">
+<link rel="alternate" hreflang="zh-Hans" href="https://obaya.co.kr/legal/privacy.html#zh">
+<link rel="alternate" hreflang="x-default" href="https://obaya.co.kr/legal/privacy.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%237c8cff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* ==========================================================================
+   My Library for Book — Legal pages (privacy.html / terms.html)
+   Dark library tone matching obaya.co.kr · Pretendard · 4 languages (ko/en/ja/zh)
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:root {
+  --bg: #070b13;
+  --panel: rgba(255, 255, 255, .035);
+  --line: rgba(255, 255, 255, .09);
+  --line-soft: rgba(255, 255, 255, .07);
+  --text: #eef1f7;
+  --body: #c9d1e3;
+  --muted: #8d97ad;
+  --faint: #7f8aa3;
+  --accent: #7c8cff;
+  --accent-soft: #9aa7ff;
+  --teal: #38d9c6;
+  --warn: #ffb86b;
+  --maxw: 880px;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic",
+    "Malgun Gothic", "Noto Sans JP", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(17px, 0.45vw + 15.2px, 20px);
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+html[lang="ko"] .doc-body { word-break: keep-all; }
+html[lang="ko"] h1, html[lang="ko"] h2 { word-break: keep-all; }
+html[lang="ja"] .doc-body { line-break: strict; overflow-wrap: anywhere; }
+html[lang="zh"] .doc-body { overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+a { color: var(--accent-soft); text-decoration: underline; text-decoration-color: rgba(124, 140, 255, .42); text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover { color: #c7ceff; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 8px; }
+img, svg { max-width: 100%; }
+
+/* ---------- background ---------- */
+.bg {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(46rem 30rem at 12% 4%, rgba(124, 140, 255, .16), transparent 62%),
+    radial-gradient(40rem 28rem at 90% 92%, rgba(56, 217, 198, .09), transparent 64%),
+    linear-gradient(180deg, #070b13 0%, #080c15 100%);
+}
+.bg::after {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, .028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, .028) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at 50% 16%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at 50% 16%, #000 0%, transparent 72%);
+}
+
+/* ---------- top bar ---------- */
+.bar {
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(7, 11, 19, .8);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom: 1px solid var(--line);
+}
+.bar-in {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 10px clamp(14px, 4vw, 28px);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px 18px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .55em; min-height: 40px;
+  text-decoration: none; color: var(--text); font-weight: 800;
+  letter-spacing: .14em; font-size: .88rem;
+}
+.brand .logo { width: 22px; height: 22px; flex: none; }
+.brand .sub { font-weight: 500; letter-spacing: .01em; color: var(--muted); font-size: .8rem; }
+.switch { display: flex; gap: 6px; flex-wrap: wrap; }
+.sw {
+  display: inline-flex; align-items: center; min-height: 40px;
+  padding: .3em .9em; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  text-decoration: none; color: #aeb8ce;
+  font-size: .84rem; font-weight: 600; letter-spacing: .01em; white-space: nowrap;
+}
+.sw:hover { color: #fff; border-color: rgba(255, 255, 255, .22); }
+.sw.on {
+  color: #0b1020;
+  background: linear-gradient(180deg, #b8c1ff, #7c8cff);
+  border-color: transparent;
+  box-shadow: 0 10px 22px -14px rgba(124, 140, 255, .9);
+}
+
+/* ---------- draft notice (remove for launch) ---------- */
+.draft { background: rgba(255, 184, 107, .08); border-bottom: 1px solid rgba(255, 184, 107, .22); color: #efd3ac; }
+.draft-in {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 9px clamp(14px, 4vw, 28px);
+  display: flex; flex-wrap: wrap; gap: .35em .7em; align-items: baseline;
+  font-size: .86rem; line-height: 1.6;
+}
+.draft-tag {
+  flex: none; font-weight: 700; letter-spacing: .08em; font-size: .76rem;
+  color: var(--warn); border: 1px solid rgba(255, 184, 107, .45);
+  border-radius: 6px; padding: 0 .5em;
+}
+
+/* ---------- layout ---------- */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 4vw, 28px) 40px; }
+.tabs-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: clamp(18px, 3.4vw, 30px) 0 14px; }
+.tabs {
+  display: inline-flex; gap: 4px; padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid var(--line);
+  max-width: 100%; flex-wrap: wrap;
+}
+.tab {
+  appearance: none; -webkit-appearance: none;
+  border: 0; background: transparent; color: #aeb8ce;
+  font: inherit; font-size: .92rem; font-weight: 650; letter-spacing: .01em;
+  min-height: 44px; padding: .35em 1.05em; border-radius: 999px; cursor: pointer;
+  white-space: nowrap;
+}
+.tab:hover { color: #fff; }
+.tab[aria-selected="true"] {
+  color: #fff;
+  background: linear-gradient(180deg, #2c3559, #1b223c);
+  box-shadow: inset 0 0 0 1px rgba(124, 140, 255, .5), 0 8px 20px -14px rgba(124, 140, 255, .8);
+}
+
+/* ---------- document head card ---------- */
+.doc { margin-top: 4px; }
+.dochead {
+  padding: clamp(20px, 4vw, 38px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .022));
+  box-shadow: 0 30px 80px -50px rgba(0, 0, 0, .9);
+}
+.kicker {
+  display: inline-flex; align-items: center; gap: .6em;
+  font-size: .76rem; font-weight: 700; letter-spacing: .2em; color: var(--teal);
+}
+.kicker::before { content: ""; width: 18px; height: 1px; background: currentColor; opacity: .8; }
+h1 {
+  margin: .2em 0 .1em;
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  line-height: 1.22; font-weight: 800; letter-spacing: -.01em;
+  background: linear-gradient(180deg, #ffffff 0%, #c9d3ee 70%, #9aa8cb 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+html[lang="ko"] h1 { letter-spacing: -.03em; }
+.meta { margin: .45em 0 0; color: var(--muted); font-size: .92rem; }
+.facts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px 24px; margin: 1.15em 0 0; padding: 1.05em 0 0;
+  border-top: 1px solid var(--line-soft);
+}
+.facts div { min-width: 0; }
+.facts dt { font-size: .76rem; letter-spacing: .06em; color: var(--faint); font-weight: 650; }
+.facts dd { margin: .08em 0 0; font-size: .94rem; color: #d7ddeb; overflow-wrap: anywhere; }
+
+/* ---------- document body card ---------- */
+.doc-body {
+  margin-top: clamp(14px, 2.4vw, 22px);
+  padding: clamp(18px, 3.6vw, 38px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .028);
+}
+.doc-body > :first-child { margin-top: 0; }
+.doc-body h2 {
+  display: flex; align-items: baseline; gap: .62em;
+  margin: 2.1em 0 .5em; padding-top: 1.15em;
+  border-top: 1px solid var(--line-soft);
+  font-size: clamp(1.16rem, .9vw + 1rem, 1.42rem);
+  line-height: 1.42; color: #fff; font-weight: 750; letter-spacing: -.01em;
+  scroll-margin-top: 96px;
+}
+.doc-body h2 .n {
+  flex: none; font-size: .8em; font-weight: 800; color: var(--teal);
+  letter-spacing: .04em; font-variant-numeric: tabular-nums;
+}
+.doc-body h3 { margin: 1.4em 0 .3em; font-size: 1.04em; font-weight: 700; color: var(--text); }
+.doc-body p { margin: .55em 0; color: var(--body); }
+.doc-body ul, .doc-body ol { margin: .45em 0 .8em; padding-left: 1.3em; color: var(--body); }
+.doc-body li { margin: .34em 0; }
+.doc-body li::marker { color: var(--accent); }
+.doc-body strong { color: #fff; font-weight: 650; }
+.doc-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em; color: #cfd7ee;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 6px; padding: .06em .38em; overflow-wrap: anywhere;
+}
+.doc-end { margin-top: 2.2em; padding-top: 1.1em; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: .92rem; }
+
+/* key-points callout */
+.callout {
+  margin: 1.2em 0 1.5em; padding: 1.05em 1.2em;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 217, 198, .26);
+  background: linear-gradient(180deg, rgba(56, 217, 198, .1), rgba(56, 217, 198, .035));
+}
+.callout .t { font-weight: 750; color: #9ff3e8; font-size: .92rem; letter-spacing: .04em; margin-bottom: .25em; }
+.callout ul { margin: .2em 0 0; padding-left: 1.2em; }
+.callout li { color: #d9f5f1; }
+.callout li::marker { color: var(--teal); }
+
+/* note box */
+.note {
+  margin: 1em 0; padding: .85em 1.05em;
+  border-radius: 0 14px 14px 0; border-left: 3px solid var(--accent);
+  background: rgba(124, 140, 255, .08); color: #cdd5ea; font-size: .95em;
+}
+
+/* table of contents */
+.toc {
+  margin: 1.1em 0 1.4em; padding: 1em 1.2em;
+  border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, .02);
+}
+.toc .t { font-size: .78rem; font-weight: 700; letter-spacing: .12em; color: var(--muted); margin-bottom: .3em; }
+.toc ol { margin: 0; padding-left: 1.5em; columns: 2; column-gap: 2em; }
+@media (max-width: 680px) { .toc ol { columns: 1; } }
+.toc li { margin: .16em 0; break-inside: avoid; font-size: .93em; }
+button.toc-a {
+  appearance: none; -webkit-appearance: none; background: none; border: 0; padding: 0;
+  font: inherit; color: #c5cde2; cursor: pointer; text-align: left; line-height: 1.6;
+}
+button.toc-a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+/* tables */
+.table-wrap {
+  margin: .9em 0 1.1em; border: 1px solid var(--line); border-radius: 16px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: .9em; line-height: 1.62; }
+th, td { padding: .68em .85em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line-soft); }
+th { font-weight: 700; color: var(--text); background: rgba(255, 255, 255, .045); }
+tr:last-child td { border-bottom: 0; }
+td { color: var(--body); }
+.table-wrap code { white-space: nowrap; overflow-wrap: normal; }
+
+/* narrow screens: compact sticky bar (keep brand + document switch on one line) */
+@media (max-width: 600px) {
+  .brand { letter-spacing: .1em; font-size: .82rem; min-height: 34px; }
+  .brand .sub { display: none; }
+  .bar-in { padding-top: 7px; padding-bottom: 7px; gap: 6px 10px; }
+  .switch { gap: 4px; }
+  .sw { min-height: 36px; padding: .2em .72em; font-size: .8rem; }
+  .doc-body h2 { scroll-margin-top: 74px; }
+}
+
+/* ---------- footer ---------- */
+.ft {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 6px clamp(14px, 4vw, 28px) 56px;
+  color: var(--faint); font-size: .86rem; line-height: 1.7;
+  display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; justify-content: space-between;
+}
+.ft a { color: #aeb8ce; }
+.ft nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+
+/* ---------- print ---------- */
+@media print {
+  .bg, .bar, .draft, .tabs-row, .ft, .toc { display: none !important; }
+  body { background: #fff !important; color: #111; font-size: 11pt; line-height: 1.6; }
+  .wrap { max-width: none; padding: 0; }
+  .dochead, .doc-body { border: 0; box-shadow: none; background: #fff; padding: 0; border-radius: 0; }
+  .dochead h1 { -webkit-text-fill-color: #111; color: #111; background: none; }
+  .doc-body h2 { color: #111; border-color: #ccc; }
+  .doc-body p, .doc-body li, .doc-body td, .doc-body strong, .doc-body .meta, .facts dd { color: #222; }
+  .doc-body h2 .n, .kicker, .callout .t { color: #0a6b60; }
+  .callout { background: #f3fbfa; border-color: #9ad9d0; }
+  .callout li { color: #222; }
+  .note { background: #f4f5fb; color: #222; }
+  a { color: #111; }
+  .doc-body h2 { break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<!-- top bar: brand + document switch (privacy.html <-> terms.html) -->
+<header class="bar"><div class="bar-in"><a class="brand" href="https://obaya.co.kr" aria-label="OBAYA — My Library for Book"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#0d1322"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7c8cff" stroke-width="4"/></svg><span>OBAYA</span><span class="sub">My Library for Book</span></a><nav class="switch" aria-label="Legal documents"><a class="sw on" href="privacy.html" aria-current="page"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a class="sw" href="terms.html"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a></nav></div></header>
+<!-- draft notice: delete this single block before official publication -->
+<div class="draft" role="note"><div class="draft-in"><span class="draft-tag" data-l="ko">초안</span><span data-l="ko">이 문서는 검토용 초안입니다. 정식 공개 전에 최종 문구와 시행일을 확인해 주세요.</span><span class="draft-tag" data-l="en" hidden>DRAFT</span><span data-l="en" hidden>This document is a draft for review. Final wording and the effective date will be confirmed before publication.</span><span class="draft-tag" data-l="ja" hidden>草案</span><span data-l="ja" hidden>この文書は確認用の草案です。正式公開前に最終文言と施行日を確定します。</span><span class="draft-tag" data-l="zh" hidden>草稿</span><span data-l="zh" hidden>本文件为供审阅的草稿。正式发布前将确认最终文本与生效日期。</span></div></div>
+<main class="wrap">
+  <div class="tabs-row">
+    <div class="tabs" role="tablist" aria-label="Language / 언어">
+      <button type="button" class="tab" role="tab" id="tab-ko" data-lang="ko" aria-controls="doc-ko" aria-selected="true">한국어</button>
+      <button type="button" class="tab" role="tab" id="tab-en" data-lang="en" aria-controls="doc-en" aria-selected="false" tabindex="-1">English</button>
+      <button type="button" class="tab" role="tab" id="tab-ja" data-lang="ja" aria-controls="doc-ja" aria-selected="false" tabindex="-1">日本語</button>
+      <button type="button" class="tab" role="tab" id="tab-zh" data-lang="zh" aria-controls="doc-zh" aria-selected="false" tabindex="-1">简体中文</button>
+    </div>
+  </div>
+
+  <!-- ================================================================ 한국어 -->
+  <article class="doc" id="doc-ko" data-l="ko" lang="ko" role="tabpanel" aria-labelledby="tab-ko">
+    <header class="dochead">
+      <div class="kicker">법적 고지</div>
+      <h1>개인정보처리방침</h1>
+      <p class="meta">시행일 2027년 1월 1일 · 최종 개정일 2027년 1월 1일 · 버전 1.0</p>
+      <dl class="facts">
+        <div><dt>앱</dt><dd>My Library for Book(유료판) · My Library for Book Lite(라이트판)</dd></div>
+        <div><dt>패키지 ID</dt><dd>kr.obaya.mylibrary.book (유료판) · kr.obaya.mylibrary.book.lite (라이트판)</dd></div>
+        <div><dt>운영자</dt><dd>오상윤 (OBAYA)</dd></div>
+        <div><dt>연락처</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">한눈에 보기</div>
+        <ul>
+          <li>서재 데이터(책 목록·메모·완독 회차·표지 이미지 등)는 <strong>이용자 기기 안에만</strong> 저장됩니다.</li>
+          <li>운영자는 서버를 운영하지 않으며, 이용자의 개인정보를 수집·보관하지 않습니다.</li>
+          <li>광고·행동 분석·추적 도구가 포함되어 있지 않습니다.</li>
+          <li>Google Drive 백업은 <strong>이용자가 직접 켠 경우에만</strong> 이용자 본인의 Google 계정 안에 저장되며, 운영자는 접근할 수 없습니다.</li>
+          <li>책 검색과 표지 조회는 공개 서지 서비스(Open Library, 일본 국립국회도서관, openBD)에 기기에서 직접 요청합니다. Google Books는 이용자가 본인의 API 키를 입력한 경우에만 사용됩니다.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="목차">
+        <div class="t">목차</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-ko-1">적용 범위</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-2">운영자 및 문의처</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-3">기기 안에 저장되는 정보</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-4">운영자가 수집하지 않는 정보</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-5">외부 서비스로의 직접 요청</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-6">선택적 클라우드 백업(Google Drive)</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-7">기기 권한의 이용</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-8">정보의 보관·파기와 이용자의 권리</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-9">국외 이전</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-10">아동의 개인정보</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-11">안전성 확보 조치</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-12">방침의 변경</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-13">문의</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-ko-1"><span class="n">01</span>적용 범위</h2>
+      <p>이 개인정보처리방침(이하 "방침")은 오상윤(이하 "운영자")이 제공하는 개인 서재 관리 앱 <strong>My Library for Book</strong>(유료판, 패키지 <code>kr.obaya.mylibrary.book</code>) 및 <strong>My Library for Book Lite</strong>(라이트판, 패키지 <code>kr.obaya.mylibrary.book.lite</code>)(이하 통틀어 "앱")에 적용됩니다. 앱은 Android와 Windows에서 제공됩니다.</p>
+      <p>운영자의 웹사이트(https://obaya.co.kr)에도 이 방침이 적용됩니다. Google Play, Microsoft Store 등 스토어와 앱에서 이동하는 외부 웹사이트의 정보 처리에는 각 사업자의 정책이 적용됩니다.</p>
+
+      <h2 id="s-ko-2"><span class="n">02</span>운영자 및 문의처</h2>
+      <ul>
+        <li><strong>운영자</strong>: 오상윤 (OBAYA)</li>
+        <li><strong>이메일</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>웹사이트</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p>개인정보 처리에 관한 문의와 요청은 위 이메일로 접수합니다. 접수된 문의는 가능한 한 빠르게, 늦어도 7일 이내에 회신합니다.</p>
+
+      <h2 id="s-ko-3"><span class="n">03</span>기기 안에 저장되는 정보</h2>
+      <p>앱은 개인 서재 관리 도구로서, 아래 정보를 이용자 기기의 앱 전용 저장 공간(SQLite 데이터베이스와 표지 이미지 파일)에만 저장합니다. 운영자는 이 정보를 전송받지 않으며 열람할 수 없습니다.</p>
+      <ul>
+        <li><strong>서재 데이터</strong>: 책 제목·저자·출판사·출간일·ISBN·장르·분류·줄거리, 소장 여부·읽은 플랫폼·평점·메모·밑줄·완독 회차·읽은 횟수·마지막으로 읽은 시각 등</li>
+        <li><strong>표지 이미지</strong>: 이용자가 직접 촬영·업로드·붙여넣기·공유·URL 지정으로 등록한 표지와, 외부 서지 서비스에서 불러온 표지 파일</li>
+        <li><strong>설정 정보</strong>: 서재 언어(한국어·영어·일본어·중국어), 화면 설정, 백업 설정, 이용자가 직접 입력한 외부 API 키(선택)</li>
+        <li><strong>임시 파일</strong>: 백업 파일 생성과 복원 검증에 쓰는 임시 파일(작업이 끝나면 정리됩니다)</li>
+      </ul>
+
+      <h2 id="s-ko-4"><span class="n">04</span>운영자가 수집하지 않는 정보</h2>
+      <ul>
+        <li>앱은 회원가입이나 로그인을 요구하지 않으며, 이름·전화번호·이메일 주소·계정 정보를 수집하지 않습니다. (이용자가 스스로 문의 이메일을 보낸 경우는 예외입니다.)</li>
+        <li>위치 정보, 연락처, 통화 기록, 기기의 사진 전체에 대한 접근 권한을 요청하지 않습니다.</li>
+        <li>제3자 광고 SDK, 행동 분석·이용 통계 수집 도구, 자동 오류 전송(크래시 리포팅) 도구를 포함하지 않습니다.</li>
+        <li>운영자는 앱을 위한 별도 서버를 운영하지 않으며, 이용자 데이터를 수집·저장·판매·제공하지 않습니다.</li>
+      </ul>
+
+      <h2 id="s-ko-5"><span class="n">05</span>외부 서비스로의 직접 요청</h2>
+      <p>앱은 이용자가 책을 검색·등록하거나 표지·줄거리를 불러올 때, 기기에서 공개 외부 서비스로 <strong>직접</strong> 요청합니다. 운영자는 이 요청을 중계하거나 그 결과를 보관하지 않습니다.</p>
+      <p>이때 전송되는 내용은 검색어(제목·저자·ISBN 등)와 조회한 도서의 식별자, 서비스 구분을 위한 User-Agent(예: <code>MyLibrary (support@obaya.co.kr)</code>)이며, 서비스 제공자는 일반적인 인터넷 이용과 마찬가지로 IP 주소와 요청 시각을 확인할 수 있습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>외부 서비스</th><th>요청 시점</th><th>전송되는 내용</th><th>제공자 (소재지)</th></tr></thead>
+          <tbody>
+            <tr><td>Open Library<br><code>openlibrary.org</code></td><td>책 검색, 상세 조회, 표지 불러오기</td><td>검색어(제목·저자 등), 도서 식별자</td><td>Internet Archive (미국)</td></tr>
+            <tr><td>NDL Search (일본 국립국회도서관)<br><code>ndlsearch.ndl.go.jp</code></td><td>일본어 도서 검색, 상세 조회, 표지 확인</td><td>검색어, ISBN</td><td>일본 국립국회도서관 (일본)</td></tr>
+            <tr><td>openBD<br><code>api.openbd.jp</code></td><td>ISBN으로 서지 정보 보조 조회</td><td>ISBN</td><td>openBD 프로젝트 (일본)</td></tr>
+            <tr><td>Google Books API<br><code>googleapis.com/books</code></td><td>이용자가 <strong>⚙ 설정 → 고급 옵션</strong>에 본인의 API 키를 입력한 경우에만</td><td>검색어, ISBN, 이용자의 API 키</td><td>Google LLC (미국)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>표지 이미지도 위 서비스의 이미지 서버에서 직접 불러옵니다. 앱은 도서를 찾아볼 수 있도록 외부 서점의 검색 페이지 링크를 제공할 수 있으며, 링크를 열면 기기의 브라우저나 해당 앱으로 이동합니다(주소에 검색어가 포함될 수 있습니다). 각 외부 서비스의 정보 처리에는 해당 서비스의 개인정보처리방침과 이용 조건이 적용되며, 외부 서비스의 사정(점검, 정책 변경, 요청 제한 등)으로 조회가 제한될 수 있습니다.</p>
+      <p class="note">Open Library의 도서 데이터를 사용하며, 출처를 <a href="https://openlibrary.org">openlibrary.org</a>로 표기합니다.</p>
+
+      <h2 id="s-ko-6"><span class="n">06</span>선택적 클라우드 백업(Google Drive)</h2>
+      <ul>
+        <li>앱은 이용자가 설정에서 클라우드 백업을 <strong>직접 켠 경우에만</strong> Google 계정 로그인과 권한 동의를 거쳐, 이용자 본인의 Google Drive에 있는 <strong>앱 전용 폴더</strong>(<code>appDataFolder</code>, 권한 <code>drive.appdata</code>)에 백업 파일을 저장·복원합니다.</li>
+        <li>백업 파일은 서재 데이터베이스와 표지 이미지를 담은 ZIP 파일이며, 최신 백업과 날짜별 백업을 합쳐 최대 3개까지 보관합니다.</li>
+        <li>앱 전용 폴더는 Google Drive의 일반 화면에 보이지 않으며 해당 앱만 접근할 수 있습니다. 운영자는 이 폴더와 백업 파일에 접근할 수 없고, 백업 파일을 운영자에게 전송받지 않습니다.</li>
+        <li>앱이 Google Drive에 저장하는 것: 백업 파일(ZIP)과 파일 정보(앱 버전, 백업 시각, 책 권수 등), 로그인 유지를 위한 OAuth 토큰(기기 안에만 보관).</li>
+        <li>Google의 정보 처리에는 Google 개인정보처리방침과 Google API 서비스 이용자 데이터 정책(제한적 사용 요건 포함)이 적용됩니다.</li>
+        <li><strong>연결 해제·삭제</strong>: ① 앱 설정에서 '연결 해제'를 선택하거나, ② Google 계정의 보안 → '타사 앱 및 서비스'에서 이 앱의 액세스 권한을 삭제하거나, ③ 백업 목록에서 백업 파일을 직접 삭제할 수 있습니다. 앱을 삭제하면 기기의 OAuth 토큰과 백업 설정도 함께 삭제됩니다.</li>
+      </ul>
+      <p class="note"><strong>알아두세요</strong>: 앱 전용 폴더는 Google Drive 화면에 표시되지 않으므로, 앱 연결을 해제하거나 앱을 삭제하면 Drive에 있던 백업 데이터를 이용할 수 없게 될 수 있습니다. 중요한 데이터는 수동 ZIP 백업을 함께 보관하기를 권장합니다. 라이트판과 유료판은 별도의 앱이므로 같은 앱 전용 폴더를 공유하지 않습니다. 라이트판에서 유료판으로 옮길 때는 수동 ZIP 백업을 이용해 주세요.</p>
+
+      <h2 id="s-ko-7"><span class="n">07</span>기기 권한의 이용</h2>
+      <ul>
+        <li><strong>인터넷·네트워크</strong>: 책 검색, 표지 불러오기 등 외부 서비스 조회와 선택적 Google Drive 백업에 사용합니다.</li>
+        <li><strong>카메라(선택)</strong>: ISBN 바코드 스캔을 이용할 때만 카메라 권한을 요청합니다. 바코드 인식은 기기 안에서 처리되며, 카메라 영상은 외부로 전송되거나 저장되지 않습니다.</li>
+        <li><strong>사진·파일(선택)</strong>: 표지 이미지 등록, 백업 저장·복원을 위해 이용자가 직접 선택한 파일에만 접근합니다. 앱은 기기의 사진 전체를 읽지 않습니다.</li>
+        <li><strong>공유(Android)</strong>: 다른 앱에서 '공유'로 보낸 텍스트와 이미지를 서재에 등록하는 데 이용할 수 있습니다.</li>
+        <li>권한은 언제든 기기 설정에서 허용하지 않거나 철회할 수 있으며, 이 경우 해당 권한이 필요한 기능만 사용할 수 없게 됩니다.</li>
+      </ul>
+
+      <h2 id="s-ko-8"><span class="n">08</span>정보의 보관·파기와 이용자의 권리</h2>
+      <ul>
+        <li>앱 데이터는 기기에만 있으므로, 이용자가 앱 안에서 직접 책·메모·표지를 수정·삭제하거나, 기기 설정에서 앱 데이터를 삭제하거나, 앱을 삭제하면 모든 서재 데이터가 파기됩니다.</li>
+        <li>기기에 저장된 데이터의 보관 책임은 이용자에게 있습니다. 앱 삭제, 기기 초기화·분실·고장 등으로 데이터가 사라진 경우 운영자는 이를 복구할 수 없습니다. Google Drive 백업을 켜 두었다면 같은 Google 계정으로 복원할 수 있습니다.</li>
+        <li>이용자가 이메일로 문의를 보낸 경우, 운영자는 문의 응대에 필요한 범위에서만 발신자 이메일 주소와 문의 내용을 확인하고 응대가 끝나면 지체 없이 삭제합니다.</li>
+        <li>운영자는 이용자의 개인정보를 보관하지 않으므로, 기기에 저장된 서재 데이터에 관한 열람·정정·삭제·처리 정지 등의 권리는 이용자가 앱에서 직접 행사합니다.</li>
+      </ul>
+
+      <h2 id="s-ko-9"><span class="n">09</span>국외 이전</h2>
+      <ul>
+        <li>앱은 '외부 서비스로의 직접 요청'에서 안내한 외부 서비스(미국·일본 소재)와 Google Drive(Google LLC, 미국)에 이용자가 입력한 검색어·ISBN 등과 백업 파일을 <strong>기기에서 직접</strong> 전송할 수 있습니다. 이는 이용자가 해당 기능을 사용할 때 기기와 서비스 사이에서 이루어지는 전송이며, 운영자가 이용자의 데이터를 수집하여 국외로 이전하는 것이 아닙니다.</li>
+        <li><strong>이전 항목</strong>: 검색어, ISBN, 도서 식별자, (이용자가 API 키를 입력한 경우) API 키, (Google Drive 백업을 켠 경우) 백업 파일</li>
+        <li><strong>이전 시점·방법</strong>: 이용자가 해당 기능을 사용하는 시점에 HTTPS로 암호화하여 전송</li>
+        <li><strong>이전받는 자</strong>: Open Library(Internet Archive), 일본 국립국회도서관, openBD 프로젝트, Google LLC</li>
+      </ul>
+
+      <h2 id="s-ko-10"><span class="n">10</span>아동의 개인정보</h2>
+      <p>운영자는 아동을 포함한 누구의 개인정보도 서버로 수집하지 않습니다. 앱은 만 14세 미만 아동을 주된 대상으로 하지 않으며, 아동이 앱을 이용하더라도 운영자가 개인정보를 수집하는 일은 없습니다. 보호자가 문의를 원하시면 <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a>로 연락해 주세요.</p>
+
+      <h2 id="s-ko-11"><span class="n">11</span>안전성 확보 조치</h2>
+      <ul>
+        <li>운영자는 앱을 통해 개인정보를 수집·보관하지 않습니다.</li>
+        <li>앱은 기기 운영체제가 제공하는 앱 전용 저장 공간에 데이터를 저장하여, 다른 앱이 서재 데이터에 접근하지 못하도록 합니다.</li>
+        <li>이용자가 입력한 API 키는 기기 안에만 저장되며, 해당 서비스로의 요청 외에는 사용되지 않습니다.</li>
+        <li>기기 잠금·암호 설정과 백업 파일의 보관 등 기기와 백업의 보안은 이용자의 책임입니다.</li>
+      </ul>
+
+      <h2 id="s-ko-12"><span class="n">12</span>방침의 변경</h2>
+      <ul>
+        <li>이 방침은 법령의 변경이나 앱 기능의 변경 등에 따라 개정될 수 있습니다.</li>
+        <li>방침을 개정할 때에는 시행일 7일 전부터(이용자에게 불리하거나 중요한 변경은 30일 전부터) 이 페이지에 공개하고 시행일과 개정 내용을 알립니다.</li>
+        <li>개정된 방침은 시행일부터 적용되며, 문서 상단에 시행일과 최종 개정일을 표시합니다.</li>
+      </ul>
+
+      <h2 id="s-ko-13"><span class="n">13</span>문의</h2>
+      <p>이 방침이나 앱의 개인정보 처리에 관한 문의·건의는 아래로 연락해 주세요.</p>
+      <ul>
+        <li><strong>운영자</strong>: 오상윤 (OBAYA)</li>
+        <li><strong>이메일</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>웹사이트</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+        <li>개인정보 침해에 관한 신고·상담은 개인정보보호위원회(privacy.go.kr) 등 관계 기관을 이용할 수 있습니다.</li>
+      </ul>
+      <p class="doc-end">이 개인정보처리방침은 2027년 1월 1일부터 시행합니다.</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ English -->
+  <article class="doc" id="doc-en" data-l="en" lang="en" role="tabpanel" aria-labelledby="tab-en" hidden>
+    <header class="dochead">
+      <div class="kicker">LEGAL NOTICE</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective January 1, 2027 · Last updated January 1, 2027 · Version 1.0</p>
+      <dl class="facts">
+        <div><dt>App</dt><dd>My Library for Book (paid edition) · My Library for Book Lite (Lite edition)</dd></div>
+        <div><dt>Package ID</dt><dd>kr.obaya.mylibrary.book (paid) · kr.obaya.mylibrary.book.lite (Lite)</dd></div>
+        <div><dt>Operator</dt><dd>Oh Sangyoon (OBAYA)</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">At a glance</div>
+        <ul>
+          <li>Your library data (book list, memos, finished-reading counts, cover images, and more) is stored <strong>only on your own device</strong>.</li>
+          <li>The Operator runs no server and does not collect or retain your personal information.</li>
+          <li>The App contains no advertising, behavioral analytics, or tracking tools.</li>
+          <li>Google Drive backup runs <strong>only if you turn it on yourself</strong>; backups are stored in your own Google account, and the Operator cannot access them.</li>
+          <li>Book searches and cover lookups are sent directly from your device to public bibliographic services (Open Library, the National Diet Library of Japan, openBD). Google Books is used only if you enter your own API key.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents">
+        <div class="t">CONTENTS</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-en-1">Scope</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-2">Operator and Contact</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-3">Information Stored on Your Device</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-4">Information the Operator Does Not Collect</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-5">Direct Requests to External Services</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-6">Optional Cloud Backup (Google Drive)</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-7">Device Permissions</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-8">Retention, Deletion, and Your Rights</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-9">International Transfers</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-10">Children's Privacy</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-11">Security Measures</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-12">Changes to This Policy</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-13">Contact</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-en-1"><span class="n">01</span>Scope</h2>
+      <p>This Privacy Policy (the "Policy") applies to the personal library management app <strong>My Library for Book</strong> (paid edition, package <code>kr.obaya.mylibrary.book</code>) and <strong>My Library for Book Lite</strong> (Lite edition, package <code>kr.obaya.mylibrary.book.lite</code>) (together, the "App"), provided by Oh Sangyoon (the "Operator"). The App is available on Android and Windows.</p>
+      <p>This Policy also applies to the Operator's website (https://obaya.co.kr). Information handling by stores such as Google Play and Microsoft Store, and by external websites you open from the App, is governed by those providers' own policies.</p>
+
+      <h2 id="s-en-2"><span class="n">02</span>Operator and Contact</h2>
+      <ul>
+        <li><strong>Operator</strong>: Oh Sangyoon (OBAYA)</li>
+        <li><strong>Email</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>Website</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p>Questions and requests about privacy are received at the email address above. We reply as soon as possible and no later than 7 days after receipt.</p>
+
+      <h2 id="s-en-3"><span class="n">03</span>Information Stored on Your Device</h2>
+      <p>As a personal library tool, the App stores the following information only in the App's private storage on your device (a SQLite database and cover image files). The Operator does not receive this information and cannot view it.</p>
+      <ul>
+        <li><strong>Library data</strong>: title, author, publisher, publication date, ISBN, genre, category, description; ownership status, reading platform, rating, memos, highlights, finished-reading counts, times read, last-read time, and similar details</li>
+        <li><strong>Cover images</strong>: covers you register by taking a photo, uploading, pasting, sharing, or entering a URL, and cover files retrieved from external bibliographic services</li>
+        <li><strong>Settings</strong>: library language (Korean, English, Japanese, Chinese), display settings, backup settings, and any external API keys you enter yourself (optional)</li>
+        <li><strong>Temporary files</strong>: files used to create backups and verify restores (cleared when the task finishes)</li>
+      </ul>
+
+      <h2 id="s-en-4"><span class="n">04</span>Information the Operator Does Not Collect</h2>
+      <ul>
+        <li>The App requires no sign-up or login and does not collect your name, phone number, email address, or account information. (The exception is when you choose to send us a support email.)</li>
+        <li>It does not request location, contacts, call logs, or access to your entire photo library.</li>
+        <li>It contains no third-party advertising SDKs, behavioral analytics or usage-statistics tools, or automatic crash-reporting tools.</li>
+        <li>The Operator runs no server for the App and does not collect, store, sell, or provide user data.</li>
+      </ul>
+
+      <h2 id="s-en-5"><span class="n">05</span>Direct Requests to External Services</h2>
+      <p>When you search for or register a book, or retrieve a cover or description, the App sends requests from your device <strong>directly</strong> to public external services. The Operator does not relay these requests or keep their results.</p>
+      <p>The requests include your search terms (title, author, ISBN, etc.), the identifier of the book looked up, and a User-Agent that identifies the app (for example, <code>MyLibrary (support@obaya.co.kr)</code>). As with any ordinary internet use, the service provider can see your IP address and the time of the request.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>External service</th><th>When the request is made</th><th>What is sent</th><th>Provider (location)</th></tr></thead>
+          <tbody>
+            <tr><td>Open Library<br><code>openlibrary.org</code></td><td>Book search, detail lookup, cover retrieval</td><td>Search terms (title, author, etc.), book identifier</td><td>Internet Archive (United States)</td></tr>
+            <tr><td>NDL Search (National Diet Library, Japan)<br><code>ndlsearch.ndl.go.jp</code></td><td>Japanese-language book search, detail lookup, cover check</td><td>Search terms, ISBN</td><td>National Diet Library, Japan (Japan)</td></tr>
+            <tr><td>openBD<br><code>api.openbd.jp</code></td><td>Supplementary bibliographic lookup by ISBN</td><td>ISBN</td><td>openBD Project (Japan)</td></tr>
+            <tr><td>Google Books API<br><code>googleapis.com/books</code></td><td>Only if you enter your own API key in <strong>Settings → Advanced options</strong></td><td>Search terms, ISBN, your API key</td><td>Google LLC (United States)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Cover images are also fetched directly from the image servers of these services. The App may offer links to search pages of external bookstores; opening a link takes you to your device's browser or the relevant app (the search terms may appear in the address). Information handling by each external service is governed by its own privacy policy and terms. Lookups may be limited by circumstances of the external service (maintenance, policy changes, rate limits, etc.).</p>
+      <p class="note">The App uses book data from Open Library and attributes the source to <a href="https://openlibrary.org">openlibrary.org</a>.</p>
+
+      <h2 id="s-en-6"><span class="n">06</span>Optional Cloud Backup (Google Drive)</h2>
+      <ul>
+        <li>Only when you turn on cloud backup in Settings does the App ask you to sign in to your Google account and consent to the permission, and then save and restore backup files in the App's private folder (<code>appDataFolder</code>, scope <code>drive.appdata</code>) in your own Google Drive.</li>
+        <li>A backup file is a ZIP archive containing the library database and cover images. The App keeps up to three backups in total (the latest backup plus dated backups).</li>
+        <li>The app-specific folder is not visible in the Google Drive interface, and only the App can access it. The Operator cannot access this folder or the backup files and does not receive copies of them.</li>
+        <li>What the App stores in Google Drive: backup files (ZIP), file information (app version, backup time, number of books, etc.), and an OAuth token to keep you signed in (kept on the device only).</li>
+        <li>Google's handling of information is governed by the Google Privacy Policy and the Google API Services User Data Policy, including the Limited Use requirements.</li>
+        <li><strong>Disconnecting or deleting</strong>: ① select "Disconnect" in the App's Settings, ② remove this App's access in your Google account under Security → Third-party apps &amp; services, or ③ delete a backup file directly from the backup list. Deleting the App also deletes the OAuth token and backup settings on your device.</li>
+      </ul>
+      <p class="note"><strong>Please note</strong>: Because the app-specific folder does not appear in Google Drive, disconnecting the App or deleting it may make the backup data in Drive unavailable. We recommend also keeping manual ZIP backups of important data. The Lite and paid editions are separate apps and do not share an app-specific folder. To move from the Lite edition to the paid edition, use a manual ZIP backup.</p>
+
+      <h2 id="s-en-7"><span class="n">07</span>Device Permissions</h2>
+      <ul>
+        <li><strong>Internet / network</strong>: used for external service lookups such as book searches and covers, and for the optional Google Drive backup.</li>
+        <li><strong>Camera (optional)</strong>: requested only when you use ISBN barcode scanning. Barcode recognition is processed on your device; camera images are not sent anywhere or stored.</li>
+        <li><strong>Photos / files (optional)</strong>: the App accesses only the files you choose for registering covers or saving and restoring backups. It does not read your whole photo library.</li>
+        <li><strong>Share (Android)</strong>: text and images shared from other apps can be used to add items to your library.</li>
+        <li>You can deny or withdraw permissions at any time in your device settings; in that case only the features that need the permission become unavailable.</li>
+      </ul>
+
+      <h2 id="s-en-8"><span class="n">08</span>Retention, Deletion, and Your Rights</h2>
+      <ul>
+        <li>Because app data exists only on your device, editing or deleting books, memos, or covers in the App, clearing the App's data in your device settings, or deleting the App destroys all library data.</li>
+        <li>You are responsible for keeping the data stored on your device. If data is lost through deleting the App, resetting, losing, or damaging the device, the Operator cannot recover it. If you had Google Drive backup enabled, you can restore it with the same Google account.</li>
+        <li>If you send a question by email, the Operator uses your email address and the message only as needed to answer it and deletes them without delay once the conversation is complete.</li>
+        <li>Because the Operator holds no personal information, you exercise rights such as access, correction, deletion, and suspension of processing for the library data stored on your device directly in the App.</li>
+      </ul>
+
+      <h2 id="s-en-9"><span class="n">09</span>International Transfers</h2>
+      <ul>
+        <li>The App may send search terms, ISBNs and other input, and backup files <strong>directly from your device</strong> to the external services described in "Direct Requests to External Services" (located in the United States and Japan) and to Google Drive (Google LLC, United States). This is a transfer between your device and the service when you use the feature; the Operator does not collect your data and transfer it abroad.</li>
+        <li><strong>Data transferred</strong>: search terms, ISBN, book identifiers, (if you entered an API key) your API key, (if Google Drive backup is on) backup files</li>
+        <li><strong>Timing and method</strong>: sent encrypted over HTTPS when you use the relevant feature</li>
+        <li><strong>Recipients</strong>: Open Library (Internet Archive), the National Diet Library of Japan, the openBD Project, Google LLC</li>
+      </ul>
+
+      <h2 id="s-en-10"><span class="n">10</span>Children's Privacy</h2>
+      <p>The Operator does not collect anyone's personal information, including children's, on any server. The App is not directed primarily at children under 13 (or a higher minimum age set by your country). Even if a child uses the App, the Operator does not collect personal information. Parents or guardians with questions may contact <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a>.</p>
+
+      <h2 id="s-en-11"><span class="n">11</span>Security Measures</h2>
+      <ul>
+        <li>The Operator does not collect or hold personal information through the App.</li>
+        <li>The App stores data in the app-private storage provided by the device's operating system, so other apps cannot access your library data.</li>
+        <li>API keys you enter are stored only on your device and are used only for requests to that service.</li>
+        <li>Securing your device (screen lock, password) and your backup files is your responsibility.</li>
+      </ul>
+
+      <h2 id="s-en-12"><span class="n">12</span>Changes to This Policy</h2>
+      <ul>
+        <li>This Policy may be revised as laws change or the App's features change.</li>
+        <li>When we revise the Policy, we will publish it on this page from 7 days before the effective date (30 days for changes that are disadvantageous to users or material) and state the effective date and the changes.</li>
+        <li>A revised Policy applies from its effective date, and the effective date and last updated date are shown at the top of this document.</li>
+      </ul>
+
+      <h2 id="s-en-13"><span class="n">13</span>Contact</h2>
+      <p>For questions or suggestions about this Policy or the App's handling of information, please contact us:</p>
+      <ul>
+        <li><strong>Operator</strong>: Oh Sangyoon (OBAYA)</li>
+        <li><strong>Email</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>Website</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">This Privacy Policy takes effect on January 1, 2027.</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ 日本語 -->
+  <article class="doc" id="doc-ja" data-l="ja" lang="ja" role="tabpanel" aria-labelledby="tab-ja" hidden>
+    <header class="dochead">
+      <div class="kicker">法的通知</div>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">施行日 2027年1月1日 · 最終改定日 2027年1月1日 · バージョン 1.0</p>
+      <dl class="facts">
+        <div><dt>アプリ</dt><dd>My Library for Book（有料版）・My Library for Book Lite（ライト版）</dd></div>
+        <div><dt>パッケージID</dt><dd>kr.obaya.mylibrary.book（有料版）・kr.obaya.mylibrary.book.lite（ライト版）</dd></div>
+        <div><dt>運営者</dt><dd>Oh Sangyoon（OBAYA）</dd></div>
+        <div><dt>お問い合わせ</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">概要</div>
+        <ul>
+          <li>書斎データ（書籍リスト・メモ・読了回数・表紙画像など）は、<strong>お使いの端末内にのみ</strong>保存されます。</li>
+          <li>運営者はサーバーを運用しておらず、利用者の個人情報を収集・保管しません。</li>
+          <li>広告・行動分析・追跡ツールは組み込まれていません。</li>
+          <li>Google Drive バックアップは、<strong>利用者が自らオンにした場合にのみ</strong>、利用者ご自身の Google アカウント内に保存され、運営者はアクセスできません。</li>
+          <li>書籍検索や表紙の取得は、公開書誌サービス（Open Library、国立国会図書館、openBD）に端末から直接リクエストします。Google Books は利用者がご自身の API キーを入力した場合にのみ使用されます。</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="目次">
+        <div class="t">目次</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-ja-1">適用範囲</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-2">運営者およびお問い合わせ先</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-3">端末内に保存される情報</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-4">運営者が収集しない情報</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-5">外部サービスへの直接リクエスト</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-6">任意のクラウドバックアップ（Google Drive）</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-7">端末の権限の利用</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-8">情報の保管・削除と利用者の権利</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-9">国外への移転</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-10">子どもに関する個人情報</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-11">安全管理措置</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-12">本ポリシーの変更</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-13">お問い合わせ</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-ja-1"><span class="n">01</span>適用範囲</h2>
+      <p>本プライバシーポリシー（以下「本ポリシー」）は、Oh Sangyoon（以下「運営者」）が提供する個人書斎管理アプリ <strong>My Library for Book</strong>（有料版、パッケージ <code>kr.obaya.mylibrary.book</code>）および <strong>My Library for Book Lite</strong>（ライト版、パッケージ <code>kr.obaya.mylibrary.book.lite</code>）（以下総称して「本アプリ」）に適用されます。本アプリは Android および Windows で提供されます。</p>
+      <p>本ポリシーは運営者のウェブサイト（https://obaya.co.kr）にも適用されます。Google Play、Microsoft Store などのストアや、本アプリから移動した外部ウェブサイトにおける情報の取り扱いは、各事業者のポリシーに従います。</p>
+
+      <h2 id="s-ja-2"><span class="n">02</span>運営者およびお問い合わせ先</h2>
+      <ul>
+        <li><strong>運営者</strong>: Oh Sangyoon（OBAYA）</li>
+        <li><strong>メール</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>ウェブサイト</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p>個人情報の取り扱いに関するお問い合わせ・ご要望は上記メールで受け付けます。受付後、できる限り速やかに、遅くとも7日以内に返信します。</p>
+
+      <h2 id="s-ja-3"><span class="n">03</span>端末内に保存される情報</h2>
+      <p>本アプリは個人書斎管理ツールとして、以下の情報を利用者の端末内にあるアプリ専用の保存領域（SQLite データベースおよび表紙画像ファイル）にのみ保存します。運営者がこれらの情報を受け取ったり閲覧したりすることはありません。</p>
+      <ul>
+        <li><strong>書斎データ</strong>: 書名・著者・出版社・刊行日・ISBN・ジャンル・分類・内容紹介、所持状況・読んだプラットフォーム・評価・メモ・ハイライト・読了回数・読んだ回数・最終閲覧日時など</li>
+        <li><strong>表紙画像</strong>: 利用者が撮影・アップロード・貼り付け・共有・URL 指定で登録した表紙、および外部書誌サービスから取得した表紙ファイル</li>
+        <li><strong>設定情報</strong>: 書斎の言語（韓国語・英語・日本語・中国語）、表示設定、バックアップ設定、利用者がご自身で入力した外部 API キー（任意）</li>
+        <li><strong>一時ファイル</strong>: バックアップの作成や復元の検証に使う一時ファイル（処理が終わると整理されます）</li>
+      </ul>
+
+      <h2 id="s-ja-4"><span class="n">04</span>運営者が収集しない情報</h2>
+      <ul>
+        <li>本アプリは会員登録やログインを求めず、氏名・電話番号・メールアドレス・アカウント情報を収集しません（利用者ご自身がお問い合わせメールを送信した場合を除く）。</li>
+        <li>位置情報、連絡先、通話履歴、端末の写真全体へのアクセス権限を求めません。</li>
+        <li>第三者の広告 SDK、行動分析・利用統計の収集ツール、自動エラー送信（クラッシュレポート）ツールを組み込んでいません。</li>
+        <li>運営者は本アプリのためのサーバーを運用しておらず、利用者データを収集・保存・販売・提供しません。</li>
+      </ul>
+
+      <h2 id="s-ja-5"><span class="n">05</span>外部サービスへの直接リクエスト</h2>
+      <p>本アプリは、利用者が書籍を検索・登録したり、表紙・内容紹介を取得したりする際に、端末から公開された外部サービスへ<strong>直接</strong>リクエストします。運営者はこのリクエストを中継したり、結果を保管したりしません。</p>
+      <p>その際に送信されるのは、検索語（書名・著者・ISBN など）と照会した書籍の識別子、サービスを識別するための User-Agent（例: <code>MyLibrary (support@obaya.co.kr)</code>）で、一般的なインターネット利用と同様、サービス提供者は IP アドレスとリクエスト時刻を確認できます。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>外部サービス</th><th>リクエストの時点</th><th>送信される内容</th><th>提供者（所在地）</th></tr></thead>
+          <tbody>
+            <tr><td>Open Library<br><code>openlibrary.org</code></td><td>書籍検索、詳細照会、表紙の取得</td><td>検索語（書名・著者など）、書籍の識別子</td><td>Internet Archive（米国）</td></tr>
+            <tr><td>NDL Search（国立国会図書館）<br><code>ndlsearch.ndl.go.jp</code></td><td>日本語書籍の検索、詳細照会、表紙の確認</td><td>検索語、ISBN</td><td>国立国会図書館（日本）</td></tr>
+            <tr><td>openBD<br><code>api.openbd.jp</code></td><td>ISBN による書誌情報の補助照会</td><td>ISBN</td><td>openBD プロジェクト（日本）</td></tr>
+            <tr><td>Google Books API<br><code>googleapis.com/books</code></td><td>利用者が <strong>⚙ 設定 → 詳細オプション</strong> にご自身の API キーを入力した場合のみ</td><td>検索語、ISBN、利用者の API キー</td><td>Google LLC（米国）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>表紙画像も上記サービスの画像サーバーから直接取得します。本アプリは、書籍を探せるよう外部書店の検索ページへのリンクを提供することがあり、リンクを開くと端末のブラウザまたは該当アプリに移動します（URL に検索語が含まれることがあります）。各外部サービスにおける情報の取り扱いには、当該サービスのプライバシーポリシーおよび利用条件が適用され、外部サービスの事情（メンテナンス、ポリシー変更、リクエスト制限など）により照会が制限されることがあります。</p>
+      <p class="note">Open Library の書籍データを使用し、出典を <a href="https://openlibrary.org">openlibrary.org</a> と表示します。</p>
+
+      <h2 id="s-ja-6"><span class="n">06</span>任意のクラウドバックアップ（Google Drive）</h2>
+      <ul>
+        <li>本アプリは、利用者が設定でクラウドバックアップを<strong>自らオンにした場合にのみ</strong>、Google アカウントへのログインと権限への同意を経て、利用者ご自身の Google Drive にある<strong>アプリ専用フォルダ</strong>（<code>appDataFolder</code>、権限 <code>drive.appdata</code>）にバックアップファイルを保存・復元します。</li>
+        <li>バックアップファイルは書斎データベースと表紙画像をまとめた ZIP ファイルで、最新のバックアップと日付別のバックアップを合わせて最大3件まで保管します。</li>
+        <li>アプリ専用フォルダは Google Drive の通常の画面には表示されず、当該アプリだけがアクセスできます。運営者はこのフォルダやバックアップファイルにアクセスできず、運営者にバックアップファイルが送られることもありません。</li>
+        <li>本アプリが Google Drive に保存するもの: バックアップファイル（ZIP）、ファイル情報（アプリのバージョン、バックアップ時刻、書籍数など）、ログイン維持のための OAuth トークン（端末内にのみ保管）。</li>
+        <li>Google による情報の取り扱いには、Google プライバシーポリシーおよび Google API サービスのユーザーデータポリシー（限定的な使用の要件を含む）が適用されます。</li>
+        <li><strong>連携解除・削除</strong>: ① 本アプリの設定で「連携解除」を選ぶ、② Google アカウントのセキュリティ →「サードパーティのアプリとサービス」で本アプリのアクセス権を削除する、③ バックアップ一覧からバックアップファイルを直接削除する、のいずれかができます。本アプリを削除すると、端末内の OAuth トークンとバックアップ設定も一緒に削除されます。</li>
+      </ul>
+      <p class="note"><strong>ご注意</strong>: アプリ専用フォルダは Google Drive の画面に表示されないため、アプリの連携を解除したりアプリを削除したりすると、Drive にあったバックアップデータを利用できなくなることがあります。大切なデータは手動 ZIP バックアップもあわせて保管することをおすすめします。ライト版と有料版は別のアプリのため、同じアプリ専用フォルダを共有しません。ライト版から有料版へ移行するときは手動 ZIP バックアップをご利用ください。</p>
+
+      <h2 id="s-ja-7"><span class="n">07</span>端末の権限の利用</h2>
+      <ul>
+        <li><strong>インターネット・ネットワーク</strong>: 書籍検索や表紙の取得などの外部サービス照会、および任意の Google Drive バックアップに使用します。</li>
+        <li><strong>カメラ（任意）</strong>: ISBN バーコードスキャンを使うときだけカメラ権限を求めます。バーコードの認識は端末内で処理され、カメラの映像は外部に送信・保存されません。</li>
+        <li><strong>写真・ファイル（任意）</strong>: 表紙画像の登録やバックアップの保存・復元のため、利用者が直接選んだファイルにのみアクセスします。端末の写真全体を読み取ることはありません。</li>
+        <li><strong>共有（Android）</strong>: 他のアプリから「共有」で送られたテキストや画像を書斎への登録に利用できます。</li>
+        <li>権限は端末の設定でいつでも拒否・取り消しができ、その場合は当該権限が必要な機能だけが利用できなくなります。</li>
+      </ul>
+
+      <h2 id="s-ja-8"><span class="n">08</span>情報の保管・削除と利用者の権利</h2>
+      <ul>
+        <li>アプリのデータは端末内にのみあるため、利用者がアプリ内で書籍・メモ・表紙を編集・削除したり、端末の設定でアプリデータを削除したり、アプリを削除したりすると、すべての書斎データが消去されます。</li>
+        <li>端末内に保存されたデータの管理責任は利用者にあります。アプリの削除、端末の初期化・紛失・故障などでデータが失われた場合、運営者は復元できません。Google Drive バックアップをオンにしていた場合は、同じ Google アカウントで復元できます。</li>
+        <li>利用者がメールでお問い合わせを送った場合、運営者は応答に必要な範囲でのみ送信者のメールアドレスとお問い合わせ内容を確認し、応答が終わり次第、遅滞なく削除します。</li>
+        <li>運営者は利用者の個人情報を保管しないため、端末内の書斎データに関する開示・訂正・削除・処理停止などの権利は、利用者がアプリ内で直接行使します。</li>
+      </ul>
+
+      <h2 id="s-ja-9"><span class="n">09</span>国外への移転</h2>
+      <ul>
+        <li>本アプリは、「外部サービスへの直接リクエスト」で案内した外部サービス（米国・日本に所在）および Google Drive（Google LLC、米国）へ、利用者が入力した検索語・ISBN などとバックアップファイルを<strong>端末から直接</strong>送信することがあります。これは利用者が当該機能を使うときに端末とサービスとの間で行われる送信であり、運営者が利用者データを収集して国外へ移転するものではありません。</li>
+        <li><strong>移転する項目</strong>: 検索語、ISBN、書籍の識別子、（利用者が API キーを入力した場合）API キー、（Google Drive バックアップをオンにした場合）バックアップファイル</li>
+        <li><strong>移転の時期・方法</strong>: 利用者が当該機能を使用する時点で HTTPS により暗号化して送信</li>
+        <li><strong>移転先</strong>: Open Library（Internet Archive）、国立国会図書館、openBD プロジェクト、Google LLC</li>
+      </ul>
+
+      <h2 id="s-ja-10"><span class="n">10</span>子どもに関する個人情報</h2>
+      <p>運営者は、子どもを含め、誰の個人情報もサーバーに収集しません。本アプリは13歳未満の子ども（またはお住まいの国・地域が定める年齢）を主な対象としておらず、子どもが利用しても運営者が個人情報を収集することはありません。保護者の方でご不明な点があれば <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> までご連絡ください。</p>
+
+      <h2 id="s-ja-11"><span class="n">11</span>安全管理措置</h2>
+      <ul>
+        <li>運営者は本アプリを通じて個人情報を収集・保管しません。</li>
+        <li>本アプリは、端末のオペレーティングシステムが提供するアプリ専用の保存領域にデータを保存し、他のアプリが書斎データにアクセスできないようにします。</li>
+        <li>利用者が入力した API キーは端末内にのみ保存され、当該サービスへのリクエスト以外には使用されません。</li>
+        <li>端末のロック・パスワードの設定やバックアップファイルの保管など、端末とバックアップのセキュリティは利用者の責任で行っていただきます。</li>
+      </ul>
+
+      <h2 id="s-ja-12"><span class="n">12</span>本ポリシーの変更</h2>
+      <ul>
+        <li>本ポリシーは、法令の変更やアプリ機能の変更などに応じて改定されることがあります。</li>
+        <li>本ポリシーを改定するときは、施行日の7日前から（利用者に不利益となる変更や重要な変更は30日前から）このページに公開し、施行日と改定内容をお知らせします。</li>
+        <li>改定後のポリシーは施行日から適用され、文書上部に施行日と最終改定日を表示します。</li>
+      </ul>
+
+      <h2 id="s-ja-13"><span class="n">13</span>お問い合わせ</h2>
+      <p>本ポリシーや本アプリの情報の取り扱いに関するお問い合わせ・ご意見は、下記までご連絡ください。</p>
+      <ul>
+        <li><strong>運営者</strong>: Oh Sangyoon（OBAYA）</li>
+        <li><strong>メール</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>ウェブサイト</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">本プライバシーポリシーは 2027年1月1日から施行します。</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ 简体中文 -->
+  <article class="doc" id="doc-zh" data-l="zh" lang="zh" role="tabpanel" aria-labelledby="tab-zh" hidden>
+    <header class="dochead">
+      <div class="kicker">法律声明</div>
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期 2027年1月1日 · 最后更新 2027年1月1日 · 版本 1.0</p>
+      <dl class="facts">
+        <div><dt>应用</dt><dd>My Library for Book（付费版）· My Library for Book Lite（精简版）</dd></div>
+        <div><dt>应用包名</dt><dd>kr.obaya.mylibrary.book（付费版）· kr.obaya.mylibrary.book.lite（精简版）</dd></div>
+        <div><dt>运营者</dt><dd>Oh Sangyoon（OBAYA）</dd></div>
+        <div><dt>联系方式</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">要点速览</div>
+        <ul>
+          <li>书斋数据（书籍列表、笔记、读毕次数、封面图片等）<strong>仅保存在您自己的设备中</strong>。</li>
+          <li>运营者不运营服务器，不收集、不保存您的个人信息。</li>
+          <li>应用不包含广告、行为分析或追踪工具。</li>
+          <li>Google Drive 备份<strong>仅在您亲自开启后</strong>使用，保存在您本人的 Google 账号中，运营者无法访问。</li>
+          <li>书籍搜索和封面查询由设备直接向公开书目服务（Open Library、日本国立国会图书馆、openBD）请求。Google Books 仅在您输入自己的 API 密钥后才会使用。</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="目录">
+        <div class="t">目录</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-zh-1">适用范围</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-2">运营者与联系方式</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-3">保存在设备中的信息</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-4">运营者不收集的信息</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-5">向外部服务发起的直接请求</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-6">可选的云备份（Google Drive）</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-7">设备权限的使用</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-8">信息保存、删除与您的权利</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-9">境外传输</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-10">儿童个人信息</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-11">安全保障措施</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-12">本政策的变更</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-13">联系方式</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-zh-1"><span class="n">01</span>适用范围</h2>
+      <p>本隐私政策（以下简称“本政策”）适用于 Oh Sangyoon（以下简称“运营者”）提供的个人书斋管理应用 <strong>My Library for Book</strong>（付费版，应用包名 <code>kr.obaya.mylibrary.book</code>）和 <strong>My Library for Book Lite</strong>（精简版，应用包名 <code>kr.obaya.mylibrary.book.lite</code>）（以下统称“本应用”）。本应用在 Android 和 Windows 上提供。</p>
+      <p>本政策同样适用于运营者的网站（https://obaya.co.kr）。Google Play、Microsoft Store 等应用商店以及您从本应用跳转到的外部网站对信息的处理，适用各经营者自己的政策。</p>
+
+      <h2 id="s-zh-2"><span class="n">02</span>运营者与联系方式</h2>
+      <ul>
+        <li><strong>运营者</strong>：Oh Sangyoon（OBAYA）</li>
+        <li><strong>电子邮箱</strong>：<a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>网站</strong>：<a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p>有关个人信息处理的咨询和请求请发送至上述邮箱。我们会在收到后尽快回复，最迟不超过7日。</p>
+
+      <h2 id="s-zh-3"><span class="n">03</span>保存在设备中的信息</h2>
+      <p>本应用是个人书斋管理工具，仅将以下信息保存在您设备中应用专用的存储空间（SQLite 数据库和封面图片文件）内。运营者不会接收这些信息，也无法查看。</p>
+      <ul>
+        <li><strong>书斋数据</strong>：书名、作者、出版社、出版日期、ISBN、类型、分类、简介，持有状态、阅读平台、评分、笔记、划线、读毕次数、阅读次数、最后阅读时间等</li>
+        <li><strong>封面图片</strong>：您通过拍摄、上传、粘贴、分享或输入网址登记的封面，以及从外部书目服务获取的封面文件</li>
+        <li><strong>设置信息</strong>：书斋语言（韩语、英语、日语、中文）、显示设置、备份设置，以及您亲自输入的外部 API 密钥（可选）</li>
+        <li><strong>临时文件</strong>：用于生成备份文件和校验恢复的临时文件（任务完成后会被清理）</li>
+      </ul>
+
+      <h2 id="s-zh-4"><span class="n">04</span>运营者不收集的信息</h2>
+      <ul>
+        <li>本应用不要求注册或登录，不收集姓名、电话号码、电子邮箱地址或账号信息（您自己发送咨询邮件的除外）。</li>
+        <li>不请求位置信息、通讯录、通话记录或设备全部照片的访问权限。</li>
+        <li>不包含第三方广告 SDK、行为分析或使用统计收集工具、自动错误上报（崩溃报告）工具。</li>
+        <li>运营者不为本应用运营任何服务器，不收集、存储、出售或提供用户数据。</li>
+      </ul>
+
+      <h2 id="s-zh-5"><span class="n">05</span>向外部服务发起的直接请求</h2>
+      <p>当您搜索、登记书籍或获取封面、简介时，本应用会从设备<strong>直接</strong>向公开的外部服务发起请求。运营者不中转这些请求，也不保存其结果。</p>
+      <p>此时发送的内容包括搜索词（书名、作者、ISBN 等）、所查询书籍的标识符，以及用于标识服务的 User-Agent（例如 <code>MyLibrary (support@obaya.co.kr)</code>）。与一般上网一样，服务提供者可以获知您的 IP 地址和请求时间。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>外部服务</th><th>请求时机</th><th>发送内容</th><th>提供者（所在地）</th></tr></thead>
+          <tbody>
+            <tr><td>Open Library<br><code>openlibrary.org</code></td><td>书籍搜索、详情查询、获取封面</td><td>搜索词（书名、作者等）、书籍标识符</td><td>Internet Archive（美国）</td></tr>
+            <tr><td>NDL Search（日本国立国会图书馆）<br><code>ndlsearch.ndl.go.jp</code></td><td>日语书籍搜索、详情查询、封面确认</td><td>搜索词、ISBN</td><td>日本国立国会图书馆（日本）</td></tr>
+            <tr><td>openBD<br><code>api.openbd.jp</code></td><td>按 ISBN 辅助查询书目信息</td><td>ISBN</td><td>openBD 项目（日本）</td></tr>
+            <tr><td>Google Books API<br><code>googleapis.com/books</code></td><td>仅当您在 <strong>⚙ 设置 → 高级选项</strong> 中输入本人的 API 密钥时</td><td>搜索词、ISBN、您的 API 密钥</td><td>Google LLC（美国）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>封面图片同样直接从上述服务的图片服务器获取。本应用可能提供外部书店搜索页面的链接以便查找书籍，打开链接会跳转到设备的浏览器或相应应用（网址中可能包含搜索词）。各外部服务对信息的处理适用其自身的隐私政策和使用条件；因外部服务的状况（维护、政策变更、请求限制等），查询可能受到限制。</p>
+      <p class="note">本应用使用 Open Library 的书籍数据，并注明来源 <a href="https://openlibrary.org">openlibrary.org</a>。</p>
+
+      <h2 id="s-zh-6"><span class="n">06</span>可选的云备份（Google Drive）</h2>
+      <ul>
+        <li>仅在您在设置中<strong>亲自开启</strong>云备份时，本应用才会请您登录 Google 账号并同意权限，然后将备份文件保存到您本人 Google Drive 中<strong>应用专用文件夹</strong>（<code>appDataFolder</code>，权限 <code>drive.appdata</code>）并从中恢复。</li>
+        <li>备份文件是包含书斋数据库和封面图片的 ZIP 文件，应用最多保存 3 份（最新备份与按日期备份合计）。</li>
+        <li>应用专用文件夹不会显示在 Google Drive 的普通界面中，只有本应用可以访问。运营者无法访问该文件夹和备份文件，也不会收到备份文件的副本。</li>
+        <li>本应用保存在 Google Drive 的内容：备份文件（ZIP）、文件信息（应用版本、备份时间、书籍数量等），以及用于保持登录的 OAuth 令牌（仅保存在设备中）。</li>
+        <li>Google 对信息的处理适用 Google 隐私权政策及 Google API 服务用户数据政策（包括有限使用要求）。</li>
+        <li><strong>解除关联或删除</strong>：① 在本应用设置中选择“解除关联”；② 在 Google 账号的“安全”→“第三方应用和服务”中移除本应用的访问权限；③ 在备份列表中直接删除备份文件。删除本应用时，设备上的 OAuth 令牌和备份设置也会一并删除。</li>
+      </ul>
+      <p class="note"><strong>请注意</strong>：由于应用专用文件夹不在 Google Drive 界面中显示，解除关联或删除应用后，Drive 中的备份数据可能无法再使用。建议对重要数据同时保留手动 ZIP 备份。精简版与付费版是不同的应用，不共享同一个应用专用文件夹。从精简版迁移到付费版时，请使用手动 ZIP 备份。</p>
+
+      <h2 id="s-zh-7"><span class="n">07</span>设备权限的使用</h2>
+      <ul>
+        <li><strong>互联网/网络</strong>：用于书籍搜索、获取封面等外部服务查询，以及可选的 Google Drive 备份。</li>
+        <li><strong>相机（可选）</strong>：仅在您使用 ISBN 条形码扫描时才请求相机权限。条形码识别在设备内处理，相机画面不会被发送或保存。</li>
+        <li><strong>照片/文件（可选）</strong>：仅为登记封面、保存或恢复备份而访问您亲自选择的文件。本应用不会读取设备的全部照片。</li>
+        <li><strong>分享（Android）</strong>：可以使用其他应用通过“分享”发送的文字和图片登记到书斋。</li>
+        <li>您可以随时在设备设置中拒绝或撤回权限；此时仅需要该权限的功能将无法使用。</li>
+      </ul>
+
+      <h2 id="s-zh-8"><span class="n">08</span>信息保存、删除与您的权利</h2>
+      <ul>
+        <li>由于应用数据仅存在于设备中，您在应用内编辑或删除书籍、笔记、封面，在设备设置中清除应用数据，或卸载本应用，都会使全部书斋数据被删除。</li>
+        <li>保存在设备中的数据由您自行负责保管。因卸载应用、重置设备、设备丢失或故障等导致数据丢失时，运营者无法恢复。若您已开启 Google Drive 备份，可使用同一 Google 账号恢复。</li>
+        <li>若您通过电子邮件发送咨询，运营者仅在回复所需范围内查看发件人邮箱地址和咨询内容，并在回复完成后立即删除。</li>
+        <li>运营者不保存您的个人信息，因此对设备中书斋数据的查阅、更正、删除、停止处理等权利，由您在应用内直接行使。</li>
+      </ul>
+
+      <h2 id="s-zh-9"><span class="n">09</span>境外传输</h2>
+      <ul>
+        <li>本应用可能在您使用相关功能时，<strong>从设备直接</strong>向“向外部服务发起的直接请求”中列明的外部服务（位于美国、日本）以及 Google Drive（Google LLC，美国）发送您输入的搜索词、ISBN 等以及备份文件。这是您使用该功能时设备与服务之间的传输，并非运营者收集后将您的数据传输至境外。</li>
+        <li><strong>传输项目</strong>：搜索词、ISBN、书籍标识符、（您输入 API 密钥时）API 密钥、（开启 Google Drive 备份时）备份文件</li>
+        <li><strong>传输时机与方式</strong>：在您使用相关功能时，通过 HTTPS 加密传输</li>
+        <li><strong>接收方</strong>：Open Library（Internet Archive）、日本国立国会图书馆、openBD 项目、Google LLC</li>
+      </ul>
+
+      <h2 id="s-zh-10"><span class="n">10</span>儿童个人信息</h2>
+      <p>运营者不在服务器上收集任何人（包括儿童）的个人信息。本应用并非主要以不满14周岁的儿童为对象，即使儿童使用本应用，运营者也不会收集其个人信息。监护人如有疑问，请联系 <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a>。</p>
+
+      <h2 id="s-zh-11"><span class="n">11</span>安全保障措施</h2>
+      <ul>
+        <li>运营者不通过本应用收集或保存个人信息。</li>
+        <li>本应用将数据保存在设备操作系统提供的应用专用存储空间中，使其他应用无法访问书斋数据。</li>
+        <li>您输入的 API 密钥仅保存在设备中，仅用于向该服务的请求。</li>
+        <li>设备锁屏、密码的设置以及备份文件的保管等设备与备份安全由您自行负责。</li>
+      </ul>
+
+      <h2 id="s-zh-12"><span class="n">12</span>本政策的变更</h2>
+      <ul>
+        <li>本政策可能因法律法规或应用功能的变化而修订。</li>
+        <li>修订本政策时，我们将自生效日期前 7 日起（对用户不利或重大变更自 30 日起）在本页面公布，并说明生效日期与修订内容。</li>
+        <li>修订后的政策自生效日期起适用，本文件顶部会显示生效日期和最后更新日期。</li>
+      </ul>
+
+      <h2 id="s-zh-13"><span class="n">13</span>联系方式</h2>
+      <p>有关本政策或本应用信息处理的咨询与建议，请通过以下方式联系我们：</p>
+      <ul>
+        <li><strong>运营者</strong>：Oh Sangyoon（OBAYA）</li>
+        <li><strong>电子邮箱</strong>：<a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>网站</strong>：<a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">本隐私政策自 2027年1月1日起生效。</p>
+    </div>
+  </article>
+</main>
+<footer class="ft"><div>© 2027 OBAYA · My Library for Book</div><nav aria-label="Footer"><a href="privacy.html"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a href="terms.html"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a><a href="https://obaya.co.kr">obaya.co.kr</a></nav></footer>
+
+<script>
+(function () {
+  var LANGS = ['ko', 'en', 'ja', 'zh'];
+  var DOC = document.documentElement.getAttribute('data-doc') || 'privacy';
+  var TITLES = {"privacy": {"ko": "개인정보처리방침 · My Library for Book", "en": "Privacy Policy · My Library for Book", "ja": "プライバシーポリシー · My Library for Book", "zh": "隐私政策 · My Library for Book"}};
+  var DESCS = {"privacy": {"ko": "My Library for Book(개인 서재 관리 앱) 개인정보처리방침 — 서재 데이터는 이용자 기기 안에만 저장되며, 운영자는 개인정보를 수집하지 않습니다.", "en": "Privacy Policy for My Library for Book — your library data stays on your device; the operator collects no personal information.", "ja": "My Library for Book プライバシーポリシー — 書斎データは端末内にのみ保存され、運営者は個人情報を収集しません。", "zh": "My Library for Book 隐私政策 — 书斋数据仅保存在您的设备中，运营者不收集个人信息。"}};
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var docs = {};
+  LANGS.forEach(function (l) { docs[l] = document.getElementById('doc-' + l); });
+
+  function applyLabels(lang) {
+    var els = document.querySelectorAll('[data-l]');
+    for (var i = 0; i < els.length; i++) {
+      els[i].hidden = els[i].getAttribute('data-l') !== lang;
+    }
+  }
+
+  function show(lang, opts) {
+    opts = opts || {};
+    if (LANGS.indexOf(lang) < 0) lang = 'ko';
+    applyLabels(lang);
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-lang') === lang;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    LANGS.forEach(function (l) { if (docs[l]) docs[l].hidden = (l !== lang); });
+    document.documentElement.lang = lang;
+    if (TITLES[DOC] && TITLES[DOC][lang]) document.title = TITLES[DOC][lang];
+    var md = document.querySelector('meta[name="description"]');
+    if (md && DESCS[DOC] && DESCS[DOC][lang]) md.setAttribute('content', DESCS[DOC][lang]);
+    if (opts.writeHash) {
+      try { history.replaceState(null, '', '#' + lang); }
+      catch (e) { location.hash = lang; }
+    }
+  }
+
+  function fromHash() {
+    var h = String(location.hash || '').replace(/^#/, '').toLowerCase();
+    return LANGS.indexOf(h) >= 0 ? h : null;
+  }
+
+  function detect() {
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'ko';
+    nav = String(nav).toLowerCase();
+    if (nav.indexOf('ja') === 0) return 'ja';
+    if (nav.indexOf('zh') === 0) return 'zh';
+    if (nav.indexOf('ko') === 0) return 'ko';
+    if (nav.indexOf('en') === 0) return 'en';
+    return 'ko';
+  }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t.getAttribute('data-lang'), { writeHash: true }); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var next = tabs[(i + d + tabs.length) % tabs.length];
+      next.focus();
+      show(next.getAttribute('data-lang'), { writeHash: true });
+    });
+  });
+
+  window.addEventListener('hashchange', function () {
+    var h = fromHash();
+    if (h) show(h, { writeHash: false });
+  });
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('button.toc-a') : null;
+    if (!a) return;
+    e.preventDefault();
+    var el = document.getElementById(a.getAttribute('data-target'));
+    if (el) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  show(fromHash() || detect(), { writeHash: true });
+})();
+</script>
+</body>
+</html>

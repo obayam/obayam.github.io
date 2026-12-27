@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="ko" data-doc="terms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이용약관 · My Library for Book</title>
+<meta name="description" content="My Library for Book(개인 서재 관리 앱) 이용약관 — 사용 허락, 구매·환불, 외부 서비스, 책임의 한계.">
+<meta name="theme-color" content="#070b13">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://obaya.co.kr/legal/terms.html">
+<link rel="alternate" hreflang="ko" href="https://obaya.co.kr/legal/terms.html#ko">
+<link rel="alternate" hreflang="en" href="https://obaya.co.kr/legal/terms.html#en">
+<link rel="alternate" hreflang="ja" href="https://obaya.co.kr/legal/terms.html#ja">
+<link rel="alternate" hreflang="zh-Hans" href="https://obaya.co.kr/legal/terms.html#zh">
+<link rel="alternate" hreflang="x-default" href="https://obaya.co.kr/legal/terms.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%237c8cff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* ==========================================================================
+   My Library for Book — Legal pages (privacy.html / terms.html)
+   Dark library tone matching obaya.co.kr · Pretendard · 4 languages (ko/en/ja/zh)
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:root {
+  --bg: #070b13;
+  --panel: rgba(255, 255, 255, .035);
+  --line: rgba(255, 255, 255, .09);
+  --line-soft: rgba(255, 255, 255, .07);
+  --text: #eef1f7;
+  --body: #c9d1e3;
+  --muted: #8d97ad;
+  --faint: #7f8aa3;
+  --accent: #7c8cff;
+  --accent-soft: #9aa7ff;
+  --teal: #38d9c6;
+  --warn: #ffb86b;
+  --maxw: 880px;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic",
+    "Malgun Gothic", "Noto Sans JP", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(17px, 0.45vw + 15.2px, 20px);
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+html[lang="ko"] .doc-body { word-break: keep-all; }
+html[lang="ko"] h1, html[lang="ko"] h2 { word-break: keep-all; }
+html[lang="ja"] .doc-body { line-break: strict; overflow-wrap: anywhere; }
+html[lang="zh"] .doc-body { overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+a { color: var(--accent-soft); text-decoration: underline; text-decoration-color: rgba(124, 140, 255, .42); text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover { color: #c7ceff; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 8px; }
+img, svg { max-width: 100%; }
+
+/* ---------- background ---------- */
+.bg {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(46rem 30rem at 12% 4%, rgba(124, 140, 255, .16), transparent 62%),
+    radial-gradient(40rem 28rem at 90% 92%, rgba(56, 217, 198, .09), transparent 64%),
+    linear-gradient(180deg, #070b13 0%, #080c15 100%);
+}
+.bg::after {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, .028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, .028) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at 50% 16%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at 50% 16%, #000 0%, transparent 72%);
+}
+
+/* ---------- top bar ---------- */
+.bar {
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(7, 11, 19, .8);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom: 1px solid var(--line);
+}
+.bar-in {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 10px clamp(14px, 4vw, 28px);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px 18px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .55em; min-height: 40px;
+  text-decoration: none; color: var(--text); font-weight: 800;
+  letter-spacing: .14em; font-size: .88rem;
+}
+.brand .logo { width: 22px; height: 22px; flex: none; }
+.brand .sub { font-weight: 500; letter-spacing: .01em; color: var(--muted); font-size: .8rem; }
+.switch { display: flex; gap: 6px; flex-wrap: wrap; }
+.sw {
+  display: inline-flex; align-items: center; min-height: 40px;
+  padding: .3em .9em; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  text-decoration: none; color: #aeb8ce;
+  font-size: .84rem; font-weight: 600; letter-spacing: .01em; white-space: nowrap;
+}
+.sw:hover { color: #fff; border-color: rgba(255, 255, 255, .22); }
+.sw.on {
+  color: #0b1020;
+  background: linear-gradient(180deg, #b8c1ff, #7c8cff);
+  border-color: transparent;
+  box-shadow: 0 10px 22px -14px rgba(124, 140, 255, .9);
+}
+
+/* ---------- draft notice (remove for launch) ---------- */
+.draft { background: rgba(255, 184, 107, .08); border-bottom: 1px solid rgba(255, 184, 107, .22); color: #efd3ac; }
+.draft-in {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 9px clamp(14px, 4vw, 28px);
+  display: flex; flex-wrap: wrap; gap: .35em .7em; align-items: baseline;
+  font-size: .86rem; line-height: 1.6;
+}
+.draft-tag {
+  flex: none; font-weight: 700; letter-spacing: .08em; font-size: .76rem;
+  color: var(--warn); border: 1px solid rgba(255, 184, 107, .45);
+  border-radius: 6px; padding: 0 .5em;
+}
+
+/* ---------- layout ---------- */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 4vw, 28px) 40px; }
+.tabs-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: clamp(18px, 3.4vw, 30px) 0 14px; }
+.tabs {
+  display: inline-flex; gap: 4px; padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid var(--line);
+  max-width: 100%; flex-wrap: wrap;
+}
+.tab {
+  appearance: none; -webkit-appearance: none;
+  border: 0; background: transparent; color: #aeb8ce;
+  font: inherit; font-size: .92rem; font-weight: 650; letter-spacing: .01em;
+  min-height: 44px; padding: .35em 1.05em; border-radius: 999px; cursor: pointer;
+  white-space: nowrap;
+}
+.tab:hover { color: #fff; }
+.tab[aria-selected="true"] {
+  color: #fff;
+  background: linear-gradient(180deg, #2c3559, #1b223c);
+  box-shadow: inset 0 0 0 1px rgba(124, 140, 255, .5), 0 8px 20px -14px rgba(124, 140, 255, .8);
+}
+
+/* ---------- document head card ---------- */
+.doc { margin-top: 4px; }
+.dochead {
+  padding: clamp(20px, 4vw, 38px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .022));
+  box-shadow: 0 30px 80px -50px rgba(0, 0, 0, .9);
+}
+.kicker {
+  display: inline-flex; align-items: center; gap: .6em;
+  font-size: .76rem; font-weight: 700; letter-spacing: .2em; color: var(--teal);
+}
+.kicker::before { content: ""; width: 18px; height: 1px; background: currentColor; opacity: .8; }
+h1 {
+  margin: .2em 0 .1em;
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  line-height: 1.22; font-weight: 800; letter-spacing: -.01em;
+  background: linear-gradient(180deg, #ffffff 0%, #c9d3ee 70%, #9aa8cb 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+html[lang="ko"] h1 { letter-spacing: -.03em; }
+.meta { margin: .45em 0 0; color: var(--muted); font-size: .92rem; }
+.facts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px 24px; margin: 1.15em 0 0; padding: 1.05em 0 0;
+  border-top: 1px solid var(--line-soft);
+}
+.facts div { min-width: 0; }
+.facts dt { font-size: .76rem; letter-spacing: .06em; color: var(--faint); font-weight: 650; }
+.facts dd { margin: .08em 0 0; font-size: .94rem; color: #d7ddeb; overflow-wrap: anywhere; }
+
+/* ---------- document body card ---------- */
+.doc-body {
+  margin-top: clamp(14px, 2.4vw, 22px);
+  padding: clamp(18px, 3.6vw, 38px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .028);
+}
+.doc-body > :first-child { margin-top: 0; }
+.doc-body h2 {
+  display: flex; align-items: baseline; gap: .62em;
+  margin: 2.1em 0 .5em; padding-top: 1.15em;
+  border-top: 1px solid var(--line-soft);
+  font-size: clamp(1.16rem, .9vw + 1rem, 1.42rem);
+  line-height: 1.42; color: #fff; font-weight: 750; letter-spacing: -.01em;
+  scroll-margin-top: 96px;
+}
+.doc-body h2 .n {
+  flex: none; font-size: .8em; font-weight: 800; color: var(--teal);
+  letter-spacing: .04em; font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+/* Section labels: "제1조" / "Section 1" / "第1条" — keep titles aligned across clauses */
+html[lang="ko"] .doc-body h2 .n,
+html[lang="ja"] .doc-body h2 .n,
+html[lang="zh"] .doc-body h2 .n { min-width: 3.4em; }
+html[lang="en"] .doc-body h2 .n { min-width: 5.4em; letter-spacing: .02em; }
+.doc-body h3 { margin: 1.4em 0 .3em; font-size: 1.04em; font-weight: 700; color: var(--text); }
+.doc-body p { margin: .55em 0; color: var(--body); }
+.doc-body ul, .doc-body ol { margin: .45em 0 .8em; padding-left: 1.3em; color: var(--body); }
+.doc-body li { margin: .34em 0; }
+.doc-body li::marker { color: var(--accent); }
+.doc-body strong { color: #fff; font-weight: 650; }
+.doc-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em; color: #cfd7ee;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 6px; padding: .06em .38em; overflow-wrap: anywhere;
+}
+.doc-end { margin-top: 2.2em; padding-top: 1.1em; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: .92rem; }
+
+/* key-points callout */
+.callout {
+  margin: 1.2em 0 1.5em; padding: 1.05em 1.2em;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 217, 198, .26);
+  background: linear-gradient(180deg, rgba(56, 217, 198, .1), rgba(56, 217, 198, .035));
+}
+.callout .t { font-weight: 750; color: #9ff3e8; font-size: .92rem; letter-spacing: .04em; margin-bottom: .25em; }
+.callout ul { margin: .2em 0 0; padding-left: 1.2em; }
+.callout li { color: #d9f5f1; }
+.callout li::marker { color: var(--teal); }
+
+/* note box */
+.note {
+  margin: 1em 0; padding: .85em 1.05em;
+  border-radius: 0 14px 14px 0; border-left: 3px solid var(--accent);
+  background: rgba(124, 140, 255, .08); color: #cdd5ea; font-size: .95em;
+}
+
+/* table of contents */
+.toc {
+  margin: 1.1em 0 1.4em; padding: 1em 1.2em;
+  border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, .02);
+}
+.toc .t { font-size: .78rem; font-weight: 700; letter-spacing: .12em; color: var(--muted); margin-bottom: .3em; }
+.toc ol { margin: 0; padding-left: 0; list-style: none; columns: 2; column-gap: 2em; }
+.toc .tn { color: var(--teal); font-weight: 700; margin-right: .5em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 680px) { .toc ol { columns: 1; } }
+.toc li { margin: .16em 0; break-inside: avoid; font-size: .93em; }
+button.toc-a {
+  appearance: none; -webkit-appearance: none; background: none; border: 0; padding: 0;
+  font: inherit; color: #c5cde2; cursor: pointer; text-align: left; line-height: 1.6;
+}
+button.toc-a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+/* tables */
+.table-wrap {
+  margin: .9em 0 1.1em; border: 1px solid var(--line); border-radius: 16px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: .9em; line-height: 1.62; }
+th, td { padding: .68em .85em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line-soft); }
+th { font-weight: 700; color: var(--text); background: rgba(255, 255, 255, .045); }
+tr:last-child td { border-bottom: 0; }
+td { color: var(--body); }
+.table-wrap code { white-space: nowrap; overflow-wrap: normal; }
+
+/* narrow screens: compact sticky bar (keep brand + document switch on one line) */
+@media (max-width: 600px) {
+  .brand { letter-spacing: .1em; font-size: .82rem; min-height: 34px; }
+  .brand .sub { display: none; }
+  .bar-in { padding-top: 7px; padding-bottom: 7px; gap: 6px 10px; }
+  .switch { gap: 4px; }
+  .sw { min-height: 36px; padding: .2em .72em; font-size: .8rem; }
+  .doc-body h2 { scroll-margin-top: 74px; }
+}
+
+/* ---------- footer ---------- */
+.ft {
+  max-width: var(--maxw); margin: 0 auto;
+  padding: 6px clamp(14px, 4vw, 28px) 56px;
+  color: var(--faint); font-size: .86rem; line-height: 1.7;
+  display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; justify-content: space-between;
+}
+.ft a { color: #aeb8ce; }
+.ft nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+
+/* ---------- print ---------- */
+@media print {
+  .bg, .bar, .draft, .tabs-row, .ft, .toc { display: none !important; }
+  body { background: #fff !important; color: #111; font-size: 11pt; line-height: 1.6; }
+  .wrap { max-width: none; padding: 0; }
+  .dochead, .doc-body { border: 0; box-shadow: none; background: #fff; padding: 0; border-radius: 0; }
+  .dochead h1 { -webkit-text-fill-color: #111; color: #111; background: none; }
+  .doc-body h2 { color: #111; border-color: #ccc; }
+  .doc-body p, .doc-body li, .doc-body td, .doc-body strong, .doc-body .meta, .facts dd { color: #222; }
+  .doc-body h2 .n, .kicker, .callout .t { color: #0a6b60; }
+  .callout { background: #f3fbfa; border-color: #9ad9d0; }
+  .callout li { color: #222; }
+  .note { background: #f4f5fb; color: #222; }
+  a { color: #111; }
+  .doc-body h2 { break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<!-- top bar: brand + document switch (privacy.html <-> terms.html) -->
+<header class="bar"><div class="bar-in"><a class="brand" href="https://obaya.co.kr" aria-label="OBAYA — My Library for Book"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#0d1322"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7c8cff" stroke-width="4"/></svg><span>OBAYA</span><span class="sub">My Library for Book</span></a><nav class="switch" aria-label="Legal documents"><a class="sw" href="privacy.html"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a class="sw on" href="terms.html" aria-current="page"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a></nav></div></header>
+<!-- draft notice: delete this single block before official publication -->
+<div class="draft" role="note"><div class="draft-in"><span class="draft-tag" data-l="ko">초안</span><span data-l="ko">이 문서는 검토용 초안입니다. 정식 공개 전에 최종 문구와 시행일을 확인해 주세요.</span><span class="draft-tag" data-l="en" hidden>DRAFT</span><span data-l="en" hidden>This document is a draft for review. Final wording and the effective date will be confirmed before publication.</span><span class="draft-tag" data-l="ja" hidden>草案</span><span data-l="ja" hidden>この文書は確認用の草案です。正式公開前に最終文言と施行日を確定します。</span><span class="draft-tag" data-l="zh" hidden>草稿</span><span data-l="zh" hidden>本文件为供审阅的草稿。正式发布前将确认最终文本与生效日期。</span></div></div>
+<main class="wrap">
+  <div class="tabs-row">
+    <div class="tabs" role="tablist" aria-label="Language / 언어">
+      <button type="button" class="tab" role="tab" id="tab-ko" data-lang="ko" aria-controls="doc-ko" aria-selected="true">한국어</button>
+      <button type="button" class="tab" role="tab" id="tab-en" data-lang="en" aria-controls="doc-en" aria-selected="false" tabindex="-1">English</button>
+      <button type="button" class="tab" role="tab" id="tab-ja" data-lang="ja" aria-controls="doc-ja" aria-selected="false" tabindex="-1">日本語</button>
+      <button type="button" class="tab" role="tab" id="tab-zh" data-lang="zh" aria-controls="doc-zh" aria-selected="false" tabindex="-1">简体中文</button>
+    </div>
+  </div>
+
+  <!-- ================================================================ 한국어 -->
+  <article class="doc" id="doc-ko" data-l="ko" lang="ko" role="tabpanel" aria-labelledby="tab-ko">
+    <header class="dochead">
+      <div class="kicker">법적 고지</div>
+      <h1>이용약관</h1>
+      <p class="meta">시행일 2027년 1월 1일 · 최종 개정일 2027년 1월 1일 · 버전 1.0</p>
+      <dl class="facts">
+        <div><dt>앱</dt><dd>My Library for Book(유료판) · My Library for Book Lite(라이트판)</dd></div>
+        <div><dt>패키지 ID</dt><dd>kr.obaya.mylibrary.book (유료판) · kr.obaya.mylibrary.book.lite (라이트판)</dd></div>
+        <div><dt>운영자</dt><dd>오상윤 (OBAYA)</dd></div>
+        <div><dt>연락처</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">핵심 요약</div>
+        <ul>
+          <li>이 약관은 오상윤(OBAYA)이 제공하는 개인 서재 관리 앱 <strong>My Library for Book</strong>의 이용 조건을 정합니다.</li>
+          <li>앱은 개인적 목적의 사용을 위해 제공되며, 구매·결제·환불은 <strong>Google Play와 Microsoft Store의 정책</strong>을 따릅니다.</li>
+          <li>서재 데이터는 이용자 기기에만 저장되며, <strong>백업과 관리 책임은 이용자</strong>에게 있습니다.</li>
+          <li>도서 정보·표지·줄거리는 외부 서비스와 각 권리자의 것이며, 앱은 이를 판매하지 않습니다.</li>
+          <li>앱은 '현재 제공되는 상태 그대로(있는 그대로)' 제공되며, 법령이 허용하는 범위에서 운영자의 책임이 제한됩니다.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="목차">
+        <div class="t">목차</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-ko-1"><span class="tn">제1조</span>목적과 적용</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-2"><span class="tn">제2조</span>운영자 정보</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-3"><span class="tn">제3조</span>용어의 정의</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-4"><span class="tn">제4조</span>사용 허락</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-5"><span class="tn">제5조</span>구매·결제·환불</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-6"><span class="tn">제6조</span>이용자의 의무</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-7"><span class="tn">제7조</span>서재 데이터와 이용자 등록 콘텐츠</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-8"><span class="tn">제8조</span>외부 서비스와 콘텐츠</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-9"><span class="tn">제9조</span>클라우드 백업(Google Drive)</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-10"><span class="tn">제10조</span>앱의 변경·중단</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-11"><span class="tn">제11조</span>보증의 부인과 책임의 제한</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-12"><span class="tn">제12조</span>이용 종료</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-13"><span class="tn">제13조</span>약관의 변경</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-14"><span class="tn">제14조</span>준거법과 분쟁 해결</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ko-15"><span class="tn">제15조</span>문의</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-ko-1"><span class="n">제1조</span>목적과 적용</h2>
+      <ol>
+        <li>이 이용약관(이하 "약관")은 오상윤(이하 "운영자")이 제공하는 개인 서재 관리 앱 <strong>My Library for Book</strong> 및 <strong>My Library for Book Lite</strong>(이하 통틀어 "앱")의 설치·이용에 관한 운영자와 이용자 간의 권리·의무·책임을 정합니다.</li>
+        <li>앱은 Google Play 또는 Microsoft Store 등 앱 스토어를 통해 제공됩니다. 스토어의 이용 조건(Google Play 서비스 약관, Microsoft 서비스 계약 등)도 함께 적용됩니다. 이 약관이 스토어 정책이나 강행 법령과 충돌하는 경우 스토어 정책과 법령이 우선합니다.</li>
+        <li>이 약관에 동의하지 않는다면 앱을 설치·이용하지 않거나 앱을 삭제하여 이용을 종료할 수 있습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-2"><span class="n">제2조</span>운영자 정보</h2>
+      <ul>
+        <li><strong>명칭</strong>: OBAYA (운영자: 오상윤)</li>
+        <li><strong>이메일</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>웹사이트</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+
+      <h2 id="s-ko-3"><span class="n">제3조</span>용어의 정의</h2>
+      <ol>
+        <li>"앱": 운영자가 배포하는 개인 서재 관리 프로그램 My Library for Book(유료판) 및 My Library for Book Lite(라이트판)를 말합니다.</li>
+        <li>"이용자": 앱을 설치·이용하는 자(유료판 구매자를 포함합니다)를 말합니다.</li>
+        <li>"서재 데이터": 이용자가 앱에 기록·등록한 책 정보, 메모, 밑줄, 완독 회차, 표지 이미지 등 일체의 데이터를 말합니다.</li>
+        <li>"외부 서비스": Open Library, 일본 국립국회도서관(NDL Search), openBD, Google Books, Google Drive, 외부 서점 링크 등 앱이 직접 연결하는 제3자 서비스를 말합니다.</li>
+        <li>"콘텐츠": 외부 서비스가 제공하는 도서 서지 정보, 표지 이미지, 줄거리 등을 말합니다.</li>
+      </ol>
+
+      <h2 id="s-ko-4"><span class="n">제4조</span>사용 허락</h2>
+      <ol>
+        <li>운영자는 이용자에게 앱을 개인적·비영리적 목적으로 자신의 기기에서 사용할 수 있는 비독점적이며 양도·재판매·대여할 수 없는 권리를 부여합니다.</li>
+        <li>이용자는 앱의 전부 또는 일부를 복제·수정·번역·배포·판매하거나 리버스 엔지니어링·디컴파일해서는 안 됩니다. 다만 관련 법령이 허용하는 범위는 예외로 합니다.</li>
+        <li>앱에 포함된 오픈소스 소프트웨어에는 해당 라이선스가 적용됩니다.</li>
+      </ol>
+
+      <h2 id="s-ko-5"><span class="n">제5조</span>구매·결제·환불</h2>
+      <ol>
+        <li>유료판의 구매는 Google Play 또는 Microsoft Store를 통해 이루어지며, 결제 수단 정보는 운영자가 아닌 해당 스토어가 처리합니다.</li>
+        <li>가격·통화·세금은 스토어와 판매 지역에 따라 달라질 수 있으며, 구매 시 표시되는 금액을 따릅니다.</li>
+        <li>환불과 청약철회는 구매자(이용자)가 구매한 스토어의 환불 정책과 관련 법령에 따릅니다. 운영자는 스토어의 결제·환불 처리 권한을 갖지 않으므로, 환불 요청은 해당 스토어에 접수해야 합니다.</li>
+        <li>이용자(유료판 구매자 포함)가 스토어 계정을 변경·해지하거나 환불을 받으면 앱 이용 권리가 종료될 수 있습니다.</li>
+        <li>라이트판은 무료로 제공되며, 책 등록 권수 제한 등 일부 기능 제한이 있을 수 있습니다. 라이트판의 서재 데이터는 수동 ZIP 백업으로 유료판에 옮길 수 있습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-6"><span class="n">제6조</span>이용자의 의무</h2>
+      <ol>
+        <li>이용자는 관련 법령, 스토어 이용 약관, 이 약관을 준수해야 합니다.</li>
+        <li>이용자는 앱을 불법·부정한 목적으로 사용하거나 타인의 권리를 침해하는 콘텐츠를 등록해서는 안 됩니다.</li>
+        <li>이용자가 Google Books 등 외부 서비스의 API 키를 직접 입력하여 이용하는 경우, 해당 서비스의 약관과 정책을 준수할 책임은 이용자에게 있습니다.</li>
+        <li>이용자는 외부 서비스에 일괄적·자동적으로 과도한 요청을 보내는 등 외부 서비스에 부담을 주는 방식으로 앱을 사용해서는 안 됩니다.</li>
+      </ol>
+
+      <h2 id="s-ko-7"><span class="n">제7조</span>서재 데이터와 이용자 등록 콘텐츠</h2>
+      <ol>
+        <li>서재 데이터는 이용자의 기기에만 저장되며, 운영자는 이를 수집·열람하지 않습니다. 서재 데이터에 관한 권리는 이용자 또는 원 권리자에게 있습니다.</li>
+        <li>이용자가 직접 촬영·업로드·URL 입력·붙여넣기·공유 등으로 등록한 표지 이미지, 메모, 줄거리 등의 권리와 책임은 이용자에게 있습니다. 타인의 저작권을 침해하지 않도록 확인할 책임도 이용자에게 있습니다.</li>
+        <li>앱은 개인 서재 관리 도구이며, 도서·표지·줄거리 데이터베이스를 판매하거나 제공하지 않습니다.</li>
+        <li>기기 변경, 앱 삭제, 기기 고장 등으로 서재 데이터가 사라질 수 있으므로, 이용자는 백업 기능을 이용해 직접 백업을 유지할 책임이 있습니다. 운영자는 기기에 저장된 데이터의 백업·복구 책임을 지지 않습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-8"><span class="n">제8조</span>외부 서비스와 콘텐츠</h2>
+      <ol>
+        <li>서지 검색과 표지·줄거리 조회 기능은 외부 서비스에 직접 접속하는 방식이며, 운영자는 외부 서비스의 가용성·정확성·계속 제공을 보장하지 않습니다. 외부 서비스의 사정(점검, 정책 변경, 서비스 종료, 요청 제한 등)으로 기능이 일시 제한될 수 있습니다.</li>
+        <li>콘텐츠(도서 정보·표지·줄거리)의 저작권은 각 권리자(저자·출판사·외부 서비스 등)에게 있으며, 이용자는 개인적 열람과 정리 목적의 범위에서 이용해야 합니다.</li>
+        <li>앱은 Open Library의 도서 데이터를 사용하며 출처를 표기합니다.</li>
+        <li>앱은 외부 서점·웹사이트로 이동하는 링크를 제공할 수 있으며, 링크로 이동한 외부 사이트의 내용과 거래는 해당 사이트의 약관과 책임에 따릅니다. 운영자는 외부 사이트에서 이루어지는 거래의 당사자가 아닙니다.</li>
+        <li>이용자가 본인의 API 키를 입력하여 외부 서비스를 이용하는 경우 해당 서비스의 약관이 적용되며, 운영자는 그 이용 결과를 보장하지 않습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-9"><span class="n">제9조</span>클라우드 백업(Google Drive)</h2>
+      <ol>
+        <li>Google Drive 백업은 이용자가 직접 켠 경우에만 이용자 본인의 Google 계정으로 동작하며, Google의 약관과 정책이 함께 적용됩니다.</li>
+        <li>백업은 이용자 본인의 Google Drive 앱 전용 폴더에 저장되며 운영자는 접근할 수 없습니다. 이용자는 설정에서 언제든 연결을 해제할 수 있습니다.</li>
+        <li>Google Drive 서비스의 장애, 정책 변경, 계정 상태 등으로 백업·복원이 되지 않을 수 있으며, 운영자는 이로 인한 데이터 손실에 책임을 지지 않습니다. 중요한 데이터는 수동 ZIP 백업을 함께 보관하기를 권장합니다.</li>
+      </ol>
+
+      <h2 id="s-ko-10"><span class="n">제10조</span>앱의 변경·중단</h2>
+      <ol>
+        <li>운영자는 앱의 기능을 개선·변경하거나 필요에 따라 앱의 제공을 중단할 수 있습니다. 다만 이용자에게 중요한 변경은 앱의 업데이트 내역이나 <a href="https://obaya.co.kr">https://obaya.co.kr</a>을 통해 안내하도록 노력합니다.</li>
+        <li>스토어의 사정으로 앱이 내려가거나 업데이트가 지연될 수 있습니다.</li>
+        <li>앱은 기기에 설치된 로컬 앱이므로, 운영자가 앱 제공을 중단하더라도 이미 설치된 앱의 기본 이용(서재 보기·편집)은 계속될 수 있습니다. 다만 외부 서비스 조회 기능은 제한될 수 있습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-11"><span class="n">제11조</span>보증의 부인과 책임의 제한</h2>
+      <ol>
+        <li>앱은 '현재 제공되는 상태 그대로(있는 그대로, as is)' 제공되며, 운영자는 앱이 오류 없이 중단 없이 동작하거나 특정 목적에 적합하다는 것을 보증하지 않습니다.</li>
+        <li>운영자는 천재지변, 기기 고장·분실, 운영체제·스토어 변경, 외부 서비스의 장애 등 운영자의 통제를 벗어난 사유로 인한 손해에 책임을 지지 않습니다.</li>
+        <li>운영자는 서재 데이터·표지·메모의 소실, 외부 서비스에서 가져온 정보의 오류로 인한 손해 등 간접적·결과적 손해에 책임을 지지 않습니다.</li>
+        <li>제11조의 어떤 내용도 운영자의 고의 또는 중대한 과실로 인한 책임과, 소비자 관련 법령상 제한할 수 없는 이용자의 권리를 배제하거나 제한하지 않습니다.</li>
+        <li>유료판에 관한 운영자의 책임은 관련 법령이 허용하는 최대 한도에서 유료판 구매자(이용자)가 실제로 지급한 금액을 한도로 합니다.</li>
+      </ol>
+
+      <h2 id="s-ko-12"><span class="n">제12조</span>이용 종료</h2>
+      <ol>
+        <li>이용자는 언제든지 앱을 삭제하여 이용을 종료할 수 있습니다.</li>
+        <li>이용을 종료하면 기기에 저장된 서재 데이터도 함께 삭제될 수 있으며, 백업하지 않은 데이터는 복구할 수 없습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-13"><span class="n">제13조</span>약관의 변경</h2>
+      <ol>
+        <li>운영자는 관련 법령에 위배되지 않는 범위에서 이 약관을 개정할 수 있습니다.</li>
+        <li>약관을 개정할 때에는 시행일 7일 전부터(이용자에게 불리하거나 중요한 변경은 30일 전부터) 앱 내 또는 <a href="https://obaya.co.kr">https://obaya.co.kr</a>에 공지하고 시행일과 개정 내용을 명시합니다.</li>
+        <li>시행일 이후에도 앱을 계속 이용하면 개정 약관에 동의한 것으로 봅니다.</li>
+      </ol>
+
+      <h2 id="s-ko-14"><span class="n">제14조</span>준거법과 분쟁 해결</h2>
+      <ol>
+        <li>이 약관은 대한민국 법률에 따라 해석·적용됩니다.</li>
+        <li>운영자와 이용자 간 분쟁은 상호 협의로 해결하도록 노력하며, 협의가 이루어지지 않으면 관련 법령이 정하는 관할 법원에 제기할 수 있습니다.</li>
+        <li>이용자가 소비자로서 거주 국가의 강행 법령(예: 소비자 보호 규정)에 따라 보장받는 권리는 이 약관에 의해 침해되지 않으며, 필요한 경우 해당 국가 법령에 따른 권리를 행사할 수 있습니다.</li>
+      </ol>
+
+      <h2 id="s-ko-15"><span class="n">제15조</span>문의</h2>
+      <p>이 약관에 관한 문의는 아래로 연락해 주세요.</p>
+      <ul>
+        <li><strong>운영자</strong>: 오상윤 (OBAYA)</li>
+        <li><strong>이메일</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>웹사이트</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">이 약관은 2027년 1월 1일부터 시행합니다.</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ English -->
+  <article class="doc" id="doc-en" data-l="en" lang="en" role="tabpanel" aria-labelledby="tab-en" hidden>
+    <header class="dochead">
+      <div class="kicker">LEGAL NOTICE</div>
+      <h1>Terms of Service</h1>
+      <p class="meta">Effective January 1, 2027 · Last updated January 1, 2027 · Version 1.0</p>
+      <dl class="facts">
+        <div><dt>App</dt><dd>My Library for Book (paid edition) · My Library for Book Lite (Lite edition)</dd></div>
+        <div><dt>Package ID</dt><dd>kr.obaya.mylibrary.book (paid) · kr.obaya.mylibrary.book.lite (Lite)</dd></div>
+        <div><dt>Operator</dt><dd>Oh Sangyoon (OBAYA)</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">Key points</div>
+        <ul>
+          <li>These Terms set out the conditions for using <strong>My Library for Book</strong>, a personal library management app provided by Oh Sangyoon (OBAYA).</li>
+          <li>The App is provided for personal use. Purchases, payments, and refunds follow the policies of <strong>Google Play and the Microsoft Store</strong>.</li>
+          <li>Your library data is stored only on your device; <strong>backing up and safeguarding it is your responsibility</strong>.</li>
+          <li>Book information, covers, and descriptions belong to external services and their respective rights holders; the App does not sell them.</li>
+          <li>The App is provided "as is," and the Operator's liability is limited to the extent permitted by law.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents">
+        <div class="t">CONTENTS</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-en-1"><span class="tn">Section 1</span>Purpose and Application</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-2"><span class="tn">Section 2</span>Operator Information</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-3"><span class="tn">Section 3</span>Definitions</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-4"><span class="tn">Section 4</span>License to Use</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-5"><span class="tn">Section 5</span>Purchase, Payment, and Refunds</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-6"><span class="tn">Section 6</span>User Obligations</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-7"><span class="tn">Section 7</span>Library Data and User-Registered Content</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-8"><span class="tn">Section 8</span>External Services and Content</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-9"><span class="tn">Section 9</span>Cloud Backup (Google Drive)</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-10"><span class="tn">Section 10</span>Changes to or Discontinuation of the App</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-11"><span class="tn">Section 11</span>Disclaimer of Warranties and Limitation of Liability</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-12"><span class="tn">Section 12</span>Termination of Use</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-13"><span class="tn">Section 13</span>Changes to These Terms</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-14"><span class="tn">Section 14</span>Governing Law and Dispute Resolution</button></li>
+          <li><button type="button" class="toc-a" data-target="s-en-15"><span class="tn">Section 15</span>Contact</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-en-1"><span class="n">Section 1</span>Purpose and Application</h2>
+      <ol>
+        <li>These Terms of Service (the "Terms") set out the rights, obligations, and responsibilities between the Operator (Oh Sangyoon, the "Operator") and the user in connection with the installation and use of the personal library management app <strong>My Library for Book</strong> and <strong>My Library for Book Lite</strong> (together, the "App").</li>
+        <li>The App is provided through app stores such as Google Play and the Microsoft Store. The stores' own terms (such as the Google Play Terms of Service and the Microsoft Services Agreement) also apply. If these Terms conflict with store policies or mandatory law, the store policies and the law prevail.</li>
+        <li>If you do not agree to these Terms, you may choose not to install or use the App, or delete the App to end use.</li>
+      </ol>
+
+      <h2 id="s-en-2"><span class="n">Section 2</span>Operator Information</h2>
+      <ul>
+        <li><strong>Name</strong>: OBAYA (Operator: Oh Sangyoon)</li>
+        <li><strong>Email</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>Website</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+
+      <h2 id="s-en-3"><span class="n">Section 3</span>Definitions</h2>
+      <ol>
+        <li>"App": the personal library management software My Library for Book (paid edition) and My Library for Book Lite (Lite edition) distributed by the Operator.</li>
+        <li>"User": anyone who installs or uses the App (including purchasers of the paid edition).</li>
+        <li>"Library data": all data the User records or registers in the App, including book information, memos, highlights, finished-reading counts, and cover images.</li>
+        <li>"External services": third-party services the App connects to directly, such as Open Library, the National Diet Library of Japan (NDL Search), openBD, Google Books, Google Drive, and links to external bookstores.</li>
+        <li>"Content": bibliographic information, cover images, descriptions, and similar materials provided by external services.</li>
+      </ol>
+
+      <h2 id="s-en-4"><span class="n">Section 4</span>License to Use</h2>
+      <ol>
+        <li>The Operator grants the User a non-exclusive, non-transferable, non-resellable, non-rentable right to use the App on the User's own devices for personal, non-commercial purposes.</li>
+        <li>The User must not copy, modify, translate, distribute, or sell all or part of the App, or reverse engineer or decompile it. This does not apply where applicable law permits it.</li>
+        <li>Open-source software included in the App is subject to its respective licenses.</li>
+      </ol>
+
+      <h2 id="s-en-5"><span class="n">Section 5</span>Purchase, Payment, and Refunds</h2>
+      <ol>
+        <li>Purchases of the paid edition are made through Google Play or the Microsoft Store, and payment-method information is handled by the store, not the Operator.</li>
+        <li>Price, currency, and taxes may vary by store and sales region; the amount displayed at the time of purchase applies.</li>
+        <li>Refunds and withdrawal of purchase are governed by the refund policy of the store where the purchaser (User) bought the App and by applicable law. The Operator has no authority over the store's payment or refund processing, so refund requests must be submitted to that store.</li>
+        <li>If the User (including a purchaser of the paid edition) changes or closes the store account or receives a refund, the right to use the App may end.</li>
+        <li>The Lite edition is provided free of charge and may have feature limits, such as a cap on the number of books. Library data from the Lite edition can be transferred to the paid edition with a manual ZIP backup.</li>
+      </ol>
+
+      <h2 id="s-en-6"><span class="n">Section 6</span>User Obligations</h2>
+      <ol>
+        <li>The User must comply with applicable law, the store's terms of use, and these Terms.</li>
+        <li>The User must not use the App for unlawful or fraudulent purposes or register content that infringes the rights of others.</li>
+        <li>If the User enters their own API key for an external service such as Google Books, the User is responsible for complying with that service's terms and policies.</li>
+        <li>The User must not use the App in a way that burdens external services, such as sending excessive bulk or automated requests.</li>
+      </ol>
+
+      <h2 id="s-en-7"><span class="n">Section 7</span>Library Data and User-Registered Content</h2>
+      <ol>
+        <li>Library data is stored only on the User's device, and the Operator does not collect or view it. Rights in library data belong to the User or the original rights holder.</li>
+        <li>Rights and responsibility for cover images, memos, descriptions, and similar content that the User registers by taking photos, uploading, entering URLs, pasting, or sharing belong to the User. The User is also responsible for making sure they do not infringe others' copyright.</li>
+        <li>The App is a personal library management tool and does not sell or provide any database of books, covers, or descriptions.</li>
+        <li>Library data may be lost when you change devices, delete the App, or the device fails, so the User is responsible for keeping their own backups using the backup feature. The Operator is not responsible for backing up or recovering data stored on the device.</li>
+      </ol>
+
+      <h2 id="s-en-8"><span class="n">Section 8</span>External Services and Content</h2>
+      <ol>
+        <li>Bibliographic search and cover and description lookups connect directly to external services; the Operator does not guarantee the availability, accuracy, or continued provision of external services. Features may be temporarily limited due to circumstances of external services (maintenance, policy changes, service termination, rate limits, etc.).</li>
+        <li>Copyright in Content (book information, covers, descriptions) belongs to the respective rights holders (authors, publishers, external services, etc.), and the User must use it within the scope of personal viewing and organization.</li>
+        <li>The App uses book data from Open Library and attributes the source.</li>
+        <li>The App may provide links to external bookstores or websites; the content and transactions on linked sites are governed by those sites' terms and responsibility. The Operator is not a party to any transaction on external sites.</li>
+        <li>If the User uses an external service by entering their own API key, that service's terms apply, and the Operator does not guarantee the results.</li>
+      </ol>
+
+      <h2 id="s-en-9"><span class="n">Section 9</span>Cloud Backup (Google Drive)</h2>
+      <ol>
+        <li>Google Drive backup works only when the User turns it on, using the User's own Google account, and Google's terms and policies apply as well.</li>
+        <li>Backups are stored in the app-specific folder of the User's own Google Drive, and the Operator cannot access them. The User can disconnect at any time in Settings.</li>
+        <li>Backup or restore may fail due to Google Drive outages, policy changes, account status, and similar reasons; the Operator is not liable for data loss resulting from this. We recommend also keeping manual ZIP backups of important data.</li>
+      </ol>
+
+      <h2 id="s-en-10"><span class="n">Section 10</span>Changes to or Discontinuation of the App</h2>
+      <ol>
+        <li>The Operator may improve or change the App's features or discontinue the App if necessary. However, the Operator will endeavor to announce material changes through the App's update notes or <a href="https://obaya.co.kr">https://obaya.co.kr</a>.</li>
+        <li>The App may be removed from a store or an update may be delayed due to the store's circumstances.</li>
+        <li>Because the App is a local app installed on your device, even if the Operator discontinues the App, basic use (viewing and editing your library) of an already-installed App may continue. External service lookups, however, may be limited.</li>
+      </ol>
+
+      <h2 id="s-en-11"><span class="n">Section 11</span>Disclaimer of Warranties and Limitation of Liability</h2>
+      <ol>
+        <li>The App is provided "as is," and the Operator does not warrant that it will operate without errors or interruptions or that it is fit for a particular purpose.</li>
+        <li>The Operator is not liable for damages caused by events beyond the Operator's control, such as natural disasters, device failure or loss, operating system or store changes, or external service outages.</li>
+        <li>The Operator is not liable for indirect or consequential damages, such as loss of library data, covers, or memos, or damages from errors in information retrieved from external services.</li>
+        <li>Nothing in Section 11 excludes or limits the Operator's liability for intentional misconduct or gross negligence, or the User's rights that cannot be limited under consumer protection law.</li>
+        <li>The Operator's liability in connection with the paid edition is limited to the amount the purchaser (User) actually paid, to the maximum extent permitted by applicable law.</li>
+      </ol>
+
+      <h2 id="s-en-12"><span class="n">Section 12</span>Termination of Use</h2>
+      <ol>
+        <li>The User may end use at any time by deleting the App.</li>
+        <li>On ending use, library data stored on the device may also be deleted, and data that was not backed up cannot be recovered.</li>
+      </ol>
+
+      <h2 id="s-en-13"><span class="n">Section 13</span>Changes to These Terms</h2>
+      <ol>
+        <li>The Operator may revise these Terms to the extent they do not violate applicable law.</li>
+        <li>When revising the Terms, the Operator will notify users in the App or at <a href="https://obaya.co.kr">https://obaya.co.kr</a> from 7 days before the effective date (30 days for changes that are disadvantageous to users or material) and state the effective date and what changed.</li>
+        <li>If you continue to use the App after the effective date, you are deemed to agree to the revised Terms.</li>
+      </ol>
+
+      <h2 id="s-en-14"><span class="n">Section 14</span>Governing Law and Dispute Resolution</h2>
+      <ol>
+        <li>These Terms are interpreted and applied under the laws of the Republic of Korea.</li>
+        <li>Disputes between the Operator and the User shall be resolved through mutual consultation; if consultation fails, either party may bring the matter before a competent court as provided by applicable law.</li>
+        <li>Rights the User enjoys as a consumer under mandatory law of the country of residence (e.g., consumer protection rules) are not affected by these Terms, and the User may exercise rights under the laws of that country where necessary.</li>
+      </ol>
+
+      <h2 id="s-en-15"><span class="n">Section 15</span>Contact</h2>
+      <p>Questions about these Terms may be sent to:</p>
+      <ul>
+        <li><strong>Operator</strong>: Oh Sangyoon (OBAYA)</li>
+        <li><strong>Email</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>Website</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">These Terms take effect on January 1, 2027.</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ 日本語 -->
+  <article class="doc" id="doc-ja" data-l="ja" lang="ja" role="tabpanel" aria-labelledby="tab-ja" hidden>
+    <header class="dochead">
+      <div class="kicker">法的通知</div>
+      <h1>利用規約</h1>
+      <p class="meta">施行日 2027年1月1日 · 最終改定日 2027年1月1日 · バージョン 1.0</p>
+      <dl class="facts">
+        <div><dt>アプリ</dt><dd>My Library for Book（有料版）・My Library for Book Lite（ライト版）</dd></div>
+        <div><dt>パッケージID</dt><dd>kr.obaya.mylibrary.book（有料版）・kr.obaya.mylibrary.book.lite（ライト版）</dd></div>
+        <div><dt>運営者</dt><dd>Oh Sangyoon（OBAYA）</dd></div>
+        <div><dt>お問い合わせ</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">要点</div>
+        <ul>
+          <li>本規約は、Oh Sangyoon（OBAYA）が提供する個人書斎管理アプリ <strong>My Library for Book</strong> の利用条件を定めます。</li>
+          <li>本アプリは個人的な利用のために提供され、購入・決済・返金は <strong>Google Play および Microsoft Store のポリシー</strong>に従います。</li>
+          <li>書斎データは利用者の端末内にのみ保存され、<strong>バックアップと管理の責任は利用者</strong>にあります。</li>
+          <li>書籍情報・表紙・内容紹介は外部サービスおよび各権利者のものであり、本アプリはこれらを販売しません。</li>
+          <li>本アプリは「現状有姿」で提供され、法令が認める範囲で運営者の責任が制限されます。</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="目次">
+        <div class="t">目次</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-ja-1"><span class="tn">第1条</span>目的および適用</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-2"><span class="tn">第2条</span>運営者情報</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-3"><span class="tn">第3条</span>定義</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-4"><span class="tn">第4条</span>使用許諾</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-5"><span class="tn">第5条</span>購入・決済・返金</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-6"><span class="tn">第6条</span>利用者の義務</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-7"><span class="tn">第7条</span>書斎データおよび利用者登録コンテンツ</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-8"><span class="tn">第8条</span>外部サービスとコンテンツ</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-9"><span class="tn">第9条</span>クラウドバックアップ（Google Drive）</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-10"><span class="tn">第10条</span>アプリの変更・中止</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-11"><span class="tn">第11条</span>保証の否認および責任の制限</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-12"><span class="tn">第12条</span>利用の終了</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-13"><span class="tn">第13条</span>規約の変更</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-14"><span class="tn">第14条</span>準拠法および紛争解決</button></li>
+          <li><button type="button" class="toc-a" data-target="s-ja-15"><span class="tn">第15条</span>お問い合わせ</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-ja-1"><span class="n">第1条</span>目的および適用</h2>
+      <ol>
+        <li>本利用規約（以下「本規約」）は、Oh Sangyoon（以下「運営者」）が提供する個人書斎管理アプリ <strong>My Library for Book</strong> および <strong>My Library for Book Lite</strong>（以下総称して「本アプリ」）のインストールおよび利用に関する、運営者と利用者との間の権利・義務・責任を定めます。</li>
+        <li>本アプリは Google Play や Microsoft Store などのアプリストアを通じて提供されます。ストアの利用条件（Google Play サービス規約、Microsoft サービス契約など）も併せて適用されます。本規約がストアのポリシーや強行法規と矛盾する場合は、ストアのポリシーおよび法令が優先します。</li>
+        <li>本規約に同意されない場合は、本アプリをインストール・利用しない、または本アプリを削除して利用を終了することができます。</li>
+      </ol>
+
+      <h2 id="s-ja-2"><span class="n">第2条</span>運営者情報</h2>
+      <ul>
+        <li><strong>名称</strong>: OBAYA（運営者: Oh Sangyoon）</li>
+        <li><strong>メール</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>ウェブサイト</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+
+      <h2 id="s-ja-3"><span class="n">第3条</span>定義</h2>
+      <ol>
+        <li>「本アプリ」: 運営者が配布する個人書斎管理プログラム My Library for Book（有料版）および My Library for Book Lite（ライト版）をいいます。</li>
+        <li>「利用者」: 本アプリをインストール・利用する者（有料版の購入者を含みます）をいいます。</li>
+        <li>「書斎データ」: 利用者が本アプリに記録・登録した書籍情報、メモ、ハイライト、読了回数、表紙画像など一切のデータをいいます。</li>
+        <li>「外部サービス」: Open Library、国立国会図書館（NDL Search）、openBD、Google Books、Google Drive、外部書店へのリンクなど、本アプリが直接接続する第三者のサービスをいいます。</li>
+        <li>「コンテンツ」: 外部サービスが提供する書誌情報、表紙画像、内容紹介などをいいます。</li>
+      </ol>
+
+      <h2 id="s-ja-4"><span class="n">第4条</span>使用許諾</h2>
+      <ol>
+        <li>運営者は利用者に対し、本アプリを個人的・非営利的な目的で自己の端末で使用するための、非独占的で、譲渡・再販売・貸与できない権利を付与します。</li>
+        <li>利用者は、本アプリの全部または一部を複製・改変・翻訳・配布・販売したり、リバースエンジニアリング・逆コンパイルしたりしてはなりません。ただし、関連法令が認める範囲を除きます。</li>
+        <li>本アプリに含まれるオープンソースソフトウェアには、当該ライセンスが適用されます。</li>
+      </ol>
+
+      <h2 id="s-ja-5"><span class="n">第5条</span>購入・決済・返金</h2>
+      <ol>
+        <li>有料版の購入は Google Play または Microsoft Store を通じて行われ、支払い方法の情報は運営者ではなく当該ストアが処理します。</li>
+        <li>価格・通貨・税金はストアや販売地域により異なることがあり、購入時に表示される金額に従います。</li>
+        <li>返金およびクーリングオフは、購入者（利用者）が購入したストアの返金ポリシーおよび関連法令に従います。運営者はストアの決済・返金処理の権限を持たないため、返金の請求は当該ストアに申請する必要があります。</li>
+        <li>利用者（有料版の購入者を含みます）がストアのアカウントを変更・解約したり返金を受けたりすると、本アプリの利用権が終了することがあります。</li>
+        <li>ライト版は無料で提供され、書籍の登録件数の上限など一部の機能制限がある場合があります。ライト版の書斎データは手動 ZIP バックアップで有料版に移行できます。</li>
+      </ol>
+
+      <h2 id="s-ja-6"><span class="n">第6条</span>利用者の義務</h2>
+      <ol>
+        <li>利用者は、関連法令、ストアの利用規約、本規約を遵守しなければなりません。</li>
+        <li>利用者は、本アプリを違法・不正な目的で使用したり、他者の権利を侵害するコンテンツを登録したりしてはなりません。</li>
+        <li>利用者が Google Books などの外部サービスの API キーをご自身で入力して利用する場合、当該サービスの規約・ポリシーを遵守する責任は利用者にあります。</li>
+        <li>利用者は、外部サービスに一括的・自動的に過度なリクエストを送るなど、外部サービスに負担をかける方法で本アプリを使用してはなりません。</li>
+      </ol>
+
+      <h2 id="s-ja-7"><span class="n">第7条</span>書斎データおよび利用者登録コンテンツ</h2>
+      <ol>
+        <li>書斎データは利用者の端末内にのみ保存され、運営者はこれを収集・閲覧しません。書斎データに関する権利は、利用者または元の権利者に帰属します。</li>
+        <li>利用者が自ら撮影・アップロード・URL 入力・貼り付け・共有などで登録した表紙画像、メモ、内容紹介などの権利と責任は利用者にあります。他者の著作権を侵害しないことを確認する責任も利用者にあります。</li>
+        <li>本アプリは個人書斎管理ツールであり、書籍・表紙・内容紹介のデータベースを販売・提供しません。</li>
+        <li>端末の変更、アプリの削除、端末の故障などで書斎データが失われることがあるため、利用者はバックアップ機能を使って自らバックアップを維持する責任があります。運営者は、端末内に保存されたデータのバックアップ・復旧の責任を負いません。</li>
+      </ol>
+
+      <h2 id="s-ja-8"><span class="n">第8条</span>外部サービスとコンテンツ</h2>
+      <ol>
+        <li>書誌検索および表紙・内容紹介の照会機能は外部サービスに直接接続する方式であり、運営者は外部サービスの可用性・正確性・継続提供を保証しません。外部サービスの事情（メンテナンス、ポリシー変更、サービス終了、リクエスト制限など）により、機能が一時的に制限されることがあります。</li>
+        <li>コンテンツ（書籍情報・表紙・内容紹介）の著作権は各権利者（著者・出版社・外部サービスなど）にあり、利用者は個人的な閲覧・整理の目的の範囲で利用しなければなりません。</li>
+        <li>本アプリは Open Library の書籍データを使用し、出典を表示します。</li>
+        <li>本アプリは外部書店・ウェブサイトへのリンクを提供することがあり、リンク先の内容や取引は当該サイトの規約と責任に従います。運営者は外部サイトで行われる取引の当事者ではありません。</li>
+        <li>利用者がご自身の API キーを入力して外部サービスを利用する場合、当該サービスの規約が適用され、運営者はその利用結果を保証しません。</li>
+      </ol>
+
+      <h2 id="s-ja-9"><span class="n">第9条</span>クラウドバックアップ（Google Drive）</h2>
+      <ol>
+        <li>Google Drive バックアップは、利用者が自らオンにした場合にのみ利用者ご自身の Google アカウントで動作し、Google の規約とポリシーも併せて適用されます。</li>
+        <li>バックアップは利用者ご自身の Google Drive のアプリ専用フォルダに保存され、運営者はアクセスできません。利用者は設定でいつでも連携を解除できます。</li>
+        <li>Google Drive サービスの障害、ポリシー変更、アカウントの状態などによりバックアップ・復元ができないことがあり、運営者はこれによるデータの損失の責任を負いません。大切なデータは手動 ZIP バックアップもあわせて保管することをおすすめします。</li>
+      </ol>
+
+      <h2 id="s-ja-10"><span class="n">第10条</span>アプリの変更・中止</h2>
+      <ol>
+        <li>運営者は、本アプリの機能を改善・変更したり、必要に応じて本アプリの提供を中止したりすることがあります。ただし、利用者にとって重要な変更は、本アプリの更新履歴または <a href="https://obaya.co.kr">https://obaya.co.kr</a> を通じて告知するよう努めます。</li>
+        <li>ストアの事情により、本アプリが取り下げられたり、更新が遅れたりすることがあります。</li>
+        <li>本アプリは端末にインストールされたローカルアプリであるため、運営者が提供を中止しても、すでにインストールされた本アプリの基本利用（書斎の閲覧・編集）は継続できる場合があります。ただし、外部サービスの照会機能は制限されることがあります。</li>
+      </ol>
+
+      <h2 id="s-ja-11"><span class="n">第11条</span>保証の否認および責任の制限</h2>
+      <ol>
+        <li>本アプリは「現状有姿（as is）」で提供され、運営者は、本アプリがエラーなく中断なく動作することや特定の目的に適合することを保証しません。</li>
+        <li>運営者は、天災地変、端末の故障・紛失、オペレーティングシステムやストアの変更、外部サービスの障害など、運営者の支配を超える事由による損害について責任を負いません。</li>
+        <li>運営者は、書斎データ・表紙・メモの消失、外部サービスから取得した情報の誤りによる損害など、間接的・結果的な損害について責任を負いません。</li>
+        <li>第11条のいかなる内容も、運営者の故意または重大な過失による責任、および消費者関連法令上制限することのできない利用者の権利を排除・制限するものではありません。</li>
+        <li>有料版に関する運営者の責任は、関連法令が認める最大の範囲で、有料版の購入者（利用者）が実際に支払った金額を上限とします。</li>
+      </ol>
+
+      <h2 id="s-ja-12"><span class="n">第12条</span>利用の終了</h2>
+      <ol>
+        <li>利用者は、いつでも本アプリを削除して利用を終了することができます。</li>
+        <li>利用を終了すると、端末内に保存された書斎データも一緒に削除されることがあり、バックアップしていないデータは復旧できません。</li>
+      </ol>
+
+      <h2 id="s-ja-13"><span class="n">第13条</span>規約の変更</h2>
+      <ol>
+        <li>運営者は、関連法令に違反しない範囲で本規約を改定することがあります。</li>
+        <li>本規約を改定するときは、施行日の7日前から（利用者に不利益となる変更や重要な変更は30日前から）本アプリ内または <a href="https://obaya.co.kr">https://obaya.co.kr</a> にて告知し、施行日と改定内容を明示します。</li>
+        <li>施行日以降も本アプリを引き続き利用する場合、改定後の規約に同意したものとみなします。</li>
+      </ol>
+
+      <h2 id="s-ja-14"><span class="n">第14条</span>準拠法および紛争解決</h2>
+      <ol>
+        <li>本規約は、大韓民国の法律に従って解釈・適用されます。</li>
+        <li>運営者と利用者との間の紛争は相互の協議により解決するよう努め、協議が整わない場合は、関連法令が定める管轄裁判所に提起することができます。</li>
+        <li>利用者が消費者として居住国の強行法規（例: 消費者保護規制）により保障される権利は、本規約によって侵害されず、必要に応じて当該国の法令に基づく権利を行使することができます。</li>
+      </ol>
+
+      <h2 id="s-ja-15"><span class="n">第15条</span>お問い合わせ</h2>
+      <p>本規約に関するお問い合わせは下記までご連絡ください。</p>
+      <ul>
+        <li><strong>運営者</strong>: Oh Sangyoon（OBAYA）</li>
+        <li><strong>メール</strong>: <a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>ウェブサイト</strong>: <a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">本規約は 2027年1月1日から施行します。</p>
+    </div>
+  </article>
+
+  <!-- ================================================================ 简体中文 -->
+  <article class="doc" id="doc-zh" data-l="zh" lang="zh" role="tabpanel" aria-labelledby="tab-zh" hidden>
+    <header class="dochead">
+      <div class="kicker">法律声明</div>
+      <h1>使用条款</h1>
+      <p class="meta">生效日期 2027年1月1日 · 最后更新 2027年1月1日 · 版本 1.0</p>
+      <dl class="facts">
+        <div><dt>应用</dt><dd>My Library for Book（付费版）· My Library for Book Lite（精简版）</dd></div>
+        <div><dt>应用包名</dt><dd>kr.obaya.mylibrary.book（付费版）· kr.obaya.mylibrary.book.lite（精简版）</dd></div>
+        <div><dt>运营者</dt><dd>Oh Sangyoon（OBAYA）</dd></div>
+        <div><dt>联系方式</dt><dd><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a> · <a href="https://obaya.co.kr">obaya.co.kr</a></dd></div>
+      </dl>
+    </header>
+    <div class="doc-body">
+      <div class="callout">
+        <div class="t">要点</div>
+        <ul>
+          <li>本条款规定 Oh Sangyoon（OBAYA）提供的个人书斋管理应用 <strong>My Library for Book</strong> 的使用条件。</li>
+          <li>本应用为个人目的使用而提供，购买、支付与退款遵循 <strong>Google Play 和 Microsoft Store 的政策</strong>。</li>
+          <li>书斋数据仅保存在您的设备中，<strong>备份与保管由您负责</strong>。</li>
+          <li>书籍信息、封面与简介属于外部服务及各自的权利人，本应用不出售这些内容。</li>
+          <li>本应用按“现状”提供，在法律法规允许的范围内限制运营者的责任。</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="目录">
+        <div class="t">目录</div>
+        <ol>
+          <li><button type="button" class="toc-a" data-target="s-zh-1"><span class="tn">第1条</span>目的与适用</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-2"><span class="tn">第2条</span>运营者信息</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-3"><span class="tn">第3条</span>定义</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-4"><span class="tn">第4条</span>使用许可</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-5"><span class="tn">第5条</span>购买、支付与退款</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-6"><span class="tn">第6条</span>用户义务</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-7"><span class="tn">第7条</span>书斋数据与用户登记的内容</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-8"><span class="tn">第8条</span>外部服务与内容</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-9"><span class="tn">第9条</span>云备份（Google Drive）</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-10"><span class="tn">第10条</span>应用的变更与中止</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-11"><span class="tn">第11条</span>保证的否认与责任限制</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-12"><span class="tn">第12条</span>使用终止</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-13"><span class="tn">第13条</span>条款的变更</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-14"><span class="tn">第14条</span>准据法与争议解决</button></li>
+          <li><button type="button" class="toc-a" data-target="s-zh-15"><span class="tn">第15条</span>联系方式</button></li>
+        </ol>
+      </nav>
+
+      <h2 id="s-zh-1"><span class="n">第1条</span>目的与适用</h2>
+      <ol>
+        <li>本使用条款（以下简称“本条款”）规定 Oh Sangyoon（以下简称“运营者”）与用户之间就个人书斋管理应用 <strong>My Library for Book</strong> 及 <strong>My Library for Book Lite</strong>（以下统称“本应用”）的安装与使用所享有的权利、承担的义务与责任。</li>
+        <li>本应用通过 Google Play、Microsoft Store 等应用商店提供。商店自身的使用条件（如 Google Play 服务条款、Microsoft 服务协议等）同时适用。本条款与商店政策或强制性法律法规冲突时，以商店政策和法律法规为准。</li>
+        <li>若您不同意本条款，可以不安装、不使用本应用，或卸载本应用以终止使用。</li>
+      </ol>
+
+      <h2 id="s-zh-2"><span class="n">第2条</span>运营者信息</h2>
+      <ul>
+        <li><strong>名称</strong>：OBAYA（运营者：Oh Sangyoon）</li>
+        <li><strong>电子邮箱</strong>：<a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>网站</strong>：<a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+
+      <h2 id="s-zh-3"><span class="n">第3条</span>定义</h2>
+      <ol>
+        <li>“本应用”：指运营者分发的个人书斋管理程序 My Library for Book（付费版）及 My Library for Book Lite（精简版）。</li>
+        <li>“用户”：指安装或使用本应用的人（包括付费版购买者）。</li>
+        <li>“书斋数据”：指用户在应用内记录或登记的一切数据，包括书籍信息、笔记、划线、读毕次数、封面图片等。</li>
+        <li>“外部服务”：指本应用直接连接的第三方服务，如 Open Library、日本国立国会图书馆（NDL Search）、openBD、Google Books、Google Drive、外部书店链接等。</li>
+        <li>“内容”：指外部服务提供的书目信息、封面图片、简介等。</li>
+      </ol>
+
+      <h2 id="s-zh-4"><span class="n">第4条</span>使用许可</h2>
+      <ol>
+        <li>运营者授予用户为个人、非商业目的在本人设备上使用本应用的非独占、不可转让、不可转售、不可出租的权利。</li>
+        <li>用户不得全部或部分复制、修改、翻译、分发、出售本应用，也不得对其进行反向工程或反编译。但适用法律允许的除外。</li>
+        <li>本应用包含的开源软件适用其各自的许可证。</li>
+      </ol>
+
+      <h2 id="s-zh-5"><span class="n">第5条</span>购买、支付与退款</h2>
+      <ol>
+        <li>付费版的购买通过 Google Play 或 Microsoft Store 进行，支付方式信息由该商店而非运营者处理。</li>
+        <li>价格、货币和税费可能因商店和销售地区而异，以购买时显示的金额为准。</li>
+        <li>退款与撤回购买遵循购买者（用户）购买所在商店的退款政策及相关法律法规。运营者无权处理商店的支付或退款，因此退款申请须向该商店提交。</li>
+        <li>若用户（包括付费版购买者）变更或注销商店账号，或获得退款，应用的使用权可能终止。</li>
+        <li>精简版免费提供，可能设有书籍登记数量上限等功能限制。精简版的书斋数据可通过手动 ZIP 备份迁移到付费版。</li>
+      </ol>
+
+      <h2 id="s-zh-6"><span class="n">第6条</span>用户义务</h2>
+      <ol>
+        <li>用户应遵守相关法律法规、商店使用条款及本条款。</li>
+        <li>用户不得将本应用用于违法或不正当目的，也不得登记侵犯他人权利的内容。</li>
+        <li>若用户亲自输入 Google Books 等外部服务的 API 密钥进行使用，遵守该服务条款和政策的责任由用户承担。</li>
+        <li>用户不得以批量、自动发送过多请求等给外部服务造成负担的方式使用本应用。</li>
+      </ol>
+
+      <h2 id="s-zh-7"><span class="n">第7条</span>书斋数据与用户登记的内容</h2>
+      <ol>
+        <li>书斋数据仅保存在用户的设备中，运营者不收集、不查看。书斋数据的权利属于用户或原权利人。</li>
+        <li>用户通过拍摄、上传、输入网址、粘贴、分享等方式亲自登记的封面图片、笔记、简介等的权利与责任由用户承担。确认不侵犯他人版权的责任也由用户承担。</li>
+        <li>本应用是个人书斋管理工具，不出售或提供书籍、封面、简介数据库。</li>
+        <li>因更换设备、卸载应用、设备故障等，书斋数据可能丢失，用户有责任使用备份功能自行维持备份。运营者不承担设备中数据的备份与恢复责任。</li>
+      </ol>
+
+      <h2 id="s-zh-8"><span class="n">第8条</span>外部服务与内容</h2>
+      <ol>
+        <li>书目搜索及封面、简介查询功能为直接连接外部服务的方式，运营者不保证外部服务的可用性、准确性或持续提供。因外部服务的状况（维护、政策变更、服务终止、请求限制等），功能可能暂时受到限制。</li>
+        <li>内容（书籍信息、封面、简介）的版权属于各权利人（作者、出版社、外部服务等），用户应在个人浏览和整理目的的范围内使用。</li>
+        <li>本应用使用 Open Library 的书籍数据并注明来源。</li>
+        <li>本应用可能提供跳转到外部书店或网站的链接，链接到外部网站的内容与交易遵循该网站的条款与责任。运营者不是外部网站交易的当事方。</li>
+        <li>用户输入自己的 API 密钥使用外部服务时，适用该服务的条款，运营者不保证使用结果。</li>
+      </ol>
+
+      <h2 id="s-zh-9"><span class="n">第9条</span>云备份（Google Drive）</h2>
+      <ol>
+        <li>Google Drive 备份仅在用户亲自开启后，使用用户本人的 Google 账号运行，同时适用 Google 的条款和政策。</li>
+        <li>备份保存在用户本人 Google Drive 的应用专用文件夹中，运营者无法访问。用户可随时在设置中解除关联。</li>
+        <li>因 Google Drive 服务故障、政策变更、账号状态等，备份或恢复可能失败，运营者对此造成的数据丢失不承担责任。建议对重要数据同时保留手动 ZIP 备份。</li>
+      </ol>
+
+      <h2 id="s-zh-10"><span class="n">第10条</span>应用的变更与中止</h2>
+      <ol>
+        <li>运营者可改进、变更应用功能，或在必要时中止提供应用。但对于对用户重要的变更，运营者将尽力通过应用更新说明或 <a href="https://obaya.co.kr">https://obaya.co.kr</a> 告知。</li>
+        <li>因商店情况，应用可能被下架或更新延迟。</li>
+        <li>本应用是安装在设备上的本地应用，即使运营者中止提供，已安装应用的基本使用（查看和编辑书斋）仍可能继续。但外部服务查询功能可能受到限制。</li>
+      </ol>
+
+      <h2 id="s-zh-11"><span class="n">第11条</span>保证的否认与责任限制</h2>
+      <ol>
+        <li>本应用按“现状（as is）”提供，运营者不保证本应用无错误、不中断地运行，或适合特定目的。</li>
+        <li>运营者对因自然灾害、设备故障或丢失、操作系统或商店变更、外部服务故障等运营者无法控制的原因造成的损害不承担责任。</li>
+        <li>运营者对书斋数据、封面、笔记的丢失，因外部服务信息错误造成的损害等间接或后果性损害不承担责任。</li>
+        <li>第11条的任何内容均不排除或限制运营者因故意或重大过失产生的责任，以及消费者相关法律不可限制的用户权利。</li>
+        <li>与付费版有关的运营者责任，在相关法律允许的最大范围内，以付费版购买者（用户）实际支付的金额为限。</li>
+      </ol>
+
+      <h2 id="s-zh-12"><span class="n">第12条</span>使用终止</h2>
+      <ol>
+        <li>用户可随时卸载本应用以终止使用。</li>
+        <li>终止使用后，保存在设备中的书斋数据也可能一并删除，未备份的数据无法恢复。</li>
+      </ol>
+
+      <h2 id="s-zh-13"><span class="n">第13条</span>条款的变更</h2>
+      <ol>
+        <li>运营者可在不违反相关法律法规的范围内修订本条款。</li>
+        <li>修订本条款时，运营者将自生效日期前 7 日起（对用户不利或重大变更自 30 日起）在应用内或 <a href="https://obaya.co.kr">https://obaya.co.kr</a> 公告，并说明生效日期与修订内容。</li>
+        <li>生效日期后继续使用本应用的，视为同意修订后的条款。</li>
+      </ol>
+
+      <h2 id="s-zh-14"><span class="n">第14条</span>准据法与争议解决</h2>
+      <ol>
+        <li>本条款依据大韩民国法律解释和适用。</li>
+        <li>运营者与用户之间的争议应努力通过相互协商解决，协商不成的，可向相关法律规定的管辖法院提起诉讼。</li>
+        <li>用户作为消费者依据居住国强制性法律（如消费者保护规定）享有的权利不受本条款影响，必要时可依据该国法律行使权利。</li>
+      </ol>
+
+      <h2 id="s-zh-15"><span class="n">第15条</span>联系方式</h2>
+      <p>有关本条款的咨询，请联系：</p>
+      <ul>
+        <li><strong>运营者</strong>：Oh Sangyoon（OBAYA）</li>
+        <li><strong>电子邮箱</strong>：<a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a></li>
+        <li><strong>网站</strong>：<a href="https://obaya.co.kr">https://obaya.co.kr</a></li>
+      </ul>
+      <p class="doc-end">本条款自 2027年1月1日起生效。</p>
+    </div>
+  </article>
+</main>
+<footer class="ft"><div>© 2027 OBAYA · My Library for Book</div><nav aria-label="Footer"><a href="privacy.html"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a href="terms.html"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a><a href="https://obaya.co.kr">obaya.co.kr</a></nav></footer>
+
+<script>
+(function () {
+  var LANGS = ['ko', 'en', 'ja', 'zh'];
+  var DOC = document.documentElement.getAttribute('data-doc') || 'privacy';
+  var TITLES = {"terms": {"ko": "이용약관 · My Library for Book", "en": "Terms of Service · My Library for Book", "ja": "利用規約 · My Library for Book", "zh": "使用条款 · My Library for Book"}};
+  var DESCS = {"terms": {"ko": "My Library for Book(개인 서재 관리 앱) 이용약관 — 사용 허락, 구매·환불, 외부 서비스, 책임의 한계.", "en": "Terms of Service for My Library for Book — license, purchase and refunds, third-party services, limitation of liability.", "ja": "My Library for Book 利用規約 — 使用許諾、購入・返金、外部サービス、責任の制限。", "zh": "My Library for Book 使用条款 — 使用许可、购买与退款、外部服务、责任限制。"}};
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var docs = {};
+  LANGS.forEach(function (l) { docs[l] = document.getElementById('doc-' + l); });
+
+  function applyLabels(lang) {
+    var els = document.querySelectorAll('[data-l]');
+    for (var i = 0; i < els.length; i++) {
+      els[i].hidden = els[i].getAttribute('data-l') !== lang;
+    }
+  }
+
+  function show(lang, opts) {
+    opts = opts || {};
+    if (LANGS.indexOf(lang) < 0) lang = 'ko';
+    applyLabels(lang);
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-lang') === lang;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    LANGS.forEach(function (l) { if (docs[l]) docs[l].hidden = (l !== lang); });
+    document.documentElement.lang = lang;
+    if (TITLES[DOC] && TITLES[DOC][lang]) document.title = TITLES[DOC][lang];
+    var md = document.querySelector('meta[name="description"]');
+    if (md && DESCS[DOC] && DESCS[DOC][lang]) md.setAttribute('content', DESCS[DOC][lang]);
+    if (opts.writeHash) {
+      try { history.replaceState(null, '', '#' + lang); }
+      catch (e) { location.hash = lang; }
+    }
+  }
+
+  function fromHash() {
+    var h = String(location.hash || '').replace(/^#/, '').toLowerCase();
+    return LANGS.indexOf(h) >= 0 ? h : null;
+  }
+
+  function detect() {
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'ko';
+    nav = String(nav).toLowerCase();
+    if (nav.indexOf('ja') === 0) return 'ja';
+    if (nav.indexOf('zh') === 0) return 'zh';
+    if (nav.indexOf('ko') === 0) return 'ko';
+    if (nav.indexOf('en') === 0) return 'en';
+    return 'ko';
+  }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t.getAttribute('data-lang'), { writeHash: true }); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var next = tabs[(i + d + tabs.length) % tabs.length];
+      next.focus();
+      show(next.getAttribute('data-lang'), { writeHash: true });
+    });
+  });
+
+  window.addEventListener('hashchange', function () {
+    var h = fromHash();
+    if (h) show(h, { writeHash: false });
+  });
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('button.toc-a') : null;
+    if (!a) return;
+    e.preventDefault();
+    var el = document.getElementById(a.getAttribute('data-target'));
+    if (el) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  show(fromHash() || detect(), { writeHash: true });
+})();
+</script>
+</body>
+</html>
