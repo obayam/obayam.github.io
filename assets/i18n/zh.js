@@ -1,0 +1,593 @@
+/* obaya.co.kr — 简体中文 (ZH) translations of the customer-facing sections */
+window.OBAYA_I18N = window.OBAYA_I18N || {};
+window.OBAYA_I18N.zh = {
+
+about: `
+        <div class="hero">
+          <div>
+            <span class="eyebrow">📚 My Library for Book · 我的个人书斋</span>
+            <h1 id="title-about">你的书架，<br><em>一本都不落下。</em></h1>
+            <p class="lead">把散落在纸质书、电子书和 PDF 里的藏书汇集到一处，用<strong>大封面和大字号</strong>展示的个人书斋应用。我们省去了细小的文字和繁杂的界面，打造了一个看着舒服、用着顺手的书斋。</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#/tutorial">🧭 查看教程</a>
+              <a class="btn" href="#/manual">📖 查看手册</a>
+              <a class="btn" href="#/bug">🐞 问题反馈</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <span class="ribbon">📖 精装 1 视图</span>
+            <figure style="margin:0">
+              <div class="photo-frame">
+                <img src="assets/shots/book1.jpg" width="1100" height="764" alt="我的个人书斋 精装 1 画面 — 打开的皮革精装书左页是封面，右页是书名和作者，右侧信息面板显示书籍信息和卷列表。">
+              </div>
+              <figcaption>像翻阅打开的皮革精装书一样 — 📖 精装 1 视图</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="stats" aria-label="一眼看懂我的个人书斋">
+          <div class="stat"><b>5 种</b><span>展示样式</span></div>
+          <div class="stat"><b>4 种语言</b><span>🇰🇷 🇺🇸 🇯🇵 🇨🇳 书斋与界面</span></div>
+          <div class="stat"><b>1~200 卷</b><span>整套一次登记</span></div>
+          <div class="stat"><b>手机 · 平板 · PC</b><span>功能相同，布局不同</span></div>
+        </div>
+
+        <div class="block">
+          <span class="kicker">WHY MY LIBRARY</span>
+          <h2>这些地方让人喜欢</h2>
+          <div class="grid g3">
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🖼️</span>
+              <h3>大封面 · 大字号</h3>
+              <p>封面和书名显示得大，对比更鲜明。像深夜书斋一样的 🌙 深色主题和纸张色的 ☀️ 浅色主题，挑顺眼的用就好。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🎞</span>
+              <h3>五种视图</h3>
+              <p>🎞 封面流 · 🪵 书架 · 📋 列表 · 📖 精装 1 · 📕 精装 2。可以按当天的心情和屏幕随时换一种书斋的样子。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🌐</span>
+              <h3>四语书斋</h3>
+              <p>🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文。点国旗，每种语言各有自己的书斋，应用界面也支持四种语言。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">📚</span>
+              <h3>套装 · 系列管理</h3>
+              <p>同一系列会自动归为一组。拖动 ≡ 手柄调整顺序，1、2、3… 卷号马上重新编号；已经有的卷会跳过，从下一卷接着添加。可以直接在主书卡片上修改，只删除勾选的卷，也可以把整套并入另一套。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🛒</span>
+              <h3>收藏 · 心愿单管理</h3>
+              <p>按 E-Book · PDF · 纸质书 · 借阅 · 订阅 · 🛒 心愿单 区分书的去处，并标出正在使用的平台，如 RIDI Books · Vflat · YES24 · KakaoPage · Naver Series · 教保文库 · Aladin · Millie's Library。还没买的书先放在 🛒 心愿单，买了以后改一下收藏类型就行。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">👑</span>
+              <h3>读毕次数 · 王冠</h3>
+              <p>读完的书点一次 ✓ 读毕 就完成！每次重读都会累加次数，从第 2 次起显示为 ✓ n 次读毕。读得最多的书会带上顶部王冠横幅和 👑 王冠。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🏆</span>
+              <h3>奖杯 · 荣誉殿堂</h3>
+              <p>登记和读完的书越多，就会逐个解锁不同等级的奖杯和称号。在顶部的 🏆 荣誉殿堂里，可以按 全部 · 获得顺序 · 进度 · 分类 查看收集到的奖杯，并把喜欢的奖杯设为展示称号。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🎬</span>
+              <h3>影视化标记</h3>
+              <p>用来标记被改编成电影、电视剧等影视作品的书。在修改或详情画面打开影视化，封面正上方就会出现 🎬 图标，一眼就能看出哪些书被拍成了影视。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">🔍</span>
+              <h3>好找的搜索 · 筛选</h3>
+              <p>用标签筛选分类 · 类型 · 收藏 · 平台 · 状态，并可在书名 · 作者 · 出版社 · 笔记中查找。空格分开的词只找出全部包含的书，01 和 1 视为同一个数字。所选条件的结果会概括成 &lsquo;小说 · 120 组 · 360 本&rsquo; 这样一眼可见。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">✨</span>
+              <h3>封面 · 简介自动填充</h3>
+              <p>从 Open Library · 日本国立国会图书馆（NDL）· openBD 查找封面和简介并填入。在 ⚙️ 设置里填入免费的 Google Books API 密钥，也会一并查找 Google Books。套装还可以逐卷依次填充。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">⚙️</span>
+              <h3>合身的设置</h3>
+              <p>主题（自动 · 浅色 · 深色）、应用语言、重新观看教程、备份 · 恢复、Google Books API 密钥（可选）都在 ⚙️ 设置窗口一处修改。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">📱</span>
+              <h3>手机 · 平板 · PC，功能相同</h3>
+              <p>手机、平板和 PC 功能完全一样，只有布局不同。手机的信息面板竖排在舞台下方，平板横屏和 PC 则在右侧展开为两栏信息面板。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">⚡</span>
+              <h3>轻快打开的大书斋</h3>
+              <p>封面随看到随加载，过大的封面会自动缩小，显示更快。看过的封面会保存在设备上，下次打开书斋更快。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">💾</span>
+              <h3>备份 · 恢复</h3>
+              <p>把整个书斋导出为一个备份 ZIP 文件，随时可以用它还原。恢复前会自动再保存一次当前书斋，误操作也不用担心。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="block">
+          <span class="kicker">THE SERIES</span>
+          <h2>My Library for&hellip; 系列愿景</h2>
+          <p>把散落在各个平台的内容汇集到一处、一点就开的书斋 — 第一个就是<strong>书（Book）</strong>。以书为起点，以后会一步步扩展到音乐 · 电影 · 游戏 · 模型套件。</p>
+          <div class="grid g3">
+            <article class="card series-card now">
+              <span class="series-ico" aria-hidden="true">📚</span>
+              <div>
+                <h3>My Library for Book <span class="pill gold">发布准备中</span></h3>
+                <p>纸质书 · 电子书 · PDF 汇入同一个书斋。本页介绍的「我的个人书斋」就是 Book 系列。</p>
+              </div>
+            </article>
+            <article class="card series-card">
+              <span class="series-ico" aria-hidden="true">🎵</span>
+              <div>
+                <h3>My Library for Music <span class="pill">即将推出</span></h3>
+                <p>把专辑 · 歌单 · LP 连同封面一起收藏的音乐书斋。</p>
+              </div>
+            </article>
+            <article class="card series-card">
+              <span class="series-ico" aria-hidden="true">🎮</span>
+              <div>
+                <h3>My Library for Game <span class="pill">即将推出</span></h3>
+                <p>把 Steam · 主机 · 盒装游戏集中整理的游戏书斋。</p>
+              </div>
+            </article>
+            <article class="card series-card">
+              <span class="series-ico" aria-hidden="true">🎬</span>
+              <div>
+                <h3>My Library for Movie <span class="pill">即将推出</span></h3>
+                <p>把想看的电影 · 剧集和已有收藏连同海报一起整理的电影书斋。</p>
+              </div>
+            </article>
+            <article class="card series-card">
+              <span class="series-ico" aria-hidden="true">🤖</span>
+              <div>
+                <h3>My Library for Model Kit <span class="pill">即将推出</span></h3>
+                <p>记录拼装模型 · 手办 · 积木套件的盒绘、拼装过程和成品照片的模型书斋。</p>
+              </div>
+            </article>
+          </div>
+          <div class="callout" style="margin-top:18px">
+            <b>目前只专注于 My Library for Book 一个，正在准备正式 v1.0 发布。</b>其余系列会依次推出。 &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
+          </div>
+        </div>
+
+        <div class="block">
+          <span class="kicker">WHO &amp; STORY</span>
+          <h2>这是为谁做的应用？</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>👓 看小字吃力的人</h3>
+              <p>即使有老花 · 散光，封面和书名也大而清晰 — 我们把字号和对比度都慷慨地加大了。</p>
+            </article>
+            <article class="card">
+              <h3>📖 电子书和纸质书混在一起的人</h3>
+              <p>E-Book · PDF · 纸质书，不管在哪里买的，你的书都聚在同一个书斋里。RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · 教保文库 · Aladin · Vflat 等正在使用的平台也会一并标出。</p>
+            </article>
+            <article class="card">
+              <h3>📚 收集系列的人</h3>
+              <p>卷号乱七八糟、套装重复都没关系。拖动整理顺序，从断处接着添加，重复的一次清理完。</p>
+            </article>
+            <article class="card">
+              <h3>👑 有最爱那本书的人</h3>
+              <p>把重读了几次一次次累积起来，给读得最多的书戴上王冠，好好炫耀一下。</p>
+            </article>
+          </div>
+          <p class="small-note">策划 · 开发：OBAYA · 正在做正式发布前最后的打磨。正式 v1.0 发布消息会最先在本网站告诉大家。</p>
+        </div>`,
+
+tutorial: `
+        <div class="page-head">
+          <span class="eyebrow">🧭 教程</span>
+          <h1 id="title-tutorial">第一次打开，<em>3 分钟就是自己的书斋。</em></h1>
+          <p class="lead">从首次启动的语言选择，到登记书籍、切换视图、管理封面 · 简介 — 跟着画面一步步试试看。应用里也有 5 步教程，会指着真实的按钮为你带路。</p>
+        </div>
+
+        <div class="step">
+          <div class="step-num" aria-hidden="true">01</div>
+          <div class="step-body">
+            <span class="pill cyan">首次启动</span>
+            <h3>选择语言 — 从四面大国旗开始</h3>
+            <p>第一次打开应用，🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文 — 四面大国旗先来迎接你。点选想要的语言，再点<b>开始</b>就好。</p>
+            <ul>
+              <li>背景里，训民正音 → 象形文字 → 羊皮纸 → 大图书馆四幅画面 <b>每 2.5 秒</b> 慢慢切换。</li>
+              <li>所选语言会同时应用到<b>分语言书斋</b>和应用界面。以后可以在 ⚙️ 设置里修改。</li>
+            </ul>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="首次启动的语言选择画面 — 训民正音背景上有 MY LIBRARY、韩语·英语·日语·中文国旗和开始按钮。"></div>
+              <figcaption>首次启动 — 选择语言</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num" aria-hidden="true">02</div>
+          <div class="step-body">
+            <span class="pill cyan">跟着做</span>
+            <h3>高亮教程 5 步</h3>
+            <p>开始后画面会稍微变暗，接着是高亮真实按钮的教程。跟着五步走，把书斋的主要功能都摸一遍。</p>
+            <ul>
+              <li><b>① 五种视图 &amp; 左右翻页</b> — 切换五种视图和翻书</li>
+              <li><b>② 搜索 · 筛选</b> — 快速找到想要的书</li>
+              <li><b>③ ＋ 登记新书</b> — 单卷和整套批量登记</li>
+              <li><b>④ ✏️ 修改书籍 · 归组套装</b> — 修改信息和归组系列</li>
+              <li><b>⑤ 点击书籍 · 读毕次数 · 👑 王冠</b> — 累积次数，给最爱的书戴王冠</li>
+            </ul>
+            <p>点<b>跳过</b>可以直接进入书斋，也可以随时在 <b>⚙️ 设置 → 📖 重新观看教程</b> 里再看。</p>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="跟着做教程第 1 步 — 五种视图切换的提示卡片和下一步按钮。"></div>
+              <figcaption>跟着做教程 1/5</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num" aria-hidden="true">03</div>
+          <div class="step-body">
+            <span class="pill cyan">登记书籍</span>
+            <h3>单本也好，整套也好，一次搞定</h3>
+            <p>点右上（宽屏在右下）的 <b>＋</b> 按钮，在<b>单卷 | 整套批量</b>里选一个。</p>
+            <ul>
+              <li>输入书名搜索，封面 · 作者 · 出版社 · 简介会自动带出填入。</li>
+              <li>套装只需填入<b>系列名</b>和<b>起始 ~ 结束卷数</b>，1~200 卷一次登记。</li>
+              <li>已经有的卷会跳过，<b>从下一卷接着</b>添加。</li>
+              <li>没有封面时，可以从搜索结果里挑，也可以自己上传。</li>
+            </ul>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="整套批量登记画面 — 填写系列名和起始卷数到结束卷数的输入框。"></div>
+              <figcaption>整套批量登记</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="step wide">
+          <div class="step-num" aria-hidden="true">04</div>
+          <div class="step-body">
+            <span class="pill cyan">切换视图</span>
+            <h3>换一种展示样式 — 按今天的心情</h3>
+            <p>用顶部的视图按钮（宽屏在左上角的<b>视图栏</b>）在五种视图之间自由切换。</p>
+            <ul>
+              <li>🎞 <b>封面流</b> — 3D 立体书排成一排，左右翻动。</li>
+              <li>🪵 <b>书架</b> — 书脊插在书架里，一眼看到很多书。</li>
+              <li>📋 <b>列表</b> — 封面和信息排成列表，快速扫过。</li>
+              <li>📖 <b>精装 1</b> · 📕 <b>精装 2</b> — 打开的皮革精装书和斜躺的立体精装书。</li>
+            </ul>
+            <p>手机用<b>左右滑动</b>、箭头按钮或键盘 <span class="kbd">←</span> <span class="kbd">→</span> 翻书。封面流里轻轻推一格翻一本，用力一甩会顺滑地连翻几本。</p>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="photo-frame"><img src="assets/shots/coverflow.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的封面流视图 — 一排 3D 立体书，右侧信息面板显示书籍信息。"></div>
+              <figcaption>🎞 封面流视图（平板）</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num" aria-hidden="true">05</div>
+          <div class="step-body">
+            <span class="pill cyan">封面 · 简介</span>
+            <h3>封面和简介，也随你心意</h3>
+            <ul>
+              <li>打开书后，在 <b>✏️ 修改信息</b> 的 <b>更换封面</b> 里，选方便的方式更换封面：<b>🔍 重新搜索</b> · <b>🖼️ 照片</b> · <b>🔗 URL</b>。</li>
+              <li>详情面板里的简介点<b>展开</b>可以看全；如果是空的，点<b>重新获取简介</b>再找一次。</li>
+              <li>套装可以在系列窗口用 <b>🎨 批量获取封面 &amp; 简介</b>，从第 1 卷起依次填入封面和简介。</li>
+              <li>点封面会打开<b>放大弹窗</b>（双指缩放 · 拖动 · 双击）。</li>
+            </ul>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="书籍详情画面 — 展开的长简介和修改信息按钮。"></div>
+              <figcaption>书籍详情 · 展开简介</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num" aria-hidden="true">06</div>
+          <div class="step-body">
+            <span class="pill cyan">读毕 · 重读</span>
+            <h3>读完、重读、戴上王冠</h3>
+            <ul>
+              <li>读完的书点一次 <b>✓ 读毕</b> — 第 1 次显示 ✓ 读毕，第 2 次起累积为 <b>✓ n 次读毕</b>。</li>
+              <li>读得最多的书顶部会有<b>王冠横幅 [读过 n 次]</b>，封面上有 <b>×n</b>，总排名第 1 的书会加上 <b>👑</b>。</li>
+              <li>也别忘了留下星级（★）· 笔记 · 摘录。</li>
+              <li>封面流封面上<b>左侧圆圈里的数字</b>是套装卷数，<b>右上角的 ★</b> 是星级。</li>
+              <li>点卷列表里的 <b>未读毕 / ✓ 读毕</b> 徽章，也能直接切换。</li>
+            </ul>
+          </div>
+          <div class="step-shot">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/series.jpg" width="480" height="1039" loading="lazy" alt="系列卷列表画面 — 第 1 卷已读毕，第 2 卷显示 2 次读毕徽章，每行左侧有调整顺序的手柄。"></div>
+              <figcaption>系列卷列表 · 读毕徽章</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="callout cyan">
+          <b>卡住了，随时 ⚙️ 设置 → 📖 重新观看教程。</b> 本页的 <a href="#/manual" style="color:var(--link);font-weight:700">📖 手册</a> 里把所有功能讲得更详细。
+        </div>`,
+
+manual: `
+        <div class="page-head">
+          <span class="eyebrow">📖 手册</span>
+          <h1 id="title-manual">按功能分类的<em>使用说明。</em></h1>
+          <p class="lead">从界面布局到搜索 · 筛选、五种视图、系列管理、设置、读毕 · 王冠、保存 · 备份 — 把 My Library for Book 的所有功能都一步步整理好了。想看哪部分，从上面的目录直接跳过去。</p>
+        </div>
+
+        <nav class="toc" aria-label="手册目录">
+          <button type="button" data-scroll="sec-overview">🧭 界面布局</button>
+          <button type="button" data-scroll="sec-search">🔎 搜索 · 筛选</button>
+          <button type="button" data-scroll="sec-views">🖼 五种视图</button>
+          <button type="button" data-scroll="sec-series">📚 系列 · 套装</button>
+          <button type="button" data-scroll="sec-settings">⚙️ 设置</button>
+          <button type="button" data-scroll="sec-read">👑 读毕 · 影视化</button>
+          <button type="button" data-scroll="sec-data">💾 保存 · 备份</button>
+        </nav>
+
+        <div class="manual-sec" id="sec-overview">
+          <h2>🧭 界面布局</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>顶部栏</h3>
+              <ul>
+                <li><b>标志 &amp; 国旗</b> — 点 🇰🇷🇺🇸🇯🇵🇨🇳 国旗切换到该语言的书斋。切换语言时，搜索词和搜索框会清空。</li>
+                <li><b>全部 · 读毕 · 未读毕</b> — 一行显示当前书斋的册数和读毕情况。</li>
+                <li><b>🔍 搜索</b> — 在书名 · 作者 · 出版社 · 笔记中查找。<b>↕ 排序</b> 可切换最新登记、书名、评分最高、作者顺序。</li>
+                <li><b>视图 · ⚙️ 设置 · ＋ 添加</b> — 更换书斋样式、打开设置、登记新书。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>舞台和信息面板</h3>
+              <ul>
+                <li><b>舞台</b> — 按所选视图展示书籍的地方。用左右箭头 · 页码 · 滑动移动。</li>
+                <li><b>信息面板</b> — 当前选中书籍/套装的信息、主书卡片、卷列表，以及<b>暂存 · 移动 · 复制 · 添加</b>按钮。</li>
+                <li>手机的信息面板在舞台下方（竖排），平板横屏和 PC 在右侧展开（两栏）。</li>
+              </ul>
+            </article>
+          </div>
+          <p class="small-note">手机 · 平板 · PC 的<b>功能完全一样</b>，只是按屏幕大小调整布局和位置。</p>
+        </div>
+
+        <div class="manual-sec" id="sec-search">
+          <h2>🔎 搜索 · 筛选</h2>
+          <h3>筛选</h3>
+          <ul>
+            <li><b>分类</b> — 小说 · 人文/社会 · 经济/经营 · 自我提升 · 随笔 · IT/科学 · 漫画 · 条漫 · 网络小说 · 其他</li>
+            <li><b>类型</b> — 单卷 / 套装 · 系列</li>
+            <li><b>收藏</b> — E-Book · PDF · 纸质书 · 借阅 · 订阅 · 🛒 心愿单</li>
+            <li><b>平台</b> — RIDI Books · Vflat · YES24 · KakaoPage · Naver Series · 教保文库 · Aladin · Millie's Library · ＋ 编辑</li>
+            <li><b>状态</b> — 读毕 / 未读毕</li>
+            <li>多个条件可以同时开启，只留下想要的书。即使把筛选栏收起，当前条件的结果也会以 <b>&lsquo;小说 · 120 组 · 360 本&rsquo;</b> 这样一眼可见。</li>
+            <li>手机上将筛选展开后如果不碰屏幕一会儿，会自动收起，让你多看到一些书。</li>
+          </ul>
+          <h3>搜索</h3>
+          <ul>
+            <li>在书名 · 作者 · 出版社 · 笔记 · 评语中查找。</li>
+            <li>按 <b>Enter</b> 或点<b>搜索</b>按钮，筛选会自动收起，结果大字展示。</li>
+            <li>搜索框里的 <b>✕</b> 一次清空搜索词；如果搜索词已经为空，再点一次就关闭搜索框。</li>
+            <li>空格分开的词，只查找<b>全部包含</b>的书；<b>01 和 1</b> 视为同一个数字。</li>
+          </ul>
+          <figure style="margin:18px auto 0;max-width:280px">
+            <div class="phone"><img src="assets/shots/filter.jpg" width="480" height="1039" loading="lazy" alt="手机画面的筛选摘要 — 筛选栏显示组数和卷数合计。"></div>
+            <figcaption>筛选摘要 — 组数与卷数合计</figcaption>
+          </figure>
+        </div>
+
+        <div class="manual-sec" id="sec-views">
+          <h2>🖼 五种视图</h2>
+          <div class="grid g2">
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>封面流</h3><small>3D 立体书排成排的视图</small></div></div>
+              <p>3D 立体书（封面 · 书脊 · 书页厚度）排成一排的视图。以中间的书为基准左右翻动，轻轻推一格翻一本，用力一甩最多能靠惯性翻 12 本。在首尾卷往外推，会像橡皮筋一样弹回来。</p>
+            </article>
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>书架</h3><small>书脊插在书架里</small></div></div>
+              <p>书脊插在书架里的样子，一眼能看到很多书。点书即选中，在下方的操作栏里可以读毕 · 修改 · 删除。</p>
+            </article>
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">📋</span><div><h3>列表</h3><small>一眼扫过的清单</small></div></div>
+              <p>封面缩略图和书名 · 作者 · 徽章排成列表，快速扫过。直接点封面缩略图会打开放大弹窗。</p>
+            </article>
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">📖</span><div><h3>精装 1</h3><small>打开的皮革精装书</small></div></div>
+              <p>左页是封面，右页展开书名 · 作者 · 出版社 · 星级 · 简介（系列则显示卷目说明）。点页面或在上面滑动，纸张会从中间弧形翻过去。</p>
+            </article>
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">📕</span><div><h3>精装 2</h3><small>微微斜躺的厚精装书</small></div></div>
+              <p>斜躺着的厚实立体精装书。左页是当前看的书，右页是下一本。点封面：单卷打开放大弹窗，系列打开卷列表。</p>
+            </article>
+            <article class="card view-card">
+              <div class="view-top"><span class="view-ico" aria-hidden="true">🔍</span><div><h3>封面放大弹窗</h3><small>五种视图都能用</small></div></div>
+              <p>点封面就能放大看。双指张开放大（双指缩放）、拖动移动、双击放大，点一下关闭。手机上下显示，宽屏左右两栏显示。</p>
+            </article>
+          </div>
+          <div class="callout cyan" style="margin-top:16px">
+            <b>没有封面的书呢？</b> 会显示成仿《训民正音谚解》风格的<b>韩纸古籍默认封面</b>。列表里的小格子里，则放一张写着书名前两个字的迷你韩纸卡片。
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="photo-frame"><img src="assets/shots/shelf.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的书架视图 — 书脊插在书架里的样子，能看见很多书。"></div>
+              <figcaption>🪵 书架视图</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="photo-frame"><img src="assets/shots/book2.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的精装 2 视图 — 斜躺的立体精装书左页是封面，右页是下一本的封面。"></div>
+              <figcaption>📕 精装 2 视图</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="manual-sec" id="sec-series">
+          <h2>📚 系列 · 套装管理</h2>
+          <p>同一系列的书显示成一组卡片，点卡片会打开系列窗口。顶部的主书卡片显示主卷的封面 · 书名 · 总卷数 · 已读数量。</p>
+          <ul>
+            <li><b>≡ 拖动排序</b> — 长按卷列表左侧的 <b>≡</b> 手柄拖放，顺序就会改变，从上往下 <b>1, 2, 3…</b> 的编号马上重排并一次保存。碰到屏幕边缘会自动滚动。</li>
+            <li><b>▲ ▼ 编号步进</b> — 一卷一卷地升号、降号。已经在用的编号会跳过，降到 0 以下就变成不编号（&lsquo;—&rsquo;）。</li>
+            <li><b>✓ 读毕徽章</b> — 点卷列表右侧的 未读毕 / ✓ 读毕 / ✓ n 次读毕 徽章，马上切换读毕状态。</li>
+            <li><b>📋 暂存 → ≫ 移动 · ＋ 添加</b> — 在其他列表 · 详情 · 放大弹窗里用 📋 按钮暂存书籍，屏幕下方的暂存栏会显示数量。在系列窗口里用 <b>≫ 移动</b> 移过去，或用 <b>＋ 添加</b> 再加入一卷。</li>
+            <li><b>＋ 添加（接着登记）</b> — 从系列窗口打开时，系列名会自动填好，跳过已有的卷数，从下一卷接着登记。</li>
+            <li><b>🧩 整理</b> — 找出同一系列的重复卷数，或像 &lsquo;（4,5卷）&rsquo; 那样作为合订本录入的整块套装，可以<b>合并为一卷</b>或<b>拆成 N·M 卷</b>。合并前会自动再保存一次书斋。</li>
+            <li><b>🎨 批量获取封面 &amp; 简介</b> — 从第 1 卷起依次查找与各卷相符的封面和简介并填入。只自动填入有把握的候选；完成后整理显示<b>成功的卷</b>和<b>跳过/失败的卷</b>。先把最上面的主卷选好，就会以那个版本为基准一起查找其余各卷。</li>
+            <li><b>✏️ 修改信息</b> — 修改书名 · 作者 · 出版社 · 分类 · 收藏 · 平台 · 系列归组 · 卷数 · 星级 · 笔记 · 评语 · 摘录。书名里有 &lsquo;3卷&rsquo; 时，也会顺便对上卷数。</li>
+            <li>详情 · 修改 · 系列窗口的 <b>✕</b> 会回到原来的位置和滚动位置。详情 → 修改信息 → ✕ 回到详情，在详情点 ✕ 回到系列。</li>
+            <li><b>✏️ 修改主书 · ☑ 删除所选 · 🔀 整套移动/合并</b> — 在系列窗口的主书卡片上直接修改，用复选框勾选的卷一次删除，也能把整套移到另一套或合并进去。还没买的书，把收藏类型设为 <b>🛒 心愿单</b> 就行。</li>
+          </ul>
+          <figure style="margin:18px auto 0;max-width:280px">
+            <div class="phone"><img src="assets/shots/coverfill.jpg" width="480" height="1039" loading="lazy" alt="在系列窗口里自动填入各卷封面的进度画面。"></div>
+            <figcaption>🎨 批量获取封面 &amp; 简介</figcaption>
+          </figure>
+        </div>
+
+        <div class="manual-sec" id="sec-settings">
+          <h2>⚙️ 设置</h2>
+          <p>点顶部栏右侧的 <b>⚙️</b> 会打开设置窗口。（按 Esc 或点外面就会关闭。）</p>
+          <div class="grid g2">
+            <article class="card">
+              <h3>📖 重新观看教程</h3>
+              <p>从头重新开始 5 步跟着做教程。</p>
+            </article>
+            <article class="card">
+              <h3>☀️ 主题 · 🌙 深色 · 自动</h3>
+              <p>在跟随设备设置的<b>自动</b>、纸张色的<b>浅色</b>、夜晚书斋<b>深色</b>中挑选。所选主题会被记住。</p>
+            </article>
+            <article class="card">
+              <h3>🌐 更改应用语言</h3>
+              <p>再次打开首次启动画面，在 🇰🇷 🇺🇸 🇯🇵 🇨🇳 中更换应用语言。更改语言后会从那个国家的书斋开始。</p>
+            </article>
+            <article class="card">
+              <h3>🗂️ 封面设备缓存</h3>
+              <p>把看过的封面保存在设备上，让书斋打开更快。可以开关、查看已保存的张数和容量，并用<b>清空缓存</b>整理。<b>预先保存全部封面</b>可以把书斋里的所有封面先下载下来。</p>
+            </article>
+            <article class="card">
+              <h3>💾 备份 / 恢复</h3>
+              <p>把整个书斋导出为一个<b>备份 ZIP</b> 文件，并用它还原。恢复前会自动再保存一次当前书斋。<b>☁️ Google Drive 备份</b>正在准备接入。</p>
+            </article>
+            <article class="card">
+              <h3>🔧 高级选项 — Google Books API 密钥（可选 · BYOK）</h3>
+              <p>用 Open Library · NDL · openBD 难以找到的书，可以填入免费的 Google Books API 密钥一起查找。不填密钥就不会使用 Google Books。密钥只保存在你的设备上，只在查找 Google Books 时发送。</p>
+            </article>
+            <article class="card">
+              <h3>📄 信息</h3>
+              <p>可以查看应用名称和版本、正在使用的版本（Full · Lite）、书目来源，以及<b>隐私政策</b> · <b>使用条款</b>链接。</p>
+            </article>
+          </div>
+          <p class="small-note">点设置窗口右上角的 <b>✕</b> 关闭按钮也能关闭。</p>
+        </div>
+
+        <div class="manual-sec" id="sec-read">
+          <h2>👑 读毕 · 重读 · 影视化</h2>
+          <ul>
+            <li><b>✓ 读毕</b> — 读完的书点一次 <b>✓ 读毕</b> 就记录下来。每次重读都会累加次数，从第 2 次起显示为 <b>✓ 2 次读毕 · ✓ 3 次读毕…</b>。在信息面板或卷列表里就能直接开关，或增加、减少次数。</li>
+            <li><b>👑 王冠</b> — 读得最多的书顶部会出现王冠横幅 <b>[读过 n 次]</b>，封面上有小 <b>×n</b> 标记。总排名第 1 的那一本会戴上 👑 王冠。</li>
+            <li><b>★ 星级</b> — 五颗星，可以给到半颗。显示在封面右上角。</li>
+            <li><b>笔记 · 评语 · 摘录</b> — 每本书都可以留下自己的笔记、评语和印象深刻的句子。笔记和评语也能被搜索到。</li>
+            <li><b>🎬 电影 · 剧集标记</b> — 用来标记被改编成电影、电视剧等影视作品的书。在修改或详情画面打开影视化，封面正上方就会出现 🎬 图标，一眼就能看出哪些书被拍成了影视。</li>
+          </ul>
+        </div>
+
+        <div class="manual-sec" id="sec-data">
+          <h2>💾 保存 · 数据 · 备份</h2>
+          <ul>
+            <li><b>保存位置</b> — 书斋数据只保存在设备里。书籍信息数据库和封面图片文件存放在你的手机 · 平板 · PC 的应用存储空间里，不需要注册账号或登录。</li>
+            <li><b>外部查询</b> — 查找书籍 · 封面 · 简介时，把输入的书名 · 作者 · ISBN 发送到 Open Library · 日本国立国会图书馆（NDL）· openBD。Google Books 只在填入免费 API 密钥时一起查找。你的笔记和评语不会离开设备。</li>
+            <li><b>封面加载</b> — 封面不会一次全部加载，而是看到哪里加载到哪里。过大的封面会自动缩小，显示更快。看过的封面可以存进封面设备缓存，下次马上显示。</li>
+            <li><b>备份 · 恢复</b> — 在 ⚙️ 设置 → 💾 备份 / 恢复 里，把整个书斋导出为一个<b>备份 ZIP</b> 文件，随时可以还原。恢复前会自动再保存一次当前书斋；如果文件损坏或格式不符，会不动书斋直接停下。<b>Google Drive 备份</b>正在准备中。</li>
+            <li><b>没有网络时</b> — 已经保存的书斋和封面没有网络也能打开。搜索新书、自动查询封面 · 简介需要网络。</li>
+          </ul>
+          <div class="callout">
+            <b>换设备时先备份。</b> 书斋保存在设备里，所以在换到新手机或 PC 之前，请在 ⚙️ 设置 → 💾 备份 / 恢复 里导出<b>备份 ZIP</b>。在新设备上恢复那个文件，书籍 · 封面 · 笔记 · 读毕记录都会原样搬过去。
+          </div>
+        </div>`,
+
+qna: `
+        <div class="page-head">
+          <span class="eyebrow">💬 QnA</span>
+          <h1 id="title-qna">常见<em>问题。</em></h1>
+          <p class="lead">整理了关于数据 · 版权 · API 密钥 · 价格 · 支持设备 · 备份的常见问题。找不到想要的答案，请通过 <a href="#/bug" style="color:var(--link);font-weight:700">🐞 问题反馈</a> 告诉我们。</p>
+        </div>
+
+        <div class="qa-list">
+          <details class="qa" open>
+            <summary>书斋数据保存在哪里？</summary>
+            <div class="qa-body">
+              <p>书斋<b>只保存在设备里</b>。书籍信息（书名 · 作者 · 出版社 · 星级 · 笔记 · 读毕次数等）和封面图片存放在你的手机 · 平板 · PC 的应用存储空间里，也不需要注册账号或登录。</p>
+              <p>想搬到其他设备时，在 ⚙️ 设置 → 💾 备份 / 恢复 里导出<b>备份 ZIP</b>，再在新设备上恢复那个文件即可。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>可以在哪些设备上使用？</summary>
+            <div class="qa-body">
+              <p>正在准备支持 <b>Android 手机 · 平板</b>和 <b>Windows PC</b>。任何设备上功能都一样，只是按屏幕大小调整布局。</p>
+              <p>手机的信息面板竖排在舞台下方，平板横屏和 PC 则在右侧展开为两栏信息面板。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>没有网络也能看吗？</summary>
+            <div class="qa-body">
+              <p>已经保存的书斋和封面可以打开。不过搜索新书、自动查询封面 · 简介、逐卷填充封面需要网络。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>封面和简介从哪里获取？</summary>
+            <div class="qa-body">
+              <p>从 <b>Open Library</b> · 日本<b>国立国会图书馆（NDL）</b>· <b>openBD</b> 查找封面 · 书名 · 作者 · 简介，多个来源的结果会汇到一起，每条结果都带有来源徽章。在 ⚙️ 设置的<b>高级选项</b>里填入免费的 <b>Google Books API 密钥</b>，也会一并查找 Google Books。</p>
+              <p>找不到封面的书会显示成仿《训民正音谚解》风格的韩纸古籍默认封面。没有满意的封面时，可以自己上传照片，或从封面搜索里挑一个换上。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>显示封面 · 简介不会有版权问题吗？</summary>
+            <div class="qa-body">
+              <p>这些是出版社和书店公开的<b>书目信息（封面 · 书名 · 作者 · 简介）</b>，目的是整理自己的个人书斋。应用不会保存或提供书籍的正文。</p>
+              <p>封面图片和简介的权利属于各家出版社 · 权利人。本应用不是让没有买书的人阅读内容的服务。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>一定要有 Google Books API 密钥吗？</summary>
+            <div class="qa-body">
+              <p>不用。基本搜索<b>不需要密钥</b>，用 Open Library · NDL · openBD 就能工作。在 ⚙️ 设置 → 🔧 高级选项填入<b>免费的 Google Books API 密钥</b>，也会一起查找 Google Books 的结果。</p>
+              <p>密钥只保存在你的设备上，只在查找 Google Books 时发送。不填就不会向 Google Books 发出请求。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>书斋最多能放多少本书？</summary>
+            <div class="qa-body">
+              <p>付费版（完整版）没有册数限制。几千本也能轻松装下，整套批量登记一次可以加入 <b>1~200 卷</b>。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>是付费的吗？价格是多少？</summary>
+            <div class="qa-body">
+              <p>是的，计划作为<b>付费应用</b>发布。正式发布还在准备中，价格一旦确定，会最先在本网站告诉大家。</p>
+              <p>发布后也在考虑<b>限时折扣</b>和<b>优惠码</b>活动。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>可以备份或搬到其他设备吗？</summary>
+            <div class="qa-body">
+              <p>可以。在 ⚙️ 设置 → 💾 备份 / 恢复 里把整个书斋导出为一个<b>备份 ZIP</b> 文件，在新设备上原样恢复，书籍 · 封面 · 笔记 · 读毕记录一次搬完。恢复前会自动再保存一次当前书斋，可以放心还原。</p>
+              <p><b>Google Drive</b> 自动备份也在准备中。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>读完的书再读一次，记录会怎样？</summary>
+            <div class="qa-body">
+              <p>每点一次 <b>✓ 读毕</b> 次数就累加。第 1 次显示 <b>✓ 读毕</b>，第 2 次起显示 <b>✓ 2 次读毕 · ✓ 3 次读毕…</b>，读得最多的书会有顶部王冠横幅和 👑 王冠。</p>
+            </div>
+          </details>
+          <details class="qa">
+            <summary>发现了问题，或者有想法。</summary>
+            <div class="qa-body">
+              <p>在 <a href="#/bug" style="color:var(--link);font-weight:700">🐞 问题反馈</a> 页面写下内容，用<b>发送邮件</b> · <b>复制内容</b> · <b>GitHub Issue</b> 中方便的方式发给我们。你发来的内容我们一定会在下次更新时确认。</p>
+            </div>
+          </details>
+        </div>`
+
+};

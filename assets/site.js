@@ -95,7 +95,7 @@
       if (cr.left < tr.left + 4) tabsEl.scrollLeft += cr.left - tr.left - 4;
       else if (cr.right > tr.right - 4) tabsEl.scrollLeft += cr.right - tr.right + 4;
     }
-    document.title = TITLES[route] + ' · OBAYA My Library';
+    document.title = ((window.obayaI18n && window.obayaI18n.pageTitle) ? window.obayaI18n.pageTitle(route) : TITLES[route]) + ' · OBAYA My Library';
     if (!opts.noScroll) window.scrollTo(0, 0);
     if (opts.focus) {
       var sec = document.getElementById('page-' + route);
@@ -321,14 +321,22 @@
     });
   });
 
-  /* 매뉴얼 목차 — 해시 라우팅과 충돌하지 않게 버튼으로 스크롤 */
-  Array.prototype.slice.call(document.querySelectorAll('[data-scroll]')).forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var el = document.getElementById(btn.getAttribute('data-scroll'));
-      if (!el) return;
-      var smooth = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-      el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-    });
+  /* 매뉴얼 목차 — 해시 라우팅과 충돌하지 않게 버튼으로 스크롤
+     (언어 전환 때 본문이 다시 그려지므로 문서 단위 위임으로 처리) */
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('[data-scroll]') : null;
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-scroll'));
+    if (!el) return;
+    var smooth = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+  });
+
+  /* 사이트 언어가 바뀌면 지금 페이지 제목도 함께 바뀐다 */
+  window.addEventListener('obaya:langchange', function () {
+    if (currentRoute) {
+      document.title = ((window.obayaI18n && window.obayaI18n.pageTitle) ? window.obayaI18n.pageTitle(currentRoute) : TITLES[currentRoute]) + ' · OBAYA My Library';
+    }
   });
 
   /* ------------------------------------------------------------------

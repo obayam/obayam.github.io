@@ -1,0 +1,218 @@
+/* ==========================================================================
+   obaya.co.kr — 4개국어 (KO / EN / JA / ZH)
+   - 헤더 언어 전환 · 첫 방문 언어 선택 모달 · 한국어 전용 페이지 안내 배지
+   ========================================================================== */
+
+/* 헤더 오른쪽 묶음 (미리보기 배지 + 언어 전환) */
+.header-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  min-width: 0;
+  margin-left: auto;
+}
+
+/* 언어 전환 — 컴팩트한 KO | EN | JA | ZH */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, .05);
+  flex: 0 0 auto;
+}
+.lang-switch button {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--dim);
+  font: inherit;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  line-height: 1;
+  min-width: 32px;
+  min-height: 34px;
+  padding: .42em .5em;
+  border-radius: 999px;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.lang-switch button:hover { color: #fff; background: rgba(255, 255, 255, .1); }
+.lang-switch button[aria-pressed="true"] {
+  background: linear-gradient(180deg, #f9e4b2, #e2b461);
+  color: #1b1405;
+  box-shadow: 0 8px 18px -10px rgba(243, 207, 134, .75);
+}
+.lang-switch button:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* 일본어 · 중국어는 단어 사이에 띄어쓰기가 없어 기존 word-break: keep-all 이면
+   문장이 줄바꿈되지 않고 넘친다 → ja/zh 본문에서는 기본 줄바꿈 규칙으로 되돌린다 */
+html:lang(ja) #app *,
+html:lang(zh) #app * { word-break: normal; }
+html:lang(ja) #app,
+html:lang(zh) #app { overflow-wrap: break-word; }
+
+/* 긴 영문 제목(My Library for …)과 카드 내용이 좁은 화면에서도 카드 안에서 줄바꿈되게 */
+#main .grid > *,
+#main .series-card > div,
+#main .card h3 { min-width: 0; }
+#main .card h3 { flex-wrap: wrap; }
+
+/* 한국어 전용 페이지(버그리포트 · 개발자 노트) 안내 배지 */
+.ko-note {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  margin: 0 0 16px;
+  padding: .4em .9em;
+  border-radius: 999px;
+  border: 1px dashed rgba(243, 207, 134, .42);
+  background: rgba(243, 207, 134, .07);
+  color: var(--gold);
+  font-size: .84rem;
+  font-weight: 700;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+/* --------------------------------------------------------------------------
+   첫 방문 언어 선택 모달 (OBAYA 다크 무드)
+   -------------------------------------------------------------------------- */
+.lang-picker {
+  /* 모달은 #app 밖에 있어 사이트 색 변수를 여기서 다시 선언한다 */
+  --ink: #f5f7fc;
+  --dim: #a7b1c7;
+  --gold: #f3cf86;
+  --cyan: #6fe6d6;
+  --line-2: rgba(255, 255, 255, .26);
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(4, 7, 13, .76);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  transition: opacity .26s ease;
+}
+.lang-picker.show { opacity: 1; }
+.lang-picker::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(34rem 22rem at 20% 10%, rgba(124, 140, 255, .18), transparent 62%),
+    radial-gradient(30rem 20rem at 84% 88%, rgba(56, 217, 198, .11), transparent 64%);
+}
+.lp-card {
+  position: relative;
+  width: min(430px, 100%);
+  padding: clamp(22px, 5vw, 32px) clamp(18px, 4vw, 28px) clamp(20px, 4vw, 26px);
+  border-radius: 24px;
+  border: 1px solid rgba(243, 207, 134, .34);
+  background: linear-gradient(180deg, #151c30 0%, #0b111f 100%);
+  box-shadow: 0 34px 90px -30px rgba(0, 0, 0, .9), 0 0 0 1px rgba(255, 255, 255, .04) inset;
+  text-align: center;
+  transform: translateY(10px) scale(.98);
+  transition: transform .26s cubic-bezier(.22, .61, .36, 1);
+}
+.lang-picker.show .lp-card { transform: none; }
+.lp-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #2a3556, #1a2238);
+  border: 1px solid rgba(243, 207, 134, .45);
+  font-size: 1.5rem;
+}
+.lp-card h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.22rem, 3.6vw, 1.45rem);
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: #fff;
+}
+.lp-card p {
+  margin: 0 auto 18px;
+  max-width: 34em;
+  color: var(--dim);
+  font-size: .92rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+.lp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.lp-btn {
+  position: relative;
+  appearance: none;
+  -webkit-appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 72px;
+  padding: .7em .6em;
+  border-radius: 16px;
+  border: 1.5px solid var(--line-2);
+  background: rgba(255, 255, 255, .045);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+.lp-btn:hover { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .45); }
+.lp-btn:active { transform: scale(.98); }
+.lp-btn:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.lp-btn .lp-lang { font-size: 1.06rem; font-weight: 800; line-height: 1.25; }
+.lp-btn small { color: var(--dim); font-size: .68rem; font-weight: 700; letter-spacing: .12em; }
+.lp-btn .lp-rec {
+  position: absolute;
+  top: -9px;
+  right: 10px;
+  padding: .12em .55em;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f9e4b2, #e2b461);
+  color: #1b1405;
+  font-style: normal;
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  line-height: 1.5;
+  white-space: nowrap;
+  box-shadow: 0 6px 14px -8px rgba(243, 207, 134, .8);
+}
+.lp-btn.is-suggested {
+  border-color: rgba(243, 207, 134, .85);
+  background: linear-gradient(180deg, rgba(243, 207, 134, .18), rgba(243, 207, 134, .06));
+  box-shadow: 0 14px 34px -20px rgba(243, 207, 134, .8);
+}
+
+@media (max-width: 480px) {
+  .header-note { font-size: .74rem; }
+  .lang-switch button { min-width: 30px; min-height: 32px; font-size: .68rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-picker, .lp-card { transition: none; }
+}

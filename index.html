@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/i18n.css">
 </head>
 <body class="locked">
 
@@ -64,7 +65,15 @@
           <span class="brand-mark" aria-hidden="true">📚</span>
           <span class="brand-text"><b>OBAYA</b><small>My Library for Book · 마이라이브러리</small></span>
         </a>
-        <span class="header-note">🔒 출시 전 비공개 미리보기</span>
+        <div class="header-right">
+          <span class="header-note">🔒 출시 전 비공개 미리보기</span>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="ko" aria-pressed="true" lang="ko">KO</button>
+            <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+            <button type="button" data-lang="ja" aria-pressed="false" lang="ja">JA</button>
+            <button type="button" data-lang="zh" aria-pressed="false" lang="zh">ZH</button>
+          </div>
+        </div>
       </div>
       <nav class="tabs" aria-label="홈페이지 메뉴">
         <a class="tab" href="#/about" data-route="about">📚 어플소개</a>
@@ -1145,8 +1154,27 @@
   </footer>
 </div>
 
+<!-- 첫 방문 언어 선택 모달 (비밀의 문이 열린 직후 · obaya_lang 이 비어 있을 때만) -->
+<div id="langPicker" class="lang-picker" hidden>
+  <div class="lp-card" role="dialog" aria-modal="true" aria-labelledby="lpTitle" aria-describedby="lpSub">
+    <span class="lp-mark" aria-hidden="true">🌐</span>
+    <h2 id="lpTitle">Choose your language</h2>
+    <p id="lpSub">Pick the language for this site. You can switch anytime from the header.</p>
+    <div class="lp-grid" role="group" aria-label="Language">
+      <button type="button" class="lp-btn" data-lang="ko"><span class="lp-lang" lang="ko">한국어</span><small>KO</small><em class="lp-rec" hidden></em></button>
+      <button type="button" class="lp-btn" data-lang="en"><span class="lp-lang" lang="en">English</span><small>EN</small><em class="lp-rec" hidden></em></button>
+      <button type="button" class="lp-btn" data-lang="ja"><span class="lp-lang" lang="ja">日本語</span><small>JA</small><em class="lp-rec" hidden></em></button>
+      <button type="button" class="lp-btn" data-lang="zh"><span class="lp-lang" lang="zh-cn">简体中文</span><small>ZH</small><em class="lp-rec" hidden></em></button>
+    </div>
+  </div>
+</div>
+
 <div id="toast" role="status" aria-live="polite"></div>
 
+<script src="assets/i18n/en.js"></script>
+<script src="assets/i18n/ja.js"></script>
+<script src="assets/i18n/zh.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="assets/site.js"></script>
 <script data-goatcounter="https://obaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
