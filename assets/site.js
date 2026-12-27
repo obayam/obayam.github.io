@@ -526,9 +526,45 @@
       .catch(function () { finish(); /* 조용히 hidden 유지 */ });
   }
 
+  /* ------------------------------------------------------------------
+     법적 고지 링크(개인정보처리방침 · 이용약관)
+     - 지금 언어에 맞춰 주소 해시(#ko/#en/#ja/#zh)와 글자를 함께 바꾼다
+     - 사이트 언어는 <html lang="..."> 를 따른다 (jp → ja 로 맞춤)
+     ------------------------------------------------------------------ */
+  var LEGAL_LABELS = {
+    ko: { privacy: '개인정보처리방침', terms: '이용약관' },
+    en: { privacy: 'Privacy Policy', terms: 'Terms of Service' },
+    ja: { privacy: 'プライバシーポリシー', terms: '利用規約' },
+    zh: { privacy: '隐私政策', terms: '使用条款' }
+  };
+  function legalLang(raw) {
+    var s = String(raw || '').toLowerCase();
+    if (s.indexOf('zh') === 0) return 'zh';
+    if (s === 'jp' || s.indexOf('ja') === 0) return 'ja';
+    if (s.indexOf('en') === 0) return 'en';
+    if (s.indexOf('ko') === 0) return 'ko';
+    return 'ko';
+  }
+  function applyLegalLinks() {
+    var lang = legalLang(document.documentElement.getAttribute('lang') || 'ko');
+    var links = document.querySelectorAll('a[data-legal]');
+    for (var i = 0; i < links.length; i++) {
+      var kind = links[i].getAttribute('data-legal');
+      var label = LEGAL_LABELS[lang] && LEGAL_LABELS[lang][kind];
+      if (!label) continue;
+      links[i].setAttribute('href', '/legal/' + kind + '.html#' + lang);
+      links[i].textContent = label;
+    }
+  }
+
   /* 초기 상태 */
   refreshPreview();
   loadCoverVisits();
+  applyLegalLinks();
+  /* <html lang> 이 바뀌면(사이트 언어 전환) 법적 고지 링크도 바로 따라 바뀐다 */
+  if (window.MutationObserver) {
+    new MutationObserver(applyLegalLinks).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  }
 
   if (gateIsOpen()) {
     /* 이 탭에서 이미 문을 통과했다 → 새로고침 · 주소 이동에도 그대로 열린다 */

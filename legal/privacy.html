@@ -310,7 +310,7 @@ td { color: var(--body); }
 <body>
 <div class="bg" aria-hidden="true"></div>
 <!-- top bar: brand + document switch (privacy.html <-> terms.html) -->
-<header class="bar"><div class="bar-in"><a class="brand" href="https://obaya.co.kr" aria-label="OBAYA — My Library for Book"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#0d1322"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7c8cff" stroke-width="4"/></svg><span>OBAYA</span><span class="sub">My Library for Book</span></a><nav class="switch" aria-label="Legal documents"><a class="sw on" href="privacy.html" aria-current="page"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a class="sw" href="terms.html"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a></nav></div></header>
+<header class="bar"><div class="bar-in"><a class="brand" href="https://obaya.co.kr" aria-label="OBAYA — My Library for Book"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#0d1322"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7c8cff" stroke-width="4"/></svg><span>OBAYA</span><span class="sub">My Library for Book</span></a><nav class="switch" aria-label="Legal documents"><a class="sw on" href="privacy.html#ko" data-doclink="privacy" aria-current="page"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a class="sw" href="terms.html#ko" data-doclink="terms"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a></nav></div></header>
 <!-- draft notice: delete this single block before official publication -->
 <div class="draft" role="note"><div class="draft-in"><span class="draft-tag" data-l="ko">초안</span><span data-l="ko">이 문서는 검토용 초안입니다. 정식 공개 전에 최종 문구와 시행일을 확인해 주세요.</span><span class="draft-tag" data-l="en" hidden>DRAFT</span><span data-l="en" hidden>This document is a draft for review. Final wording and the effective date will be confirmed before publication.</span><span class="draft-tag" data-l="ja" hidden>草案</span><span data-l="ja" hidden>この文書は確認用の草案です。正式公開前に最終文言と施行日を確定します。</span><span class="draft-tag" data-l="zh" hidden>草稿</span><span data-l="zh" hidden>本文件为供审阅的草稿。正式发布前将确认最终文本与生效日期。</span></div></div>
 <main class="wrap">
@@ -944,7 +944,7 @@ td { color: var(--body); }
     </div>
   </article>
 </main>
-<footer class="ft"><div>© 2027 OBAYA · My Library for Book</div><nav aria-label="Footer"><a href="privacy.html"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a href="terms.html"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a><a href="https://obaya.co.kr">obaya.co.kr</a></nav></footer>
+<footer class="ft"><div>© 2027 OBAYA · My Library for Book</div><nav aria-label="Footer"><a href="privacy.html#ko" data-doclink="privacy"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a href="terms.html#ko" data-doclink="terms"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a><a href="mailto:support@obaya.co.kr">support@obaya.co.kr</a><a href="https://obaya.co.kr">obaya.co.kr</a></nav></footer>
 
 <script>
 (function () {
@@ -963,10 +963,19 @@ td { color: var(--body); }
     }
   }
 
+  /* 상단 · 하단 문서 전환 링크(privacy.html <-> terms.html)에도 지금 언어 해시를 그대로 붙인다 */
+  function applyDocLinks(lang) {
+    var links = document.querySelectorAll('a[data-doclink]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].setAttribute('href', links[i].getAttribute('data-doclink') + '.html#' + lang);
+    }
+  }
+
   function show(lang, opts) {
     opts = opts || {};
     if (LANGS.indexOf(lang) < 0) lang = 'ko';
     applyLabels(lang);
+    applyDocLinks(lang);
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-lang') === lang;
       t.setAttribute('aria-selected', on ? 'true' : 'false');
