@@ -33,6 +33,7 @@
       top: '↑ 맨 위로',
       switchAria: '언어 선택',
       koNote: '',
+      brAttach: '📎 캡처 사진은 바로 첨부해 주시고, 영상이나 큰 파일은 메일함 용량 제한 때문에 유튜브 일부 공개·클라우드 링크로 보내 주시면 더 빨라요.',
       tabs: { about: '📚 어플소개', tutorial: '🧭 튜토리얼', manual: '📖 매뉴얼', qna: '💬 QnA', bug: '🐞 버그리포트', devnote: '📝 개발자 노트' },
       titles: { about: '어플소개', tutorial: '튜토리얼', manual: '매뉴얼', qna: 'QnA', bug: '버그리포트', devnote: '개발자 노트' },
       picker: { title: '언어를 선택하세요', sub: '보고 싶은 언어로 홈페이지를 볼 수 있어요. 언제든 상단에서 바꿀 수 있어요.', rec: '추천', aria: '언어 선택' }
@@ -47,6 +48,7 @@
       top: '↑ Back to top',
       switchAria: 'Language',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> This page is currently in Korean only.',
+      brAttach: '📎 Screenshot photos can be attached right away. For videos or large files, our mailbox has a size limit, so sending them as a YouTube unlisted link or a cloud link helps us look into them faster.',
       tabs: { about: '📚 About', tutorial: '🧭 Tutorial', manual: '📖 Manual', qna: '💬 Q&A', bug: '🐞 Bug Report', devnote: '📝 Dev Notes' },
       titles: { about: 'About', tutorial: 'Tutorial', manual: 'Manual', qna: 'Q&A', bug: 'Bug Report', devnote: 'Dev Notes' },
       picker: { title: 'Choose your language', sub: 'Pick the language you’d like to read this site in. You can switch anytime from the header.', rec: 'Suggested', aria: 'Choose language' }
@@ -61,6 +63,7 @@
       top: '↑ ページ上部へ',
       switchAria: '言語',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> このページは現在、韓国語のみで提供しています。',
+      brAttach: '📎 スクリーンショット写真はそのまま添付してください。動画や大きめのファイルは、メールボックスの容量制限があるため、YouTube の限定公開リンクやクラウドのリンクで送っていただけると、より早く確認できます。',
       tabs: { about: '📚 アプリ紹介', tutorial: '🧭 チュートリアル', manual: '📖 マニュアル', qna: '💬 Q&A', bug: '🐞 バグ報告', devnote: '📝 開発ノート' },
       titles: { about: 'アプリ紹介', tutorial: 'チュートリアル', manual: 'マニュアル', qna: 'Q&A', bug: 'バグ報告', devnote: '開発ノート' },
       picker: { title: '言語を選んでください', sub: 'ホームページを表示する言語をお選びください。ヘッダーからいつでも変更できます。', rec: 'おすすめ', aria: '言語を選択' }
@@ -75,6 +78,7 @@
       top: '↑ 回到顶部',
       switchAria: '语言',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> 此页面目前仅提供韩语版本。',
+      brAttach: '📎 截图照片可以直接作为附件发送。视频或较大的文件，由于邮箱有容量限制，请通过 YouTube 不公开链接或云盘链接发送，这样我们能更快收到并查看。',
       tabs: { about: '📚 应用介绍', tutorial: '🧭 教程', manual: '📖 手册', qna: '💬 问答', bug: '🐞 问题反馈', devnote: '📝 开发者笔记' },
       titles: { about: '应用介绍', tutorial: '教程', manual: '手册', qna: '问答', bug: '问题反馈', devnote: '开发者笔记' },
       picker: { title: '请选择语言', sub: '请选择主页的显示语言，之后可随时在顶部切换。', rec: '推荐', aria: '选择语言' }
@@ -186,6 +190,10 @@
         head.insertBefore(badge, head.firstChild);
       }
     });
+
+    /* 버그리포트 첨부 안내 — 이 한 줄만은 보고 있는 언어로 바꿔 준다 (나머지 버그리포트 본문은 한국어 원문) */
+    var brAttach = document.getElementById('brAttachNote');
+    if (brAttach && t.brAttach) brAttach.textContent = t.brAttach;
 
     /* 푸터 */
     var copy = document.querySelector('.site-footer .wrap > span');

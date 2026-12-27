@@ -551,7 +551,8 @@ figcaption {
   color: var(--gold);
   line-height: 1.25;
 }
-.stat span { display: block; font-size: .9rem; color: var(--muted); margin-top: .25em; line-height: 1.5; }
+/* .stat > span : 바로 아래 설명 글만 block. 안쪽 국기(.flag-row/.flag)는 건드리지 않는다 */
+.stat > span { display: block; font-size: .9rem; color: var(--muted); margin-top: .25em; line-height: 1.5; }
 @media (max-width: 760px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { grid-template-columns: minmax(0, 1fr); }
@@ -623,6 +624,19 @@ figcaption {
 }
 .callout.cyan { border-left-color: var(--cyan); background: linear-gradient(90deg, rgba(111, 230, 214, .12), rgba(111, 230, 214, .02)); color: #d7f5f0; }
 .callout b { color: #fff; }
+
+/* 버그리포트 · 문의 메일 첨부 안내 (2026-12-27 · 4개국어) */
+.attach-note {
+  margin: 0 0 24px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: 1px dashed var(--line-2);
+  background: rgba(243, 207, 134, .06);
+  color: #efe4cb;
+  font-size: .97rem;
+  line-height: 1.8;
+  word-break: keep-all;
+}
 
 /* Series vision */
 .series-card { display: flex; gap: 14px; align-items: flex-start; }
@@ -1015,6 +1029,9 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
 .flag-cn { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23de2910'/%3E%3Cg fill='%23ffde00'%3E%3Cpath d='M4.6 2.5l.85 1.75 1.93.28-1.4 1.36.33 1.92L4.6 6.9 2.89 7.81l.33-1.92L1.82 4.53l1.93-.28z'/%3E%3Ccircle cx='8.1' cy='1.7' r='.62'/%3E%3Ccircle cx='9.5' cy='3.4' r='.62'/%3E%3Ccircle cx='9.5' cy='5.5' r='.62'/%3E%3Ccircle cx='8.1' cy='7.2' r='.62'/%3E%3C/g%3E%3C/svg%3E"); }
 .flag-row { display: inline-flex; align-items: center; gap: 3px; vertical-align: -.08em; margin: 0 .15em; }
 .flag-row .flag { margin: 0; }
+/* .stat 안에서도 국기 4개가 한 줄로 나란히 서도록 (2026-12-27 M1) */
+.stat .flag-row { display: inline-flex; align-items: center; gap: 3px; margin: 0 .15em; line-height: 1; vertical-align: -.08em; }
+.stat .flag { display: inline-block; margin: 0; }
 
 /* 어플소개 — 공감형 중복 구매 방지 카피 */
 .empathy {

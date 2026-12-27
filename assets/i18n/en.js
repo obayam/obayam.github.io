@@ -521,7 +521,7 @@ manual: `
         <div class="manual-sec" id="sec-data">
           <h2>💾 Storage · data · backup</h2>
           <ul>
-            <li><b>Where it's stored</b> — library data is stored only on your device. The book database and cover image files are kept in the app storage of your phone · tablet · PC, and no account signup or login is needed.</li>
+            <li><b>Where it's stored</b> — library data is stored only on your device. The book database and cover image files are kept in the app storage of your phone · tablet · PC, and no account signup or login is needed. On PC, you can choose any folder in the save-location window; on Android, backups are saved in My Files → Documents → My Library for Book/. Choosing a folder on Android and the share sheet are coming in a future update.</li>
             <li><b>External lookups</b> — when searching books · covers · descriptions, the title · author · ISBN you enter is sent to Open Library · Japan's National Diet Library (NDL) · openBD. Google Books is searched together only when you add a free API key. Your notes and comments never leave the device.</li>
             <li><b>Cover loading</b> — covers aren't loaded all at once but as they come into view. Oversized covers are shrunk automatically so they show quickly. Covers you've seen once can be saved in the cover device cache and shown right away next time.</li>
             <li><b>Backup · restore</b> — in ⚙️ Settings → 💾 Backup / restore, export the whole library as one <b>backup ZIP</b> file and roll back to it anytime. Before restoring, the current library is automatically kept once more, and if the file is damaged or in the wrong format, it stops without touching your library. <b>Google Drive backup</b> is in preparation.</li>
