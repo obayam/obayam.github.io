@@ -158,6 +158,12 @@
         btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-lang') === lang ? 'true' : 'false');
       }
     }
+    var toggle = document.querySelector('.lang-toggle');
+    if (toggle) {
+      var code = toggle.querySelector('b');
+      if (code) code.textContent = lang.toUpperCase();
+      toggle.setAttribute('aria-label', t.switchAria + ' (' + lang.toUpperCase() + ')');
+    }
 
     /* 고객 화면 본문 (어플소개 · 튜토리얼 · 매뉴얼 · QnA) */
     SECTIONS.forEach(function (name) {
@@ -298,8 +304,14 @@
     }, 640);
   }
 
-  /* 헤더 스위처 */
+  /* 헤더 스위처 (넓은 화면: KO|EN|JA|ZH 인라인 · 좁은 폰: 🌐 KO ▾ 드롭다운) */
   var switchEl = document.querySelector('.lang-switch');
+  var langToggle = document.querySelector('.lang-toggle');
+  function setSwitchOpen(open) {
+    if (!switchEl) return;
+    switchEl.classList.toggle('open', !!open);
+    if (langToggle) langToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
   if (switchEl) {
     switchEl.addEventListener('click', function (e) {
       var btn = e.target && e.target.closest ? e.target.closest('button[data-lang]') : null;
@@ -308,6 +320,21 @@
       if (LANGS.indexOf(lang) === -1) return;
       saveLang(lang);
       applyLang(lang);
+      setSwitchOpen(false);
+    });
+  }
+  if (langToggle && switchEl) {
+    langToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setSwitchOpen(!switchEl.classList.contains('open'));
+    });
+    document.addEventListener('click', function (e) {
+      if (!switchEl.classList.contains('open')) return;
+      if (switchEl.contains(e.target) || langToggle.contains(e.target)) return;
+      setSwitchOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && switchEl.classList.contains('open')) setSwitchOpen(false);
     });
   }
 

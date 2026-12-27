@@ -11,7 +11,32 @@
   gap: 8px 10px;
   min-width: 0;
   margin-left: auto;
+  position: relative;
 }
+
+/* 좁은 폰에서는 현재 언어 하나만 보이는 드롭다운 버튼 */
+.lang-toggle {
+  display: none;
+  align-items: center;
+  gap: .3em;
+  min-height: 36px;
+  padding: .32em .7em;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, .05);
+  color: var(--ink);
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.lang-toggle b { color: var(--gold); letter-spacing: .04em; }
+.lang-toggle .caret { color: var(--dim); font-size: .7em; }
+.lang-toggle:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.lang-toggle[aria-expanded="true"] { border-color: rgba(243, 207, 134, .7); }
 
 /* 언어 전환 — 컴팩트한 KO | EN | JA | ZH */
 .lang-switch {
@@ -211,7 +236,32 @@ html:lang(zh) #app { overflow-wrap: break-word; }
 
 @media (max-width: 480px) {
   .header-note { font-size: .74rem; }
-  .lang-switch button { min-width: 30px; min-height: 32px; font-size: .68rem; }
+  .lang-toggle { display: inline-flex; }
+  .lang-switch {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 6px;
+    border-radius: 16px;
+    background: #101828;
+    border-color: rgba(243, 207, 134, .35);
+    box-shadow: 0 22px 50px -18px rgba(0, 0, 0, .9);
+    z-index: 40;
+  }
+  .lang-switch.open { display: inline-flex; }
+  .lang-switch button {
+    min-width: 108px;
+    min-height: 44px;
+    padding: .5em .9em;
+    border-radius: 12px;
+    font-size: .9rem;
+    text-align: left;
+  }
+  .lang-switch button[aria-pressed="true"] { text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lang-picker, .lp-card { transition: none; }
