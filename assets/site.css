@@ -86,18 +86,18 @@ html, body { overflow-x: clip; }
 #cover .badge {
   display: inline-flex;
   align-items: center;
-  gap: .55em;
-  padding: .62em 1.12em;
-  border: 1px solid rgba(255, 255, 255, .09);
+  gap: .58em;
+  padding: .74em 1.34em;
+  border: 1px solid rgba(255, 255, 255, .11);
   border-radius: 999px;
-  background: rgba(255, 255, 255, .04);
+  background: rgba(255, 255, 255, .045);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  color: #c8d0e2;
-  font-size: clamp(.86rem, 1.9vw, .95rem);
+  color: #d3daeb;
+  font-size: clamp(.92rem, 2vw, 1.04rem);
   font-weight: 500;
   letter-spacing: .02em;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset, 0 12px 32px -18px rgba(124, 140, 255, .6);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .07) inset, 0 12px 32px -18px rgba(124, 140, 255, .6);
 }
 #cover .dot {
   width: .44em; height: .44em; border-radius: 50%;
@@ -162,6 +162,17 @@ html, body { overflow-x: clip; }
   #cover .body { max-width: 100%; }
   #cover .body .line { display: block; }
 }
+/* 한국어 설명 아래에 조용히 얹는 영문 한 줄 (국문 + 영문만) */
+#cover .cover-en {
+  margin: calc(clamp(20px, 3.4vw, 32px) * -0.45) 0 0;
+  font-size: clamp(.74rem, 1.8vw, .88rem);
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-indent: .18em;
+  line-height: 1.5;
+  color: #6b7690;
+  word-break: keep-all;
+}
 #cover footer {
   position: relative;
   z-index: 1;
@@ -178,15 +189,10 @@ html, body { overflow-x: clip; }
 #cover .cover-visits {
   margin-top: 7px;
   font-size: .74rem;
-  letter-spacing: .14em;
-  color: #4f5971;
+  letter-spacing: .16em;
+  text-indent: .16em;
+  color: #59647e;
   font-variant-numeric: tabular-nums;
-}
-#cover .cover-visits::before,
-#cover .cover-visits::after {
-  content: "·";
-  margin: 0 .6em;
-  color: #353e54;
 }
 /* 약관 링크 — 푸터 아래 작게 (본 홈페이지 푸터 전용) */
 .legal-links {
@@ -209,6 +215,7 @@ html, body { overflow-x: clip; }
 #cover .d3 { animation-delay: .3s; }
 #cover .d4 { animation-delay: .44s; }
 #cover .d5 { animation-delay: .58s; }
+#cover .d6 { animation-delay: .7s; }
 @keyframes coverFadeUp { to { opacity: 1; transform: none; } }
 
 /* 동굴 문 열림 오버레이 */

@@ -520,7 +520,7 @@
         /* GoatCounter는 "1,234" 처럼 천 단위 구분이 들어간 문자열로 준다 → 그대로 사용 */
         var n = String(data.count).replace(/\s+/g, ' ').trim();
         if (!n || !/^[0-9][0-9,.\u00a0 ]*$/.test(n)) return;
-        el.textContent = '방문 ' + n;
+        el.textContent = 'VISITORS · ' + n;
         el.hidden = false;
       })
       .catch(function () { finish(); /* 조용히 hidden 유지 */ });
