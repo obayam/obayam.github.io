@@ -118,20 +118,6 @@ img, svg { max-width: 100%; }
   box-shadow: 0 10px 22px -14px rgba(124, 140, 255, .9);
 }
 
-/* ---------- draft notice (remove for launch) ---------- */
-.draft { background: rgba(255, 184, 107, .08); border-bottom: 1px solid rgba(255, 184, 107, .22); color: #efd3ac; }
-.draft-in {
-  max-width: var(--maxw); margin: 0 auto;
-  padding: 9px clamp(14px, 4vw, 28px);
-  display: flex; flex-wrap: wrap; gap: .35em .7em; align-items: baseline;
-  font-size: .86rem; line-height: 1.6;
-}
-.draft-tag {
-  flex: none; font-weight: 700; letter-spacing: .08em; font-size: .76rem;
-  color: var(--warn); border: 1px solid rgba(255, 184, 107, .45);
-  border-radius: 6px; padding: 0 .5em;
-}
-
 /* ---------- layout ---------- */
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(14px, 4vw, 28px) 40px; }
 .tabs-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: clamp(18px, 3.4vw, 30px) 0 14px; }
@@ -291,7 +277,7 @@ td { color: var(--body); }
 
 /* ---------- print ---------- */
 @media print {
-  .bg, .bar, .draft, .tabs-row, .ft, .toc { display: none !important; }
+  .bg, .bar, .tabs-row, .ft, .toc { display: none !important; }
   body { background: #fff !important; color: #111; font-size: 11pt; line-height: 1.6; }
   .wrap { max-width: none; padding: 0; }
   .dochead, .doc-body { border: 0; box-shadow: none; background: #fff; padding: 0; border-radius: 0; }
@@ -311,8 +297,6 @@ td { color: var(--body); }
 <div class="bg" aria-hidden="true"></div>
 <!-- top bar: brand + document switch (privacy.html <-> terms.html) -->
 <header class="bar"><div class="bar-in"><a class="brand" href="https://obaya.co.kr" aria-label="OBAYA — My Library for Book"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#0d1322"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7c8cff" stroke-width="4"/></svg><span>OBAYA</span><span class="sub">My Library for Book</span></a><nav class="switch" aria-label="Legal documents"><a class="sw on" href="privacy.html#ko" data-doclink="privacy" aria-current="page"><span data-l="ko">개인정보처리방침</span><span data-l="en" hidden>Privacy Policy</span><span data-l="ja" hidden>プライバシーポリシー</span><span data-l="zh" hidden>隐私政策</span></a><a class="sw" href="terms.html#ko" data-doclink="terms"><span data-l="ko">이용약관</span><span data-l="en" hidden>Terms of Service</span><span data-l="ja" hidden>利用規約</span><span data-l="zh" hidden>使用条款</span></a></nav></div></header>
-<!-- draft notice: delete this single block before official publication -->
-<div class="draft" role="note"><div class="draft-in"><span class="draft-tag" data-l="ko">초안</span><span data-l="ko">이 문서는 검토용 초안입니다. 정식 공개 전에 최종 문구와 시행일을 확인해 주세요.</span><span class="draft-tag" data-l="en" hidden>DRAFT</span><span data-l="en" hidden>This document is a draft for review. Final wording and the effective date will be confirmed before publication.</span><span class="draft-tag" data-l="ja" hidden>草案</span><span data-l="ja" hidden>この文書は確認用の草案です。正式公開前に最終文言と施行日を確定します。</span><span class="draft-tag" data-l="zh" hidden>草稿</span><span data-l="zh" hidden>本文件为供审阅的草稿。正式发布前将确认最终文本与生效日期。</span></div></div>
 <main class="wrap">
   <div class="tabs-row">
     <div class="tabs" role="tablist" aria-label="Language / 언어">
@@ -342,7 +326,7 @@ td { color: var(--body); }
         <ul>
           <li>서재 데이터(책 목록·메모·완독 회차·표지 이미지 등)는 <strong>이용자 기기 안에만</strong> 저장됩니다.</li>
           <li>운영자는 서버를 운영하지 않으며, 이용자의 개인정보를 수집·보관하지 않습니다.</li>
-          <li>광고·행동 분석·추적 도구가 포함되어 있지 않습니다.</li>
+          <li>앱에는 광고·행동 분석·추적 도구가 포함되어 있지 않습니다. (웹사이트의 익명 방문 집계는 04항 참고)</li>
           <li>Google Drive 백업은 <strong>이용자가 직접 켠 경우에만</strong> 이용자 본인의 Google 계정 안에 저장되며, 운영자는 접근할 수 없습니다.</li>
           <li>책 검색과 표지 조회는 공개 서지 서비스(Open Library, 일본 국립국회도서관, openBD)에 기기에서 직접 요청합니다. Google Books는 이용자가 본인의 API 키를 입력한 경우에만 사용됩니다.</li>
         </ul>
@@ -394,6 +378,7 @@ td { color: var(--body); }
         <li>위치 정보, 연락처, 통화 기록, 기기의 사진 전체에 대한 접근 권한을 요청하지 않습니다.</li>
         <li>제3자 광고 SDK, 행동 분석·이용 통계 수집 도구, 자동 오류 전송(크래시 리포팅) 도구를 포함하지 않습니다.</li>
         <li>운영자는 앱을 위한 별도 서버를 운영하지 않으며, 이용자 데이터를 수집·저장·판매·제공하지 않습니다.</li>
+        <li>다만 운영자의 웹사이트(obaya.co.kr)는 쿠키를 사용하지 않는 <strong>GoatCounter</strong>로 익명의 방문 횟수(페이지 조회 수)만 집계합니다. 쿠키를 저장하지 않고, 개인을 식별하는 정보를 수집하지 않으며, 다른 사이트와 이어지는 교차 사이트 추적을 하지 않습니다. 앱 자체에는 이러한 방문 집계를 포함해 어떤 분석·추적·광고 도구도 들어 있지 않습니다.</li>
       </ul>
 
       <h2 id="s-ko-5"><span class="n">05</span>외부 서비스로의 직접 요청</h2>
@@ -550,6 +535,7 @@ td { color: var(--body); }
         <li>It does not request location, contacts, call logs, or access to your entire photo library.</li>
         <li>It contains no third-party advertising SDKs, behavioral analytics or usage-statistics tools, or automatic crash-reporting tools.</li>
         <li>The Operator runs no server for the App and does not collect, store, sell, or provide user data.</li>
+        <li>However, the Operator's website (obaya.co.kr) uses <strong>GoatCounter</strong>, a cookie-free analytics tool, solely to count anonymous page visits. It sets no cookies, collects no personally identifying information, and does no cross-site tracking. The App itself contains no analytics, tracking, or advertising tools of any kind, including visit counting.</li>
       </ul>
 
       <h2 id="s-en-5"><span class="n">05</span>Direct Requests to External Services</h2>
@@ -653,7 +639,7 @@ td { color: var(--body); }
         <ul>
           <li>書斎データ（書籍リスト・メモ・読了回数・表紙画像など）は、<strong>お使いの端末内にのみ</strong>保存されます。</li>
           <li>運営者はサーバーを運用しておらず、利用者の個人情報を収集・保管しません。</li>
-          <li>広告・行動分析・追跡ツールは組み込まれていません。</li>
+          <li>本アプリには広告・行動分析・追跡ツールは組み込まれていません（ウェブサイトの匿名の訪問集計は「04」を参照）。</li>
           <li>Google Drive バックアップは、<strong>利用者が自らオンにした場合にのみ</strong>、利用者ご自身の Google アカウント内に保存され、運営者はアクセスできません。</li>
           <li>書籍検索や表紙の取得は、公開書誌サービス（Open Library、国立国会図書館、openBD）に端末から直接リクエストします。Google Books は利用者がご自身の API キーを入力した場合にのみ使用されます。</li>
         </ul>
@@ -705,6 +691,7 @@ td { color: var(--body); }
         <li>位置情報、連絡先、通話履歴、端末の写真全体へのアクセス権限を求めません。</li>
         <li>第三者の広告 SDK、行動分析・利用統計の収集ツール、自動エラー送信（クラッシュレポート）ツールを組み込んでいません。</li>
         <li>運営者は本アプリのためのサーバーを運用しておらず、利用者データを収集・保存・販売・提供しません。</li>
+        <li>ただし、運営者のウェブサイト（obaya.co.kr）では、Cookie を使用しない <strong>GoatCounter</strong> を用いて匿名の訪問数（ページビュー数）のみを集計しています。Cookie を保存せず、個人を識別する情報を収集せず、サイトをまたぐクロスサイトトラッキングも行いません。本アプリ自体には、このような訪問集計を含め、分析・追跡・広告ツールは一切含まれていません。</li>
       </ul>
 
       <h2 id="s-ja-5"><span class="n">05</span>外部サービスへの直接リクエスト</h2>
@@ -860,6 +847,7 @@ td { color: var(--body); }
         <li>不请求位置信息、通讯录、通话记录或设备全部照片的访问权限。</li>
         <li>不包含第三方广告 SDK、行为分析或使用统计收集工具、自动错误上报（崩溃报告）工具。</li>
         <li>运营者不为本应用运营任何服务器，不收集、存储、出售或提供用户数据。</li>
+        <li>但运营者的网站（obaya.co.kr）使用不使用 Cookie 的 <strong>GoatCounter</strong>，仅统计匿名的页面访问次数。它不保存 Cookie、不收集可识别个人身份的信息，也不进行跨站点追踪。本应用本身不包含任何分析、追踪或广告工具，包括此类访问统计。</li>
       </ul>
 
       <h2 id="s-zh-5"><span class="n">05</span>向外部服务发起的直接请求</h2>
