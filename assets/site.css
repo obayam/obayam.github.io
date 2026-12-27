@@ -174,7 +174,7 @@ html, body { overflow-x: clip; }
   letter-spacing: .12em;
   color: #5d6780;
 }
-/* 약관 링크 — 푸터 아래 작게 (공사중 화면 · 본 홈페이지 공통) */
+/* 약관 링크 — 푸터 아래 작게 (본 홈페이지 푸터 전용) */
 .legal-links {
   display: flex;
   flex-wrap: wrap;
@@ -189,14 +189,6 @@ html, body { overflow-x: clip; }
 }
 .legal-links a:hover { text-decoration: underline; }
 .legal-links a:focus-visible { outline: 2px solid #7c8cff; outline-offset: 2px; }
-#cover .legal-links {
-  margin-top: 6px;
-  font-size: .78rem;
-  letter-spacing: .06em;
-  color: #4f5971;
-}
-#cover .legal-links a { color: #7b87a3; }
-#cover .legal-links a:hover { color: #c8d0e2; }
 #cover .fade { opacity: 0; transform: translateY(14px); animation: coverFadeUp .9s cubic-bezier(.22, .61, .36, 1) forwards; }
 #cover .d1 { animation-delay: .05s; }
 #cover .d2 { animation-delay: .16s; }
