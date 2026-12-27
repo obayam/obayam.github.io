@@ -496,8 +496,39 @@
     });
   });
 
+  /* ------------------------------------------------------------------
+     공사중 화면 — 은은한 방문 수 (GoatCounter 공개 카운터)
+     - 사이트 설정에서 '방문자 수 표시 허용(Allow adding visitor counts)'을
+       켠 경우에만 200 + { count } 응답 → '방문 1,234' 로 조용히 표시
+     - 아직 꺼져 있으면 403(또는 네트워크·CORS 오류) → JS 오류 없이 hidden 유지,
+       화면에는 아무것도 보이지 않음 (브라우저 개발자 도구에만 차단된 요청 기록)
+     ------------------------------------------------------------------ */
+  function loadCoverVisits() {
+    var el = document.getElementById('coverVisits');
+    if (!el || typeof window.fetch !== 'function') return;
+    var ctrl = typeof window.AbortController === 'function' ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 6000);
+    function finish() { clearTimeout(timer); }
+    fetch('https://obaya.goatcounter.com/counter/TOTAL.json', ctrl ? { signal: ctrl.signal } : undefined)
+      .then(function (res) {
+        if (!res.ok) return null; /* 403: 공개 카운터 아직 꺼짐 → 표시하지 않음 */
+        return res.json();
+      })
+      .then(function (data) {
+        finish();
+        if (!data || data.count == null) return;
+        /* GoatCounter는 "1,234" 처럼 천 단위 구분이 들어간 문자열로 준다 → 그대로 사용 */
+        var n = String(data.count).replace(/\s+/g, ' ').trim();
+        if (!n || !/^[0-9][0-9,.\u00a0 ]*$/.test(n)) return;
+        el.textContent = '방문 ' + n;
+        el.hidden = false;
+      })
+      .catch(function () { finish(); /* 조용히 hidden 유지 */ });
+  }
+
   /* 초기 상태 */
   refreshPreview();
+  loadCoverVisits();
 
   if (gateIsOpen()) {
     /* 이 탭에서 이미 문을 통과했다 → 새로고침 · 주소 이동에도 그대로 열린다 */
