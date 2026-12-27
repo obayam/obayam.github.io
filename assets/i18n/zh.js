@@ -8,6 +8,7 @@ about: `
             <span class="eyebrow">📚 My Library for Book · 我的个人书斋</span>
             <h1 id="title-about">你的书架，<br><em>一本都不落下。</em></h1>
             <p class="lead">把散落在纸质书、电子书和 PDF 里的藏书汇集到一处，用<strong>大封面和大字号</strong>展示的个人书斋应用。我们省去了细小的文字和繁杂的界面，打造了一个看着舒服、用着顺手的书斋。</p>
+            <p class="empathy"><b>“咦，这本书我买过了吗？”</b> 3秒查清分散在各书店的藏书，轻松避免重复购买。</p>
             <div class="hero-actions">
               <a class="btn primary" href="#/tutorial">🧭 查看教程</a>
               <a class="btn" href="#/manual">📖 查看手册</a>
@@ -27,7 +28,7 @@ about: `
 
         <div class="stats" aria-label="一眼看懂我的个人书斋">
           <div class="stat"><b>5 种</b><span>展示样式</span></div>
-          <div class="stat"><b>4 种语言</b><span>🇰🇷 🇺🇸 🇯🇵 🇨🇳 书斋与界面</span></div>
+          <div class="stat"><b>4 种语言</b><span><span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 书斋与界面</span></div>
           <div class="stat"><b>1~200 卷</b><span>整套一次登记</span></div>
           <div class="stat"><b>手机 · 平板 · PC</b><span>功能相同，布局不同</span></div>
         </div>
@@ -49,7 +50,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
               <h3>四语书斋</h3>
-              <p>🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文。点国旗，每种语言各有自己的书斋，应用界面也支持四种语言。</p>
+              <p><span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文。点国旗，每种语言各有自己的书斋，应用界面也支持四种语言。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
@@ -191,7 +192,7 @@ tutorial: `
           <div class="step-body">
             <span class="pill cyan">首次启动</span>
             <h3>选择语言 — 从四面大国旗开始</h3>
-            <p>第一次打开应用，🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文 — 四面大国旗先来迎接你。点选想要的语言，再点<b>开始</b>就好。</p>
+            <p>第一次打开应用，<span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文 — 四面大国旗先来迎接你。点选想要的语言，再点<b>开始</b>就好。</p>
             <ul>
               <li>背景里，训民正音 → 象形文字 → 羊皮纸 → 大图书馆四幅画面 <b>每 2.5 秒</b> 慢慢切换。</li>
               <li>所选语言会同时应用到<b>分语言书斋</b>和应用界面。以后可以在 ⚙️ 设置里修改。</li>
@@ -339,7 +340,7 @@ manual: `
             <article class="card">
               <h3>顶部栏</h3>
               <ul>
-                <li><b>标志 &amp; 国旗</b> — 点 🇰🇷🇺🇸🇯🇵🇨🇳 国旗切换到该语言的书斋。切换语言时，搜索词和搜索框会清空。</li>
+                <li><b>标志 &amp; 国旗</b> — 点 <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 国旗切换到该语言的书斋。切换语言时，搜索词和搜索框会清空。</li>
                 <li><b>全部 · 读毕 · 未读毕</b> — 一行显示当前书斋的册数和读毕情况。</li>
                 <li><b>🔍 搜索</b> — 在书名 · 作者 · 出版社 · 笔记中查找。<b>↕ 排序</b> 可切换最新登记、书名、评分最高、作者顺序。</li>
                 <li><b>视图 · ⚙️ 设置 · ＋ 添加</b> — 更换书斋样式、打开设置、登记新书。</li>
@@ -354,7 +355,17 @@ manual: `
               </ul>
             </article>
           </div>
-          <p class="small-note">手机 · 平板 · PC 的<b>功能完全一样</b>，只是按屏幕大小调整布局和位置。</p>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="手机竖屏下的封面流视图 — 3D 立体书排成一列，下方信息栏显示书籍信息。"></div>
+              <figcaption><b>单手手机模式</b> （竖屏）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板横屏下的封面流视图 — 宽阔的展示区右侧是双栏信息面板，显示书籍信息和按钮。"></div>
+              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+            </figure>
+            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-search">
@@ -376,10 +387,17 @@ manual: `
             <li>搜索框里的 <b>✕</b> 一次清空搜索词；如果搜索词已经为空，再点一次就关闭搜索框。</li>
             <li>空格分开的词，只查找<b>全部包含</b>的书；<b>01 和 1</b> 视为同一个数字。</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/filter.jpg" width="480" height="1039" loading="lazy" alt="手机画面的筛选摘要 — 筛选栏显示组数和卷数合计。"></div>
-            <figcaption>筛选摘要 — 组数与卷数合计</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/filter-phone.jpg" width="480" height="1039" loading="lazy" alt="在手机上展开的筛选 — 类型、形态、收藏、平台、状态筛选标签展开，筛选栏显示“7组 · 9册”的汇总。"></div>
+              <figcaption><b>单手手机模式</b> （竖屏）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="在平板上展开的筛选 — 五行筛选标签一目了然，“小说”已被选中。"></div>
+              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+            </figure>
+            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-views">
@@ -440,10 +458,17 @@ manual: `
             <li>详情 · 修改 · 系列窗口的 <b>✕</b> 会回到原来的位置和滚动位置。详情 → 修改信息 → ✕ 回到详情，在详情点 ✕ 回到系列。</li>
             <li><b>✏️ 修改主书 · ☑ 删除所选 · 🔀 整套移动/合并</b> — 在系列窗口的主书卡片上直接修改，用复选框勾选的卷一次删除，也能把整套移到另一套或合并进去。还没买的书，把收藏类型设为 <b>🛒 心愿单</b> 就行。</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/coverfill.jpg" width="480" height="1039" loading="lazy" alt="在系列窗口里自动填入各卷封面的进度画面。"></div>
-            <figcaption>🎨 批量获取封面 &amp; 简介</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/series-phone.jpg" width="480" height="1039" loading="lazy" alt="手机上的系列窗口 — 显示代表书卡片、封面与简介批量获取按钮，以及带 ✓已读 标记的卷列表。"></div>
+              <figcaption><b>单手手机模式</b> （竖屏）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板上的系列窗口 — 带卷号▲▼步进器和 ✓已读 标记的卷列表在同一屏展开。"></div>
+              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+            </figure>
+            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-settings">
@@ -460,7 +485,7 @@ manual: `
             </article>
             <article class="card">
               <h3>🌐 更改应用语言</h3>
-              <p>再次打开首次启动画面，在 🇰🇷 🇺🇸 🇯🇵 🇨🇳 中更换应用语言。更改语言后会从那个国家的书斋开始。</p>
+              <p>再次打开首次启动画面，在 <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 中更换应用语言。更改语言后会从那个国家的书斋开始。</p>
             </article>
             <article class="card">
               <h3>🗂️ 封面设备缓存</h3>

@@ -8,6 +8,7 @@ about: `
             <span class="eyebrow">📚 My Library for Book · Personal Library</span>
             <h1 id="title-about">Your whole shelf,<br><em>not a single book left out.</em></h1>
             <p class="lead">A personal library app that gathers your books — scattered across paper, e-books, and PDFs — into one place and shows them with <strong>large covers and large type</strong>. We took out the tiny print and the cluttered screens to build a library that's easy on the eyes and easy on the hands.</p>
+            <p class="empathy"><b>"Wait—did I already buy this?"</b> Check books scattered across every store in 3 seconds and stop buying duplicates.</p>
             <div class="hero-actions">
               <a class="btn primary" href="#/tutorial">🧭 See the tutorial</a>
               <a class="btn" href="#/manual">📖 Read the manual</a>
@@ -27,7 +28,7 @@ about: `
 
         <div class="stats" aria-label="My Library at a glance">
           <div class="stat"><b>5 views</b><span>view styles</span></div>
-          <div class="stat"><b>4 languages</b><span>🇰🇷 🇺🇸 🇯🇵 🇨🇳 library &amp; interface</span></div>
+          <div class="stat"><b>4 languages</b><span><span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> library &amp; interface</span></div>
           <div class="stat"><b>1–200 volumes</b><span>add a whole set at once</span></div>
           <div class="stat"><b>Phone · tablet · PC</b><span>same features, different layout</span></div>
         </div>
@@ -49,7 +50,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
               <h3>A library in 4 languages</h3>
-              <p>🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文. Tap a flag and each language opens its own library, and the app interface supports all four languages too.</p>
+              <p><span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文. Tap a flag and each language opens its own library, and the app interface supports all four languages too.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
@@ -191,7 +192,7 @@ tutorial: `
           <div class="step-body">
             <span class="pill cyan">First launch</span>
             <h3>Choose a language — start with four big flags</h3>
-            <p>When you open the app for the first time, four big flags greet you first: 🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文. Tap the language you want, then tap <b>Start</b>.</p>
+            <p>When you open the app for the first time, four big flags greet you first: <span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文. Tap the language you want, then tap <b>Start</b>.</p>
             <ul>
               <li>In the background, four scenes — Hunminjeongeum → hieroglyphs → parchment → the Great Library — cross-fade slowly, <b>2.5 seconds</b> each.</li>
               <li>The language you choose applies to both your <b>per-language library</b> and the app interface. You can change it later in ⚙️ Settings.</li>
@@ -339,7 +340,7 @@ manual: `
             <article class="card">
               <h3>Top header</h3>
               <ul>
-                <li><b>Logo &amp; flags</b> — tap the 🇰🇷🇺🇸🇯🇵🇨🇳 flags to switch to that language's library. Changing the language clears the search term and search box.</li>
+                <li><b>Logo &amp; flags</b> — tap the <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> flags to switch to that language's library. Changing the language clears the search term and search box.</li>
                 <li><b>All · Read · Unread</b> — shows the current library's volume count and reading progress in one line.</li>
                 <li><b>🔍 Search</b> — finds across title · author · publisher · notes. <b>↕ Sort</b> switches between newest added, title, highest rating, and author.</li>
                 <li><b>Views · ⚙️ Settings · ＋ Add</b> — change how the library looks, open settings, and register a new book.</li>
@@ -354,7 +355,17 @@ manual: `
               </ul>
             </article>
           </div>
-          <p class="small-note">Phone · tablet · PC have <b>the same features</b>; only the layout and positions differ to fit the screen size.</p>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="Cover Flow view on a phone in portrait — 3D books lined up, with the book details in the info panel below."></div>
+              <figcaption><b>One-hand phone mode</b> (portrait)</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="Cover Flow view on a tablet in landscape — a wide stage with a two-column info panel on the right showing details and buttons."></div>
+              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+            </figure>
+            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-search">
@@ -376,10 +387,17 @@ manual: `
             <li>The <b>✕</b> in the search box clears the term in one go; if the box is already empty, tap once more to close the search box.</li>
             <li>Several words find only books that <b>contain all of them</b>, and <b>01 and 1</b> count as the same number.</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/filter.jpg" width="480" height="1039" loading="lazy" alt="Filter summary on a phone — the filter row shows the bundle count and total volumes."></div>
-            <figcaption>Filter summary — bundles and total volumes</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/filter-phone.jpg" width="480" height="1039" loading="lazy" alt="Filters opened on a phone — chips for genre, type, ownership, platform and status, with a '7 bundles · 9 books' summary in the filter bar."></div>
+              <figcaption><b>One-hand phone mode</b> (portrait)</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="Filters spread out on a tablet — all five rows of filter chips visible at once, with 'Fiction' selected."></div>
+              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+            </figure>
+            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-views">
@@ -440,10 +458,17 @@ manual: `
             <li>The <b>✕</b> in detail · edit · series windows returns you to exactly where you were, scroll position included. Detail → Edit info → ✕ returns to detail; ✕ from detail returns to the series.</li>
             <li><b>✏️ Edit lead book · ☑ Delete selected · 🔀 Move/merge whole set</b> — edit straight from the lead-book card in the series window, delete the volumes you checked all at once, and move or merge the whole set into another set. For books you haven't bought yet, just set ownership to <b>🛒 Wishlist</b>.</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/coverfill.jpg" width="480" height="1039" loading="lazy" alt="Progress screen filling in each volume's cover automatically in the series window."></div>
-            <figcaption>🎨 Bulk-fetch covers &amp; descriptions</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/series-phone.jpg" width="480" height="1039" loading="lazy" alt="Series window on a phone — the lead-book card, the bulk cover & description button, and the volume list with ✓ read badges."></div>
+              <figcaption><b>One-hand phone mode</b> (portrait)</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="Series window on a tablet — the volume list with ▲▼ volume steppers and ✓ read badges spreads out on one screen."></div>
+              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+            </figure>
+            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-settings">
@@ -460,7 +485,7 @@ manual: `
             </article>
             <article class="card">
               <h3>🌐 Change app language</h3>
-              <p>Reopens the first-launch screen so you can change the app language among 🇰🇷 🇺🇸 🇯🇵 🇨🇳. Changing the language starts you in that country's library.</p>
+              <p>Reopens the first-launch screen so you can change the app language among <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span>. Changing the language starts you in that country's library.</p>
             </article>
             <article class="card">
               <h3>🗂️ Cover device cache</h3>

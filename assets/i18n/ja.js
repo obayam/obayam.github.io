@@ -8,6 +8,7 @@ about: `
             <span class="eyebrow">📚 My Library for Book · マイライブラリ</span>
             <h1 id="title-about">あなたの本棚を、<br><em>一冊も漏らさず。</em></h1>
             <p class="lead">紙の本・電子書籍・PDFに散らばったあなたの本を一か所に集め、<strong>大きな表紙と大きな文字</strong>で見せてくれる個人書斎アプリです。小さな文字と複雑な画面をそぎ落とし、目にやさしく手にやさしい書斎をつくりました。</p>
+            <p class="empathy"><b>「あれ、この本買ったっけ？」</b>書店ごとに散らばった蔵書を3秒で確認し、二重購入を防ぎましょう。</p>
             <div class="hero-actions">
               <a class="btn primary" href="#/tutorial">🧭 チュートリアルを見る</a>
               <a class="btn" href="#/manual">📖 マニュアルを見る</a>
@@ -27,7 +28,7 @@ about: `
 
         <div class="stats" aria-label="マイライブラリをひと目で">
           <div class="stat"><b>5つの</b><span>表示スタイル</span></div>
-          <div class="stat"><b>4言語</b><span>🇰🇷 🇺🇸 🇯🇵 🇨🇳 書斎と画面</span></div>
+          <div class="stat"><b>4言語</b><span><span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 書斎と画面</span></div>
           <div class="stat"><b>1〜200巻</b><span>セットを一括登録</span></div>
           <div class="stat"><b>スマホ · タブレット · PC</b><span>機能は同じ、配置は別</span></div>
         </div>
@@ -49,7 +50,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
               <h3>4言語の書斎</h3>
-              <p>🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文。国旗を押すと言語ごとに書斎が別に開き、アプリの画面も4言語に対応しています。</p>
+              <p><span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文。国旗を押すと言語ごとに書斎が別に開き、アプリの画面も4言語に対応しています。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
@@ -191,7 +192,7 @@ tutorial: `
           <div class="step-body">
             <span class="pill cyan">初回起動</span>
             <h3>言語選択 — 大きな国旗4つから始まります</h3>
-            <p>アプリを初めて開くと、🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語 · 🇨🇳 中文 — 大きな国旗4つがまず迎えてくれます。使いたい言語を押し、<b>はじめる</b>を押せばOKです。</p>
+            <p>アプリを初めて開くと、<span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文 — 大きな国旗4つがまず迎えてくれます。使いたい言語を押し、<b>はじめる</b>を押せばOKです。</p>
             <ul>
               <li>背景では訓民正音 → 象形文字 → 羊皮紙 → 大図書館の4カットが <b>2.5秒ずつ</b> ゆっくり切り替わります。</li>
               <li>選んだ言語は <b>言語ごとの書斎</b> とアプリ画面の言語の両方に適用されます。あとから ⚙️ 設定で変えられます。</li>
@@ -339,7 +340,7 @@ manual: `
             <article class="card">
               <h3>上部ヘッダー</h3>
               <ul>
-                <li><b>ロゴ &amp; 国旗</b> — 🇰🇷🇺🇸🇯🇵🇨🇳 の国旗を押すと、その言語の書斎に切り替わります。言語を変えると検索語と検索欄はきれいに空になります。</li>
+                <li><b>ロゴ &amp; 国旗</b> — <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> の国旗を押すと、その言語の書斎に切り替わります。言語を変えると検索語と検索欄はきれいに空になります。</li>
                 <li><b>すべて · 読了 · 未読了</b> — いまの書斎の冊数と読了状況を一行で表示します。</li>
                 <li><b>🔍 検索</b> — タイトル · 著者 · 出版社 · メモから探します。<b>↕ 並び替え</b> は新着登録順 · タイトル順 · 評価の高い順 · 著者順に切り替えます。</li>
                 <li><b>表示 · ⚙️ 設定 · ＋ 追加</b> — 書斎の見た目を変え、設定を開き、新しい本を登録します。</li>
@@ -354,7 +355,17 @@ manual: `
               </ul>
             </article>
           </div>
-          <p class="small-note">スマホ · タブレット · PC の <b>機能はそっくり同じ</b> で、画面の大きさに合わせて配置と位置だけが変わります。</p>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="スマホの縦画面のカバーフロー表示 — 3Dの本が並び、下の情報パネルに本の情報が表示されている。"></div>
+              <figcaption><b>片手スマホモード</b> （縦）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットの横画面のカバーフロー表示 — 広いステージの右側に2段の情報パネルがあり、本の情報とボタンが表示されている。"></div>
+              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+            </figure>
+            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-search">
@@ -376,10 +387,17 @@ manual: `
             <li>検索欄の <b>✕</b> は検索語を一度に消し、検索語がすでに空ならもう一度押して検索欄を閉じます。</li>
             <li>スペースで区切った語は <b>すべてを含む本</b> だけを探し、<b>01 と 1</b> は同じ数字として扱います。</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/filter.jpg" width="480" height="1039" loading="lazy" alt="スマホ画面のフィルター要約 — フィルター行にまとめ数と巻数の合計が表示されている。"></div>
-            <figcaption>フィルター要約 — まとめ数と巻数の合計</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/filter-phone.jpg" width="480" height="1039" loading="lazy" alt="スマホで開いたフィルター — ジャンル・形態・所持・プラットフォーム・状態のチップが並び、フィルターバーに「7まとめ・9冊」の要約が出ている。"></div>
+              <figcaption><b>片手スマホモード</b> （縦）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットで広げたフィルター — 5行のフィルターチップが一望でき、「小説」が選ばれている。"></div>
+              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+            </figure>
+            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-views">
@@ -440,10 +458,17 @@ manual: `
             <li>詳細 · 修正 · シリーズウィンドウの <b>✕</b> は、もといた場所とスクロール位置をそのまま返してくれます。詳細 → 情報の修正 → ✕ で詳細へ、詳細で ✕ するとシリーズへ戻ります。</li>
             <li><b>✏️ 代表書籍の修正 · ☑ 選択削除 · 🔀 セットごと移動・まとめ</b> — シリーズウィンドウの代表書籍カードからそのまま修正し、チェックボックスで選んだ巻は一度に消し、セット全体を別のセットへ移したりまとめたりできます。まだ買っていない本は所持の区分 <b>🛒 ウィッシュ</b> に入れておけばOKです。</li>
           </ul>
-          <figure style="margin:18px auto 0;max-width:280px">
-            <div class="phone"><img src="assets/shots/coverfill.jpg" width="480" height="1039" loading="lazy" alt="シリーズウィンドウで各巻の表紙を自動で入力している進行画面。"></div>
-            <figcaption>🎨 表紙 &amp; あらすじ一括取得</figcaption>
-          </figure>
+          <div class="shot-gallery">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/series-phone.jpg" width="480" height="1039" loading="lazy" alt="スマホのシリーズ画面 — 代表本カード、表紙＆あらすじ一括取得ボタン、✓読了バッジ付きの巻一覧が表示されている。"></div>
+              <figcaption><b>片手スマホモード</b> （縦）</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットのシリーズ画面 — 巻数▲▼ステッパーと✓読了バッジ付きの巻一覧が1画面に広がる。"></div>
+              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+            </figure>
+            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-settings">
@@ -460,7 +485,7 @@ manual: `
             </article>
             <article class="card">
               <h3>🌐 アプリ言語の変更</h3>
-              <p>初回起動画面をもう一度開き、🇰🇷 🇺🇸 🇯🇵 🇨🇳 の中からアプリ言語を変えます。言語を変えると、その国の書斎から始まります。</p>
+              <p>初回起動画面をもう一度開き、<span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> の中からアプリ言語を変えます。言語を変えると、その国の書斎から始まります。</p>
             </article>
             <article class="card">
               <h3>🗂️ 表紙の端末キャッシュ</h3>

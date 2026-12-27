@@ -990,3 +990,71 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
   details.qa summary { font-size: 1.04rem; padding: 17px 56px 17px 18px; }
   .qa-body { padding: 0 18px 18px; }
 }
+
+
+/* ==========================================================================
+   SVG 국기 아이콘 · 공감 카피 · 2열 화면 갤러리 (2026-12-27)
+   - 국기 이모지(🇰🇷🇺🇸🇯🇵🇨🇳)는 Windows Chrome/Edge 에서 'KRUSJPCN' 글자로
+     깨지므로, 어느 OS에서도 똑같이 그려지는 인라인 SVG 배경으로 대신한다.
+   ========================================================================== */
+.flag {
+  display: inline-block;
+  width: 1.32em;
+  height: .88em;
+  vertical-align: -.08em;
+  margin: 0 .1em;
+  border-radius: 2.5px;
+  background: #1a2238 center / cover no-repeat;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .24);
+  flex: none;
+  line-height: 1;
+}
+.flag-kr { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23fff'/%3E%3Cg transform='translate%2812 8%29'%3E%3Ccircle r='4' fill='%230047a0'/%3E%3Cpath d='M0-4a4 4 0 0 0 0 8 2 2 0 0 0 0-4 2 2 0 0 1 0-4z' fill='%23cd2e3a'/%3E%3C/g%3E%3Cg stroke='%2314171f' stroke-width='1.1'%3E%3Cg transform='translate%284.4 3.5%29 rotate%28-45%29'%3E%3Cpath d='M-2.6-1.4h5.2M-2.6 0h5.2M-2.6 1.4h5.2'/%3E%3C/g%3E%3Cg transform='translate%2819.6 3.5%29 rotate%2845%29'%3E%3Cpath d='M-2.6-1.4h5.2M-2.6 0h5.2M-2.6 1.4h5.2'/%3E%3C/g%3E%3Cg transform='translate%284.4 12.5%29 rotate%2845%29'%3E%3Cpath d='M-2.6-1.4h5.2M-2.6 0h5.2M-2.6 1.4h5.2'/%3E%3C/g%3E%3Cg transform='translate%2819.6 12.5%29 rotate%28-45%29'%3E%3Cpath d='M-2.6-1.4h5.2M-2.6 0h5.2M-2.6 1.4h5.2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+.flag-us { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23fff'/%3E%3Cg fill='%23b22234'%3E%3Crect y='0' width='24' height='1.23'/%3E%3Crect y='2.46' width='24' height='1.23'/%3E%3Crect y='4.92' width='24' height='1.23'/%3E%3Crect y='7.38' width='24' height='1.23'/%3E%3Crect y='9.85' width='24' height='1.23'/%3E%3Crect y='12.31' width='24' height='1.23'/%3E%3Crect y='14.77' width='24' height='1.23'/%3E%3C/g%3E%3Crect width='10' height='8.62' fill='%233c3b6e'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='1.7' cy='1.5' r='.62'/%3E%3Ccircle cx='5' cy='1.5' r='.62'/%3E%3Ccircle cx='8.3' cy='1.5' r='.62'/%3E%3Ccircle cx='3.35' cy='3' r='.62'/%3E%3Ccircle cx='6.65' cy='3' r='.62'/%3E%3Ccircle cx='1.7' cy='4.5' r='.62'/%3E%3Ccircle cx='5' cy='4.5' r='.62'/%3E%3Ccircle cx='8.3' cy='4.5' r='.62'/%3E%3Ccircle cx='3.35' cy='6' r='.62'/%3E%3Ccircle cx='6.65' cy='6' r='.62'/%3E%3Ccircle cx='1.7' cy='7.5' r='.62'/%3E%3Ccircle cx='5' cy='7.5' r='.62'/%3E%3Ccircle cx='8.3' cy='7.5' r='.62'/%3E%3C/g%3E%3C/svg%3E"); }
+.flag-jp { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23fff'/%3E%3Ccircle cx='12' cy='8' r='4.4' fill='%23bc002d'/%3E%3C/svg%3E"); }
+.flag-cn { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23de2910'/%3E%3Cg fill='%23ffde00'%3E%3Cpath d='M4.6 2.5l.85 1.75 1.93.28-1.4 1.36.33 1.92L4.6 6.9 2.89 7.81l.33-1.92L1.82 4.53l1.93-.28z'/%3E%3Ccircle cx='8.1' cy='1.7' r='.62'/%3E%3Ccircle cx='9.5' cy='3.4' r='.62'/%3E%3Ccircle cx='9.5' cy='5.5' r='.62'/%3E%3Ccircle cx='8.1' cy='7.2' r='.62'/%3E%3C/g%3E%3C/svg%3E"); }
+.flag-row { display: inline-flex; align-items: center; gap: 3px; vertical-align: -.08em; margin: 0 .15em; }
+.flag-row .flag { margin: 0; }
+
+/* 어플소개 — 공감형 중복 구매 방지 카피 */
+.empathy {
+  margin: 1.15rem 0 0;
+  max-width: 38em;
+  padding: .82em 1.05em;
+  border-radius: 16px;
+  border: 1px solid rgba(243, 207, 134, .34);
+  border-left: 5px solid var(--gold);
+  background: linear-gradient(90deg, rgba(243, 207, 134, .15), rgba(243, 207, 134, .03));
+  color: #f6ecd6;
+  font-size: 1.07rem;
+  font-weight: 600;
+  line-height: 1.72;
+  word-break: keep-all;
+}
+.empathy b { color: #fff; font-weight: 800; }
+
+/* 매뉴얼 — 폰(왼) + 태블릿·PC(오른쪽) 2열 화면 갤러리 */
+.shot-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: clamp(14px, 2vw, 24px);
+  align-items: center;
+  margin-top: 18px;
+}
+.shot-gallery figure { margin: 0; min-width: 0; }
+.shot-gallery .phone { max-width: 250px; }
+.shot-gallery figcaption b { color: var(--ink); font-weight: 800; }
+.shot-gallery .sg-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+.shot-gallery .sg-note b { color: #fff; }
+@media (max-width: 640px) {
+  .shot-gallery { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .shot-gallery .sg-phone { width: 100%; max-width: 260px; margin: 0 auto; }
+}

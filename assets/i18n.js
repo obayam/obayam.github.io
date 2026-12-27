@@ -46,7 +46,7 @@
       footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book — pre-launch private preview',
       top: '↑ Back to top',
       switchAria: 'Language',
-      koNote: '🇰🇷 This page is currently in Korean only.',
+      koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> This page is currently in Korean only.',
       tabs: { about: '📚 About', tutorial: '🧭 Tutorial', manual: '📖 Manual', qna: '💬 Q&A', bug: '🐞 Bug Report', devnote: '📝 Dev Notes' },
       titles: { about: 'About', tutorial: 'Tutorial', manual: 'Manual', qna: 'Q&A', bug: 'Bug Report', devnote: 'Dev Notes' },
       picker: { title: 'Choose your language', sub: 'Pick the language you’d like to read this site in. You can switch anytime from the header.', rec: 'Suggested', aria: 'Choose language' }
@@ -60,7 +60,7 @@
       footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book（マイライブラリ）— リリース前の非公開プレビュー',
       top: '↑ ページ上部へ',
       switchAria: '言語',
-      koNote: '🇰🇷 このページは現在、韓国語のみで提供しています。',
+      koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> このページは現在、韓国語のみで提供しています。',
       tabs: { about: '📚 アプリ紹介', tutorial: '🧭 チュートリアル', manual: '📖 マニュアル', qna: '💬 Q&A', bug: '🐞 バグ報告', devnote: '📝 開発ノート' },
       titles: { about: 'アプリ紹介', tutorial: 'チュートリアル', manual: 'マニュアル', qna: 'Q&A', bug: 'バグ報告', devnote: '開発ノート' },
       picker: { title: '言語を選んでください', sub: 'ホームページを表示する言語をお選びください。ヘッダーからいつでも変更できます。', rec: 'おすすめ', aria: '言語を選択' }
@@ -74,7 +74,7 @@
       footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book（我的个人书斋）— 发布前的非公开预览',
       top: '↑ 回到顶部',
       switchAria: '语言',
-      koNote: '🇰🇷 此页面目前仅提供韩语版本。',
+      koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> 此页面目前仅提供韩语版本。',
       tabs: { about: '📚 应用介绍', tutorial: '🧭 教程', manual: '📖 手册', qna: '💬 问答', bug: '🐞 问题反馈', devnote: '📝 开发者笔记' },
       titles: { about: '应用介绍', tutorial: '教程', manual: '手册', qna: '问答', bug: '问题反馈', devnote: '开发者笔记' },
       picker: { title: '请选择语言', sub: '请选择主页的显示语言，之后可随时在顶部切换。', rec: '推荐', aria: '选择语言' }
@@ -182,7 +182,7 @@
       if (lang !== 'ko' && t.koNote) {
         var badge = document.createElement('p');
         badge.className = 'ko-note';
-        badge.textContent = t.koNote;
+        badge.innerHTML = t.koNote;
         head.insertBefore(badge, head.firstChild);
       }
     });
