@@ -174,6 +174,29 @@ html, body { overflow-x: clip; }
   letter-spacing: .12em;
   color: #5d6780;
 }
+/* 약관 링크 — 푸터 아래 작게 (공사중 화면 · 본 홈페이지 공통) */
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 10px;
+}
+.legal-links a {
+  text-decoration: none;
+  padding: 3px 2px;
+  border-radius: 4px;
+}
+.legal-links a:hover { text-decoration: underline; }
+.legal-links a:focus-visible { outline: 2px solid #7c8cff; outline-offset: 2px; }
+#cover .legal-links {
+  margin-top: 6px;
+  font-size: .78rem;
+  letter-spacing: .06em;
+  color: #4f5971;
+}
+#cover .legal-links a { color: #7b87a3; }
+#cover .legal-links a:hover { color: #c8d0e2; }
 #cover .fade { opacity: 0; transform: translateY(14px); animation: coverFadeUp .9s cubic-bezier(.22, .61, .36, 1) forwards; }
 #cover .d1 { animation-delay: .05s; }
 #cover .d2 { animation-delay: .16s; }
@@ -819,6 +842,10 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
 .site-footer b { color: var(--muted); font-weight: 700; }
 .top-link { color: var(--link); font-weight: 700; text-decoration: none; }
 .top-link:hover { text-decoration: underline; }
+.site-footer .legal-links { gap: 2px 10px; font-size: .86rem; }
+.site-footer .legal-links span { color: var(--line-2); }
+.site-footer .legal-links a { color: var(--dim); }
+.site-footer .legal-links a:hover { color: var(--link); }
 
 /* Toast */
 #toast {
