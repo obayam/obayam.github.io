@@ -184,7 +184,7 @@ tutorial: `
         <div class="page-head">
           <span class="eyebrow">🧭 Tutorial</span>
           <h1 id="title-tutorial">Even on your first launch, <em>your library in 3 minutes.</em></h1>
-          <p class="lead">From choosing a language on first launch to adding books, switching views, and managing covers and descriptions — follow along screen by screen and try it step by step. Inside the app, a 5-step tutorial points at the real buttons to guide you.</p>
+          <p class="lead">Just five short clips recorded straight from the real app. Get a feel for it on video first — and when you want the finer details, like button names or save locations, the <b>Manual</b> button below picks up from there.</p>
         </div>
 
         <!-- 🎬 Tutorial videos (5) -->
@@ -265,145 +265,27 @@ tutorial: `
           <p class="video-foot">Every clip is recorded from the real app · no sound, on-screen captions only · the app UI shown is in Korean.</p>
         </section>
 
-        <div class="step">
-          <div class="step-num" aria-hidden="true">01</div>
-          <div class="step-body">
-            <span class="pill cyan">First launch</span>
-            <h3>Choose a language — start with four big flags</h3>
-            <p>When you open the app for the first time, four big flags greet you first: <span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文. Tap the language you want, then tap <b>Start</b>.</p>
-            <ul>
-              <li>In the background, four scenes — Hunminjeongeum → hieroglyphs → parchment → the Great Library — cross-fade slowly, <b>2.5 seconds</b> each.</li>
-              <li>The language you choose applies to both your <b>per-language library</b> and the app interface. You can change it later in ⚙️ Settings.</li>
-            </ul>
+        <div class="tut-cta">
+          <div class="tut-cta-text">
+            <b>Want the details in writing?</b>
+            <span>Button names, search &amp; filters, switching views, save locations and backup are all laid out step by step in the Manual.</span>
           </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="First-launch language screen — MY LIBRARY over a Hunminjeongeum background with Korean, English, Japanese, and Chinese flags and a Start button."></div>
-              <figcaption>First launch — language selection</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">02</div>
-          <div class="step-body">
-            <span class="pill cyan">Guided tour</span>
-            <h3>The 5-step highlight tutorial</h3>
-            <p>Once you start, the screen dims slightly and a tutorial spotlights the real buttons. Across five steps you try each of the library's main features once.</p>
-            <ul>
-              <li><b>① Five views &amp; turning pages</b> — switch among the five views and flip through books</li>
-              <li><b>② Search · filter</b> — find the book you want fast</li>
-              <li><b>③ ＋ Add a book</b> — a single volume or a whole set at once</li>
-              <li><b>④ ✏️ Edit book · group a set</b> — update details and group a series</li>
-              <li><b>⑤ Book tap · reading count · 👑 crown</b> — stack reads and crown your favorite book</li>
-            </ul>
-            <p>You can tap <b>Skip</b> to go straight into your library, and replay it anytime from <b>⚙️ Settings → 📖 Replay tutorial</b>.</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="Guided tutorial step 1 — a tip card about switching among the five views with a Next button."></div>
-              <figcaption>Guided tutorial 1/5</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">03</div>
-          <div class="step-body">
-            <span class="pill cyan">Add books</span>
-            <h3>One volume or a whole set in one go</h3>
-            <p>Tap the <b>＋</b> button at the top right (bottom right on wide screens) and choose between <b>Single | Set</b>.</p>
-            <ul>
-              <li>Type a title to search and the cover · author · publisher · description fill in automatically.</li>
-              <li>For a set, just enter the <b>series name</b> and <b>first – last volume</b> and 1–200 volumes are added at once.</li>
-              <li>Volumes you already own are skipped and adding <b>continues from the next volume</b>.</li>
-              <li>If there's no cover, choose one from the search results or upload your own.</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="Batch set registration screen — fields for the series name and first-to-last volume numbers."></div>
-              <figcaption>Add a whole set at once</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step wide">
-          <div class="step-num" aria-hidden="true">04</div>
-          <div class="step-body">
-            <span class="pill cyan">Switch views</span>
-            <h3>Change the view style — however you feel today</h3>
-            <p>Move freely among the five views with the view buttons in the header (the <b>view bar</b> at top left on wide screens).</p>
-            <ul>
-              <li>🎞 <b>Cover Flow</b> — 3D books standing in a row; flip left and right.</li>
-              <li>🪵 <b>Bookshelf</b> — spines slotted on a shelf; lots of books at a glance.</li>
-              <li>📋 <b>List</b> — covers and details as a list to scan fast.</li>
-              <li>📖 <b>Hardcover 1</b> · 📕 <b>Hardcover 2</b> — an open leather hardcover and a 3D hardcover lying at an angle.</li>
-            </ul>
-            <p>On phones, turn pages with a <b>left/right swipe</b>, the arrow buttons, or the keyboard <span class="kbd">←</span> <span class="kbd">→</span>. In Cover Flow, a light push turns one book and a hard flick glides through several smoothly.</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="photo-frame"><img src="assets/shots/coverflow.jpg" width="1100" height="764" loading="lazy" alt="Cover Flow view on a landscape tablet — a row of 3D books with book details in the info panel on the right."></div>
-              <figcaption>🎞 Cover Flow view (tablet)</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">05</div>
-          <div class="step-body">
-            <span class="pill cyan">Cover · description</span>
-            <h3>Covers and descriptions, your way</h3>
-            <ul>
-              <li>Open a book, then in <b>✏️ Edit info</b> → <b>Change cover</b>, swap the cover the easiest way for you: <b>🔍 Search again</b>, <b>🖼️ Photo</b>, or <b>🔗 URL</b>.</li>
-              <li>In the detail panel, expand a description all the way with <b>More</b>; if it's empty, fetch it again with <b>Reload description</b>.</li>
-              <li>For a set, <b>🎨 Bulk-fetch covers &amp; descriptions</b> in the series window fills covers and descriptions in order from volume 1.</li>
-              <li>Tap a cover to open the <b>zoom popup</b> (pinch zoom · drag · double-tap).</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="Book detail screen — a long description laid out with an Edit info button."></div>
-              <figcaption>Book detail · expand the description</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">06</div>
-          <div class="step-body">
-            <span class="pill cyan">Finished · rereads</span>
-            <h3>Finish it, reread it, crown it</h3>
-            <ul>
-              <li>One tap of <b>✓ Read</b> for a book you've finished — the 1st time shows ✓ Read, and from the 2nd it stacks up as <b>✓ n reads</b>.</li>
-              <li>Your most-read book gets a <b>crown banner [read n times]</b> at the top, a <b>×n</b> on the cover, and the overall No. 1 book gets a <b>👑</b>.</li>
-              <li>Leave a star rating (★), notes, and quotes too.</li>
-              <li>On a Cover Flow cover, the <b>number in the circle at left</b> is the set's volume count, and the <b>★ at top right</b> is the rating.</li>
-              <li>You can also toggle directly by tapping the <b>Unread / ✓ Read</b> badge in the volume list.</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/series.jpg" width="480" height="1039" loading="lazy" alt="Series volume list screen — volume 1 marked read, volume 2 showing a 2-reads badge, and a reorder handle on the left of each row."></div>
-              <figcaption>Series volume list · read badge</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="callout cyan">
-          <b>Stuck anytime? ⚙️ Settings → 📖 Replay tutorial.</b> The <a href="#/manual" style="color:var(--link);font-weight:700">📖 Manual</a> on this site covers every feature in more detail.
+          <a class="btn primary" href="#/manual">📖 Open the Manual →</a>
         </div>`,
 
 manual: `
         <div class="page-head">
           <span class="eyebrow">📖 Manual</span>
           <h1 id="title-manual">A <em>user guide</em> for every feature.</h1>
-          <p class="lead">From the screen layout to search · filters, the five views, series management, settings, reading counts · crowns, and storage · backup — everything My Library for Book does, laid out step by step. Jump straight to what you're curious about from the contents above.</p>
+          <p class="lead">From first launch and adding books to the screen layout, search · filters, the five views, series management, settings, reading counts · crowns, and storage · backup — everything My Library for Book does, laid out step by step. Jump straight to what you're curious about from the contents above.</p>
         </div>
 
+        <p class="manual-video-link"><a href="#/tutorial">🎬 For the quick version, watch the tutorial videos →</a></p>
+
         <nav class="toc" aria-label="Manual contents">
+          <button type="button" data-scroll="sec-first">🚀 First launch</button>
           <button type="button" data-scroll="sec-overview">🧭 Layout</button>
+          <button type="button" data-scroll="sec-add">➕ Add · edit books</button>
           <button type="button" data-scroll="sec-search">🔎 Search · filters</button>
           <button type="button" data-scroll="sec-views">🖼 Five views</button>
           <button type="button" data-scroll="sec-series">📚 Series · sets</button>
@@ -411,6 +293,42 @@ manual: `
           <button type="button" data-scroll="sec-read">👑 Reads · adaptations</button>
           <button type="button" data-scroll="sec-data">💾 Storage · backup</button>
         </nav>
+
+        <div class="manual-sec" id="sec-first">
+          <h2>🚀 First launch</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>Choose a language — start with four big flags</h3>
+              <ul>
+                <li>When you open the app for the first time, <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 한국어 · English · 日本語 · 中文 — four big flags greet you first. Tap the language you want, then tap <b>Start</b>.</li>
+                <li>In the background, four scenes — Hunminjeongeum → hieroglyphs → parchment → the Great Library — cross-fade slowly, <b>2.5 seconds</b> each.</li>
+                <li>The language you choose applies to both your <b>per-language library</b> and the app interface. You can change it later in ⚙️ Settings.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>The 5-step guided tutorial</h3>
+              <p>Once you start, the screen dims slightly and a tutorial spotlights the real buttons. Across five steps you try each of the library's main features once.</p>
+              <ul>
+                <li><b>① Five views &amp; turning pages</b> — switch among the five views and flip through books</li>
+                <li><b>② Search · filter</b> — find the book you want fast</li>
+                <li><b>③ ＋ Add a book</b> — a single volume or a whole set at once</li>
+                <li><b>④ ✏️ Edit book · group a set</b> — update details and group a series</li>
+                <li><b>⑤ Book tap · reading count · 👑 crown</b> — stack reads and crown your favorite book</li>
+              </ul>
+              <p>You can tap <b>Skip</b> to go straight into your library, and replay it anytime from <b>⚙️ Settings → 📖 Replay tutorial</b>.</p>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="First-launch language screen — MY LIBRARY over a Hunminjeongeum background with Korean, English, Japanese, and Chinese flags and a Start button."></div>
+              <figcaption>First launch — language selection</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="Guided tutorial step 1 — a tip card about switching among the five views with a Next button."></div>
+              <figcaption>Guided tutorial 1/5</figcaption>
+            </figure>
+          </div>
+        </div>
 
         <div class="manual-sec" id="sec-overview">
           <h2>🧭 Layout</h2>
@@ -421,13 +339,13 @@ manual: `
                 <li><b>Logo &amp; flags</b> — tap the <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> flags to switch to that language's library. Changing the language clears the search term and search box.</li>
                 <li><b>All · Read · Unread</b> — shows the current library's volume count and reading progress in one line.</li>
                 <li><b>🔍 Search</b> — finds across title · author · publisher · notes. <b>↕ Sort</b> switches between newest added, title, highest rating, and author.</li>
-                <li><b>Views · ⚙️ Settings · ＋ Add</b> — change how the library looks, open settings, and register a new book.</li>
+                <li><b>Views · ⚙️ Settings · ＋ Add</b> — change how the library looks, open settings, and register a new book. The <b>＋ Add</b> button sits at the top right (bottom right on wide screens).</li>
               </ul>
             </article>
             <article class="card">
               <h3>Stage and info panel</h3>
               <ul>
-                <li><b>Stage</b> — where books appear in the view you picked. Move with the left/right arrows, page numbers, or swipes.</li>
+                <li><b>Stage</b> — where books appear in the view you picked. Move with the left/right arrows, page numbers, or swipes, or with the <span class="kbd">←</span> <span class="kbd">→</span> keys on a keyboard.</li>
                 <li><b>Info panel</b> — details of the selected book/set, the lead-book card, the volume list, and the <b>Pick · Move · Copy · Add</b> buttons.</li>
                 <li>On phones the info panel sits below the stage (vertical); on landscape tablets and PCs it opens on the right (two columns).</li>
               </ul>
@@ -443,6 +361,39 @@ manual: `
               <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
             </figure>
             <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+          </div>
+        </div>
+
+        <div class="manual-sec" id="sec-add">
+          <h2>➕ Add · edit books</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>Add a new book — the ＋ button</h3>
+              <ul>
+                <li>The <b>＋</b> button sits at the top right (bottom right on wide screens). Tap it and choose between <b>Single | Set</b>.</li>
+                <li>Type a title to search and the <b>cover · author · publisher · description</b> fill in automatically.</li>
+                <li>For a set, just enter the <b>series name</b> and <b>first – last volume</b> and <b>1–200 volumes</b> are added at once. Volumes you already own are skipped and adding continues from the next volume.</li>
+                <li>If there's no cover, choose one from the search results or upload your own.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Change the cover · description</h3>
+              <ul>
+                <li>Open a book, then in <b>✏️ Edit info</b> → <b>Change cover</b>, swap the cover the easiest way for you: <b>🔍 Search again</b>, <b>🖼️ Photo</b>, or <b>🔗 URL</b>.</li>
+                <li>In the detail panel, expand a description all the way with <b>More</b>; if it's empty, fetch it again with <b>Reload description</b>.</li>
+                <li>For a set's covers and descriptions, see <b>🎨 Bulk-fetch covers &amp; descriptions</b> under <b>📚 Series · sets</b> below — it fills them in order from volume 1.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="Batch set registration screen — fields for the series name and first-to-last volume numbers."></div>
+              <figcaption>Add a whole set at once</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="Book detail screen — a long description laid out with an Edit info button."></div>
+              <figcaption>Book detail · expand the description</figcaption>
+            </figure>
           </div>
         </div>
 
@@ -483,7 +434,7 @@ manual: `
           <div class="grid g2">
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>Cover Flow</h3><small>3D books standing in a row</small></div></div>
-              <p>A view where 3D books (front cover · spine · page thickness) stand in a row. Flip left and right around the center book: a light push turns one, a hard flick glides up to 12 with inertia. Pushing outward past the end book springs back like a rubber band.</p>
+              <p>A view where 3D books (front cover · spine · page thickness) stand in a row. Flip left and right around the center book: a light push turns one, a hard flick glides up to 12 with inertia. Pushing outward past the end book springs back like a rubber band. The number in the circle on the cover's left is the set's volume count, and the ★ at top right is the rating.</p>
             </article>
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>Bookshelf</h3><small>Spines slotted on a shelf</small></div></div>

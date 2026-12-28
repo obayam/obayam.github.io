@@ -184,7 +184,7 @@ tutorial: `
         <div class="page-head">
           <span class="eyebrow">🧭 教程</span>
           <h1 id="title-tutorial">第一次打开，<em>3 分钟就是自己的书斋。</em></h1>
-          <p class="lead">从首次启动的语言选择，到登记书籍、切换视图、管理封面 · 简介 — 跟着画面一步步试试看。应用里也有 5 步教程，会指着真实的按钮为你带路。</p>
+          <p class="lead">这里只收录了五段取自真实应用画面的短片。先看视频找找感觉，需要按钮名称、保存位置这类更详细的说明时，点下面的 <b>手册</b> 按钮即可。</p>
         </div>
 
         <!-- 🎬 教程视频 5 段 -->
@@ -265,145 +265,27 @@ tutorial: `
           <p class="video-foot">全部取自真实应用画面 · 无声音（仅画面字幕）· 应用界面语言为韩语。</p>
         </section>
 
-        <div class="step">
-          <div class="step-num" aria-hidden="true">01</div>
-          <div class="step-body">
-            <span class="pill cyan">首次启动</span>
-            <h3>选择语言 — 从四面大国旗开始</h3>
-            <p>第一次打开应用，<span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文 — 四面大国旗先来迎接你。点选想要的语言，再点<b>开始</b>就好。</p>
-            <ul>
-              <li>背景里，训民正音 → 象形文字 → 羊皮纸 → 大图书馆四幅画面 <b>每 2.5 秒</b> 慢慢切换。</li>
-              <li>所选语言会同时应用到<b>分语言书斋</b>和应用界面。以后可以在 ⚙️ 设置里修改。</li>
-            </ul>
+        <div class="tut-cta">
+          <div class="tut-cta-text">
+            <b>想用文字仔细确认？</b>
+            <span>从按钮名称到搜索 · 筛选、切换视图、保存位置和备份，手册里都一步步整理好了。</span>
           </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="首次启动的语言选择画面 — 训民正音背景上有 MY LIBRARY、韩语·英语·日语·中文国旗和开始按钮。"></div>
-              <figcaption>首次启动 — 选择语言</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">02</div>
-          <div class="step-body">
-            <span class="pill cyan">跟着做</span>
-            <h3>高亮教程 5 步</h3>
-            <p>开始后画面会稍微变暗，接着是高亮真实按钮的教程。跟着五步走，把书斋的主要功能都摸一遍。</p>
-            <ul>
-              <li><b>① 五种视图 &amp; 左右翻页</b> — 切换五种视图和翻书</li>
-              <li><b>② 搜索 · 筛选</b> — 快速找到想要的书</li>
-              <li><b>③ ＋ 登记新书</b> — 单卷和整套批量登记</li>
-              <li><b>④ ✏️ 修改书籍 · 归组套装</b> — 修改信息和归组系列</li>
-              <li><b>⑤ 点击书籍 · 读毕次数 · 👑 王冠</b> — 累积次数，给最爱的书戴王冠</li>
-            </ul>
-            <p>点<b>跳过</b>可以直接进入书斋，也可以随时在 <b>⚙️ 设置 → 📖 重新观看教程</b> 里再看。</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="跟着做教程第 1 步 — 五种视图切换的提示卡片和下一步按钮。"></div>
-              <figcaption>跟着做教程 1/5</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">03</div>
-          <div class="step-body">
-            <span class="pill cyan">登记书籍</span>
-            <h3>单本也好，整套也好，一次搞定</h3>
-            <p>点右上（宽屏在右下）的 <b>＋</b> 按钮，在<b>单卷 | 整套批量</b>里选一个。</p>
-            <ul>
-              <li>输入书名搜索，封面 · 作者 · 出版社 · 简介会自动带出填入。</li>
-              <li>套装只需填入<b>系列名</b>和<b>起始 ~ 结束卷数</b>，1~200 卷一次登记。</li>
-              <li>已经有的卷会跳过，<b>从下一卷接着</b>添加。</li>
-              <li>没有封面时，可以从搜索结果里挑，也可以自己上传。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="整套批量登记画面 — 填写系列名和起始卷数到结束卷数的输入框。"></div>
-              <figcaption>整套批量登记</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step wide">
-          <div class="step-num" aria-hidden="true">04</div>
-          <div class="step-body">
-            <span class="pill cyan">切换视图</span>
-            <h3>换一种展示样式 — 按今天的心情</h3>
-            <p>用顶部的视图按钮（宽屏在左上角的<b>视图栏</b>）在五种视图之间自由切换。</p>
-            <ul>
-              <li>🎞 <b>封面流</b> — 3D 立体书排成一排，左右翻动。</li>
-              <li>🪵 <b>书架</b> — 书脊插在书架里，一眼看到很多书。</li>
-              <li>📋 <b>列表</b> — 封面和信息排成列表，快速扫过。</li>
-              <li>📖 <b>精装 1</b> · 📕 <b>精装 2</b> — 打开的皮革精装书和斜躺的立体精装书。</li>
-            </ul>
-            <p>手机用<b>左右滑动</b>、箭头按钮或键盘 <span class="kbd">←</span> <span class="kbd">→</span> 翻书。封面流里轻轻推一格翻一本，用力一甩会顺滑地连翻几本。</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="photo-frame"><img src="assets/shots/coverflow.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的封面流视图 — 一排 3D 立体书，右侧信息面板显示书籍信息。"></div>
-              <figcaption>🎞 封面流视图（平板）</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">05</div>
-          <div class="step-body">
-            <span class="pill cyan">封面 · 简介</span>
-            <h3>封面和简介，也随你心意</h3>
-            <ul>
-              <li>打开书后，在 <b>✏️ 修改信息</b> 的 <b>更换封面</b> 里，选方便的方式更换封面：<b>🔍 重新搜索</b> · <b>🖼️ 照片</b> · <b>🔗 URL</b>。</li>
-              <li>详情面板里的简介点<b>展开</b>可以看全；如果是空的，点<b>重新获取简介</b>再找一次。</li>
-              <li>套装可以在系列窗口用 <b>🎨 批量获取封面 &amp; 简介</b>，从第 1 卷起依次填入封面和简介。</li>
-              <li>点封面会打开<b>放大弹窗</b>（双指缩放 · 拖动 · 双击）。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="书籍详情画面 — 展开的长简介和修改信息按钮。"></div>
-              <figcaption>书籍详情 · 展开简介</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">06</div>
-          <div class="step-body">
-            <span class="pill cyan">读毕 · 重读</span>
-            <h3>读完、重读、戴上王冠</h3>
-            <ul>
-              <li>读完的书点一次 <b>✓ 读毕</b> — 第 1 次显示 ✓ 读毕，第 2 次起累积为 <b>✓ n 次读毕</b>。</li>
-              <li>读得最多的书顶部会有<b>王冠横幅 [读过 n 次]</b>，封面上有 <b>×n</b>，总排名第 1 的书会加上 <b>👑</b>。</li>
-              <li>也别忘了留下星级（★）· 笔记 · 摘录。</li>
-              <li>封面流封面上<b>左侧圆圈里的数字</b>是套装卷数，<b>右上角的 ★</b> 是星级。</li>
-              <li>点卷列表里的 <b>未读毕 / ✓ 读毕</b> 徽章，也能直接切换。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/series.jpg" width="480" height="1039" loading="lazy" alt="系列卷列表画面 — 第 1 卷已读毕，第 2 卷显示 2 次读毕徽章，每行左侧有调整顺序的手柄。"></div>
-              <figcaption>系列卷列表 · 读毕徽章</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="callout cyan">
-          <b>卡住了，随时 ⚙️ 设置 → 📖 重新观看教程。</b> 本页的 <a href="#/manual" style="color:var(--link);font-weight:700">📖 手册</a> 里把所有功能讲得更详细。
+          <a class="btn primary" href="#/manual">📖 查看手册 →</a>
         </div>`,
 
 manual: `
         <div class="page-head">
           <span class="eyebrow">📖 手册</span>
           <h1 id="title-manual">按功能分类的<em>使用说明。</em></h1>
-          <p class="lead">从界面布局到搜索 · 筛选、五种视图、系列管理、设置、读毕 · 王冠、保存 · 备份 — 把 My Library for Book 的所有功能都一步步整理好了。想看哪部分，从上面的目录直接跳过去。</p>
+          <p class="lead">从首次启动和登记书籍，到界面布局、搜索 · 筛选、五种视图、系列管理、设置、读毕 · 王冠、保存 · 备份 — 把 My Library for Book 的所有功能都一步步整理好了。想看哪部分，从上面的目录直接跳过去。</p>
         </div>
 
+        <p class="manual-video-link"><a href="#/tutorial">🎬 想快速看一遍，就看教程视频 →</a></p>
+
         <nav class="toc" aria-label="手册目录">
+          <button type="button" data-scroll="sec-first">🚀 首次启动</button>
           <button type="button" data-scroll="sec-overview">🧭 界面布局</button>
+          <button type="button" data-scroll="sec-add">➕ 登记 · 编辑书籍</button>
           <button type="button" data-scroll="sec-search">🔎 搜索 · 筛选</button>
           <button type="button" data-scroll="sec-views">🖼 五种视图</button>
           <button type="button" data-scroll="sec-series">📚 系列 · 套装</button>
@@ -411,6 +293,42 @@ manual: `
           <button type="button" data-scroll="sec-read">👑 读毕 · 影视化</button>
           <button type="button" data-scroll="sec-data">💾 保存 · 备份</button>
         </nav>
+
+        <div class="manual-sec" id="sec-first">
+          <h2>🚀 首次启动</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>选择语言 — 从四面大国旗开始</h3>
+              <ul>
+                <li>第一次打开应用，<span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 한국어 · English · 日本語 · 中文 — 四面大国旗先来迎接你。点选想要的语言，再点<b>开始</b>就好。</li>
+                <li>背景里，训民正音 → 象形文字 → 羊皮纸 → 大图书馆四幅画面 <b>每 2.5 秒</b> 慢慢切换。</li>
+                <li>所选语言会同时应用到<b>分语言书斋</b>和应用界面。以后可以在 ⚙️ 设置里修改。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>高亮教程 5 步</h3>
+              <p>开始后画面会稍微变暗，接着是高亮真实按钮的教程。跟着五步走，把书斋的主要功能都摸一遍。</p>
+              <ul>
+                <li><b>① 五种视图 &amp; 左右翻页</b> — 切换五种视图和翻书</li>
+                <li><b>② 搜索 · 筛选</b> — 快速找到想要的书</li>
+                <li><b>③ ＋ 登记新书</b> — 单卷和整套批量登记</li>
+                <li><b>④ ✏️ 修改书籍 · 归组套装</b> — 修改信息和归组系列</li>
+                <li><b>⑤ 点击书籍 · 读毕次数 · 👑 王冠</b> — 累积次数，给最爱的书戴王冠</li>
+              </ul>
+              <p>点<b>跳过</b>可以直接进入书斋，也可以随时在 <b>⚙️ 设置 → 📖 重新观看教程</b> 里再看。</p>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="首次启动的语言选择画面 — 训民正音背景上有 MY LIBRARY、韩语·英语·日语·中文国旗和开始按钮。"></div>
+              <figcaption>首次启动 — 选择语言</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="跟着做教程第 1 步 — 五种视图切换的提示卡片和下一步按钮。"></div>
+              <figcaption>跟着做教程 1/5</figcaption>
+            </figure>
+          </div>
+        </div>
 
         <div class="manual-sec" id="sec-overview">
           <h2>🧭 界面布局</h2>
@@ -421,13 +339,13 @@ manual: `
                 <li><b>标志 &amp; 国旗</b> — 点 <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 国旗切换到该语言的书斋。切换语言时，搜索词和搜索框会清空。</li>
                 <li><b>全部 · 读毕 · 未读毕</b> — 一行显示当前书斋的册数和读毕情况。</li>
                 <li><b>🔍 搜索</b> — 在书名 · 作者 · 出版社 · 笔记中查找。<b>↕ 排序</b> 可切换最新登记、书名、评分最高、作者顺序。</li>
-                <li><b>视图 · ⚙️ 设置 · ＋ 添加</b> — 更换书斋样式、打开设置、登记新书。</li>
+                <li><b>视图 · ⚙️ 设置 · ＋ 添加</b> — 更换书斋样式、打开设置、登记新书。<b>＋ 添加</b>按钮在右上（宽屏在右下）。</li>
               </ul>
             </article>
             <article class="card">
               <h3>舞台和信息面板</h3>
               <ul>
-                <li><b>舞台</b> — 按所选视图展示书籍的地方。用左右箭头 · 页码 · 滑动移动。</li>
+                <li><b>舞台</b> — 按所选视图展示书籍的地方。用左右箭头 · 页码 · 滑动移动，也可以用键盘 <span class="kbd">←</span> <span class="kbd">→</span> 键翻页。</li>
                 <li><b>信息面板</b> — 当前选中书籍/套装的信息、主书卡片、卷列表，以及<b>暂存 · 移动 · 复制 · 添加</b>按钮。</li>
                 <li>手机的信息面板在舞台下方（竖排），平板横屏和 PC 在右侧展开（两栏）。</li>
               </ul>
@@ -443,6 +361,39 @@ manual: `
               <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
             </figure>
             <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+          </div>
+        </div>
+
+        <div class="manual-sec" id="sec-add">
+          <h2>➕ 登记 · 编辑书籍</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>登记新书 — ＋ 按钮</h3>
+              <ul>
+                <li><b>＋</b> 按钮在右上（宽屏在右下）。点它，在<b>单卷 | 整套批量</b>里选一个。</li>
+                <li>输入书名搜索，<b>封面 · 作者 · 出版社 · 简介</b>会自动带出填入。</li>
+                <li>套装只需填入<b>系列名</b>和<b>起始 ~ 结束卷数</b>，<b>1~200 卷</b>一次登记。已经有的卷会跳过，从下一卷接着添加。</li>
+                <li>没有封面时，可以从搜索结果里挑，也可以自己上传。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>更换封面 · 简介</h3>
+              <ul>
+                <li>打开书后，在 <b>✏️ 修改信息</b> 的 <b>更换封面</b> 里，选方便的方式更换封面：<b>🔍 重新搜索</b> · <b>🖼️ 照片</b> · <b>🔗 URL</b>。</li>
+                <li>详情面板里的简介点<b>展开</b>可以看全；如果是空的，点<b>重新获取简介</b>再找一次。</li>
+                <li>套装的封面和简介，可以在下面 <b>📚 系列 · 套装</b> 的 <b>🎨 批量获取封面 &amp; 简介</b> 里从第 1 卷起依次填入。</li>
+              </ul>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="整套批量登记画面 — 填写系列名和起始卷数到结束卷数的输入框。"></div>
+              <figcaption>整套批量登记</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="书籍详情画面 — 展开的长简介和修改信息按钮。"></div>
+              <figcaption>书籍详情 · 展开简介</figcaption>
+            </figure>
           </div>
         </div>
 
@@ -483,7 +434,7 @@ manual: `
           <div class="grid g2">
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>封面流</h3><small>3D 立体书排成排的视图</small></div></div>
-              <p>3D 立体书（封面 · 书脊 · 书页厚度）排成一排的视图。以中间的书为基准左右翻动，轻轻推一格翻一本，用力一甩最多能靠惯性翻 12 本。在首尾卷往外推，会像橡皮筋一样弹回来。</p>
+              <p>3D 立体书（封面 · 书脊 · 书页厚度）排成一排的视图。以中间的书为基准左右翻动，轻轻推一格翻一本，用力一甩最多能靠惯性翻 12 本。在首尾卷往外推，会像橡皮筋一样弹回来。封面左侧圆圈里的数字是套装卷数，右上角的 ★ 是星级。</p>
             </article>
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>书架</h3><small>书脊插在书架里</small></div></div>

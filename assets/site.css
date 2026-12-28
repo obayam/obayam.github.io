@@ -1182,3 +1182,53 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
   .video-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .video-card video { max-width: 260px; }
 }
+
+/* ==========================================================================
+   튜토리얼 → 매뉴얼 안내 CTA · 매뉴얼 상단 → 튜토리얼 한 줄 링크 (2026-12-28)
+   ========================================================================== */
+.tut-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 22px;
+  margin: 0 0 clamp(24px, 3vw, 40px);
+  padding: clamp(16px, 2vw, 24px) clamp(18px, 2.2vw, 28px);
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--cyan);
+  background: linear-gradient(90deg, rgba(111, 230, 214, .12), rgba(111, 230, 214, .02));
+}
+.tut-cta-text { display: flex; flex-direction: column; gap: .3em; min-width: 0; }
+.tut-cta-text b {
+  color: #fff;
+  font-size: clamp(1.05rem, .4vw + .95rem, 1.24rem);
+  line-height: 1.5;
+  word-break: keep-all;
+}
+.tut-cta-text span {
+  color: var(--muted);
+  font-size: .97rem;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+.tut-cta .btn { flex: 0 0 auto; white-space: nowrap; }
+@media (max-width: 560px) {
+  .tut-cta { flex-direction: column; align-items: stretch; text-align: center; }
+  .tut-cta .btn { justify-content: center; }
+}
+
+.manual-video-link { margin: -.55rem 0 1.05rem; }
+.manual-video-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  color: var(--link);
+  font-weight: 700;
+  font-size: .98rem;
+  line-height: 1.6;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(169, 212, 255, .55);
+  padding-bottom: 1px;
+}
+.manual-video-link a:hover { border-bottom-color: var(--link); }

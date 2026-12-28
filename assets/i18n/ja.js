@@ -184,7 +184,7 @@ tutorial: `
         <div class="page-head">
           <span class="eyebrow">🧭 チュートリアル</span>
           <h1 id="title-tutorial">初めて開いても、<em>3分で自分の書斎。</em></h1>
-          <p class="lead">初回起動の言語選択から、本の登録、表示の切り替え、表紙 · あらすじの管理まで — 画面をたどりながら少しずつやってみてください。アプリの中でも、実際のボタンを指し示す5ステップのチュートリアルが案内します。</p>
+          <p class="lead">実際のアプリ画面をそのまま収録した5本の短い動画だけをまとめました。まずは動画で全体をつかんで、ボタンの名前や保存場所など、もっと詳しい説明が必要になったら下の <b>マニュアル</b> ボタンを押してください。</p>
         </div>
 
         <!-- 🎬 チュートリアル動画 5本 -->
@@ -265,145 +265,27 @@ tutorial: `
           <p class="video-foot">すべて実際のアプリ画面そのまま · 音声なし（画面キャプションのみ）· アプリの表示言語は韓国語です。</p>
         </section>
 
-        <div class="step">
-          <div class="step-num" aria-hidden="true">01</div>
-          <div class="step-body">
-            <span class="pill cyan">初回起動</span>
-            <h3>言語選択 — 大きな国旗4つから始まります</h3>
-            <p>アプリを初めて開くと、<span class="flag flag-kr" role="img" aria-label="한국어"></span>한국어 · <span class="flag flag-us" role="img" aria-label="English"></span>English · <span class="flag flag-jp" role="img" aria-label="日本語"></span>日本語 · <span class="flag flag-cn" role="img" aria-label="中文"></span>中文 — 大きな国旗4つがまず迎えてくれます。使いたい言語を押し、<b>はじめる</b>を押せばOKです。</p>
-            <ul>
-              <li>背景では訓民正音 → 象形文字 → 羊皮紙 → 大図書館の4カットが <b>2.5秒ずつ</b> ゆっくり切り替わります。</li>
-              <li>選んだ言語は <b>言語ごとの書斎</b> とアプリ画面の言語の両方に適用されます。あとから ⚙️ 設定で変えられます。</li>
-            </ul>
+        <div class="tut-cta">
+          <div class="tut-cta-text">
+            <b>文でもくわしく確認したい方へ</b>
+            <span>ボタンの名前から、検索 · フィルター、表示の切り替え、保存場所とバックアップまで、マニュアルに一つずつまとめてあります。</span>
           </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="初回起動の言語選択画面 — 訓民正音の背景に MY LIBRARY、韓国語・英語・日本語・中国語の国旗、はじめるボタンが表示されている。"></div>
-              <figcaption>初回起動 — 言語選択</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">02</div>
-          <div class="step-body">
-            <span class="pill cyan">ガイドツアー</span>
-            <h3>ハイライト式チュートリアル 5ステップ</h3>
-            <p>始めると画面が少し暗くなり、実際のボタンを照らすチュートリアルが続きます。5つのステップに沿って、書斎の主な機能をひととおり触ってみます。</p>
-            <ul>
-              <li><b>① 表示5種 &amp; 左右めくり</b> — 5つの表示とページめくり</li>
-              <li><b>② 検索 · フィルター</b> — 見たい本をすばやく探す</li>
-              <li><b>③ ＋ 新しい本を登録</b> — 単巻とセット一括登録</li>
-              <li><b>④ ✏️ 本の修正 · セットまとめ</b> — 情報の修正とシリーズのまとめ</li>
-              <li><b>⑤ 本をタップ · 読了回数 · 👑 王冠</b> — 回数を重ねて推しの本に王冠を</li>
-            </ul>
-            <p><b>スキップ</b>でそのまま書斎に入ってもOK。あとから <b>⚙️ 設定 → 📖 チュートリアルをもう一度見る</b> でいつでも見直せます。</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="ガイドツアーのチュートリアル 1ステップ目 — 表示5種の切り替え案内カードと次へボタンが表示されている。"></div>
-              <figcaption>ガイドツアー 1/5</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">03</div>
-          <div class="step-body">
-            <span class="pill cyan">本の登録</span>
-            <h3>1冊も、セット1揃いも一度に</h3>
-            <p>右上（広い画面では右下）の <b>＋</b> ボタンを押し、<b>単巻 | セット一括</b> から選びます。</p>
-            <ul>
-              <li>タイトルを入力して検索すると、表紙 · 著者 · 出版社 · あらすじを自動で取ってきて入力します。</li>
-              <li>セットは <b>シリーズ名</b> と <b>開始 〜 終了巻数</b> を入れるだけで、1〜200巻が一度に登録されます。</li>
-              <li>すでに持っている巻は飛ばして <b>次の巻から続けて</b> 追加します。</li>
-              <li>表紙がなければ、検索結果から選ぶか自分でアップロードできます。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="セット一括登録画面 — シリーズ名と開始巻数から終了巻数までを入力する欄が表示されている。"></div>
-              <figcaption>セット一括登録</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step wide">
-          <div class="step-num" aria-hidden="true">04</div>
-          <div class="step-body">
-            <span class="pill cyan">表示の切り替え</span>
-            <h3>表示スタイルを変える — 今日の気分のままに</h3>
-            <p>ヘッダーの表示ボタン（広い画面では左上の <b>表示バー</b>）で、5つの表示を自由に行き来できます。</p>
-            <ul>
-              <li>🎞 <b>カバーフロー</b> — 3Dの立体の本が並び立ち、左右にめくります。</li>
-              <li>🪵 <b>本棚</b> — 背表紙が差し込まれた本棚で、たくさんの本をひと目で。</li>
-              <li>📋 <b>リスト</b> — 表紙と情報をリストで素早くざっと見る。</li>
-              <li>📖 <b>ハードカバー 1</b> · 📕 <b>ハードカバー 2</b> — 開いた革製ハードカバーと、斜めに寝そべった立体ハードカバー。</li>
-            </ul>
-            <p>スマホは <b>左右スワイプ</b>、矢印ボタン、キーボードの <span class="kbd">←</span> <span class="kbd">→</span> でページをめくります。カバーフローでは軽く押すと1冊、強く弾くと何冊もなめらかに進みます。</p>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="photo-frame"><img src="assets/shots/coverflow.jpg" width="1100" height="764" loading="lazy" alt="タブレット横向き画面のカバーフロー表示 — 3Dの本が並び、右の情報パネルに書籍情報が表示されている。"></div>
-              <figcaption>🎞 カバーフロー表示（タブレット）</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">05</div>
-          <div class="step-body">
-            <span class="pill cyan">表紙 · あらすじ</span>
-            <h3>表紙もあらすじも思いのままに</h3>
-            <ul>
-              <li>本を開いてから <b>✏️ 情報の修正</b> の <b>表紙を変える</b> で、<b>🔍 もう一度検索</b> · <b>🖼️ 写真</b> · <b>🔗 URL</b> のうち楽な方法で表紙を変えます。</li>
-              <li>詳細パネルのあらすじは <b>もっと見る</b> で最後まで広げて見られ、空なら <b>あらすじを再取得</b> で探し直します。</li>
-              <li>セットはシリーズウィンドウの <b>🎨 表紙 &amp; あらすじ一括取得</b> で、1巻から順に表紙とあらすじを入れていきます。</li>
-              <li>表紙を押すと <b>拡大ポップアップ</b>（ピンチズーム · ドラッグ · ダブルタップ）が開きます。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="本の詳細画面 — あらすじが長く広がり、情報の修正ボタンが表示されている。"></div>
-              <figcaption>本の詳細 · あらすじを広げる</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num" aria-hidden="true">06</div>
-          <div class="step-body">
-            <span class="pill cyan">読了 · 多読</span>
-            <h3>読了して、読み返して、王冠を付ける</h3>
-            <ul>
-              <li>読み終わった本は <b>✓ 読了</b> を一度押すだけ — 1回目は ✓ 読了、2回目からは <b>✓ n回読了</b> と重なります。</li>
-              <li>いちばん多く読んだ本には上部に <b>王冠バナー [n回読了]</b>、表紙の上には <b>×n</b>、全体1位の本には <b>👑</b> が付きます。</li>
-              <li>星評価（★）· メモ · 引用句も残しておきましょう。</li>
-              <li>カバーフローの表紙の上で、<b>左の丸の中の数字</b> はセットの巻数、<b>右上の ★</b> は星評価です。</li>
-              <li>巻リストの <b>未読了 / ✓ 読了</b> バッジを押しても、すぐ切り替えられます。</li>
-            </ul>
-          </div>
-          <div class="step-shot">
-            <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/series.jpg" width="480" height="1039" loading="lazy" alt="シリーズ巻リスト画面 — 1巻は読了、2巻は2回読了バッジが付き、各行の左に順番を変えるつまみがある。"></div>
-              <figcaption>シリーズ巻リスト · 読了バッジ</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="callout cyan">
-          <b>迷ったらいつでも ⚙️ 設定 → 📖 チュートリアルをもう一度見る。</b> このページの <a href="#/manual" style="color:var(--link);font-weight:700">📖 マニュアル</a> には、すべての機能がもっと詳しくまとめてあります。
+          <a class="btn primary" href="#/manual">📖 マニュアルを見る →</a>
         </div>`,
 
 manual: `
         <div class="page-head">
           <span class="eyebrow">📖 マニュアル</span>
           <h1 id="title-manual">機能別 <em>取扱説明書。</em></h1>
-          <p class="lead">画面構成から検索 · フィルター、5つの表示、シリーズ管理、設定、読了 · 王冠、保存 · バックアップまで — My Library for Book のすべての機能を一つずつまとめました。気になる部分は上の目次からすぐに飛べます。</p>
+          <p class="lead">初回起動と本の登録から、画面構成、検索 · フィルター、5つの表示、シリーズ管理、設定、読了 · 王冠、保存 · バックアップまで — My Library for Book のすべての機能を一つずつまとめました。気になる部分は上の目次からすぐに飛べます。</p>
         </div>
 
+        <p class="manual-video-link"><a href="#/tutorial">🎬 動画ですぐ見たい方は → チュートリアルを見る</a></p>
+
         <nav class="toc" aria-label="マニュアル目次">
+          <button type="button" data-scroll="sec-first">🚀 初回起動</button>
           <button type="button" data-scroll="sec-overview">🧭 画面構成</button>
+          <button type="button" data-scroll="sec-add">➕ 本の登録 · 編集</button>
           <button type="button" data-scroll="sec-search">🔎 検索 · フィルター</button>
           <button type="button" data-scroll="sec-views">🖼 5つの表示</button>
           <button type="button" data-scroll="sec-series">📚 シリーズ · セット</button>
@@ -411,6 +293,42 @@ manual: `
           <button type="button" data-scroll="sec-read">👑 読了 · 映像化</button>
           <button type="button" data-scroll="sec-data">💾 保存 · バックアップ</button>
         </nav>
+
+        <div class="manual-sec" id="sec-first">
+          <h2>🚀 初回起動</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>言語選択 — 大きな国旗4つから始まります</h3>
+              <ul>
+                <li>アプリを初めて開くと、<span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> 한국어 · English · 日本語 · 中文 — 大きな国旗4つがまず迎えてくれます。使いたい言語を押し、<b>はじめる</b>を押せばOKです。</li>
+                <li>背景では訓民正音 → 象形文字 → 羊皮紙 → 大図書館の4カットが <b>2.5秒ずつ</b> ゆっくり切り替わります。</li>
+                <li>選んだ言語は <b>言語ごとの書斎</b> とアプリ画面の言語の両方に適用されます。あとから ⚙️ 設定で変えられます。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>5ステップのガイドツアー</h3>
+              <p>始めると画面が少し暗くなり、実際のボタンを照らすチュートリアルが続きます。5つのステップに沿って、書斎の主な機能をひととおり触ってみます。</p>
+              <ul>
+                <li><b>① 表示5種 &amp; 左右めくり</b> — 5つの表示とページめくり</li>
+                <li><b>② 検索 · フィルター</b> — 見たい本をすばやく探す</li>
+                <li><b>③ ＋ 新しい本を登録</b> — 単巻とセット一括登録</li>
+                <li><b>④ ✏️ 本の修正 · セットまとめ</b> — 情報の修正とシリーズのまとめ</li>
+                <li><b>⑤ 本をタップ · 読了回数 · 👑 王冠</b> — 回数を重ねて推しの本に王冠を</li>
+              </ul>
+              <p><b>スキップ</b>でそのまま書斎に入ってもOK。あとから <b>⚙️ 設定 → 📖 チュートリアルをもう一度見る</b> でいつでも見直せます。</p>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/firstrun.jpg" width="480" height="1039" loading="lazy" alt="初回起動の言語選択画面 — 訓民正音の背景に MY LIBRARY、韓国語・英語・日本語・中国語の国旗、はじめるボタンが表示されている。"></div>
+              <figcaption>初回起動 — 言語選択</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/tutorial.jpg" width="480" height="1039" loading="lazy" alt="ガイドツアーのチュートリアル 1ステップ目 — 表示5種の切り替え案内カードと次へボタンが表示されている。"></div>
+              <figcaption>ガイドツアー 1/5</figcaption>
+            </figure>
+          </div>
+        </div>
 
         <div class="manual-sec" id="sec-overview">
           <h2>🧭 画面構成</h2>
@@ -421,13 +339,13 @@ manual: `
                 <li><b>ロゴ &amp; 国旗</b> — <span class="flag-row" role="img" aria-label="한국어 · English · 日本語 · 中文"><span class="flag flag-kr"></span><span class="flag flag-us"></span><span class="flag flag-jp"></span><span class="flag flag-cn"></span></span> の国旗を押すと、その言語の書斎に切り替わります。言語を変えると検索語と検索欄はきれいに空になります。</li>
                 <li><b>すべて · 読了 · 未読了</b> — いまの書斎の冊数と読了状況を一行で表示します。</li>
                 <li><b>🔍 検索</b> — タイトル · 著者 · 出版社 · メモから探します。<b>↕ 並び替え</b> は新着登録順 · タイトル順 · 評価の高い順 · 著者順に切り替えます。</li>
-                <li><b>表示 · ⚙️ 設定 · ＋ 追加</b> — 書斎の見た目を変え、設定を開き、新しい本を登録します。</li>
+                <li><b>表示 · ⚙️ 設定 · ＋ 追加</b> — 書斎の見た目を変え、設定を開き、新しい本を登録します。<b>＋ 追加</b> は右上（広い画面では右下）にあります。</li>
               </ul>
             </article>
             <article class="card">
               <h3>ステージと情報パネル</h3>
               <ul>
-                <li><b>ステージ</b> — 選んだ表示で本が並ぶ場所です。左右の矢印 · ページ番号 · スワイプで移動します。</li>
+                <li><b>ステージ</b> — 選んだ表示で本が並ぶ場所です。左右の矢印 · ページ番号 · スワイプで移動し、キーボードの <span class="kbd">←</span> <span class="kbd">→</span> キーでもめくれます。</li>
                 <li><b>情報パネル</b> — 選んでいる本/セットの情報、代表書籍カード、巻リスト、<b>選ぶ · 移動 · 複製 · 追加</b> ボタンがあります。</li>
                 <li>スマホはステージの下に情報パネル（縦）、タブレット横向きと PC は右に情報パネル（2段）が開きます。</li>
               </ul>
@@ -443,6 +361,39 @@ manual: `
               <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
             </figure>
             <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+          </div>
+        </div>
+
+        <div class="manual-sec" id="sec-add">
+          <h2>➕ 本の登録 · 編集</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>新しい本を登録 — ＋ ボタン</h3>
+              <ul>
+                <li><b>＋</b> ボタンは右上（広い画面では右下）にあります。押して <b>単巻 | セット一括</b> から選びます。</li>
+                <li>タイトルを入力して検索すると、<b>表紙 · 著者 · 出版社 · あらすじ</b>を自動で取ってきて入力します。</li>
+                <li>セットは <b>シリーズ名</b> と <b>開始 〜 終了巻数</b> を入れるだけで、<b>1〜200巻</b>が一度に登録されます。すでに持っている巻は飛ばして次の巻から続けて追加します。</li>
+                <li>表紙がなければ、検索結果から選ぶか自分でアップロードできます。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>表紙 · あらすじを変える</h3>
+              <ul>
+                <li>本を開いてから <b>✏️ 情報の修正</b> の <b>表紙を変える</b> で、<b>🔍 もう一度検索</b> · <b>🖼️ 写真</b> · <b>🔗 URL</b> のうち楽な方法で表紙を変えます。</li>
+                <li>詳細パネルのあらすじは <b>もっと見る</b> で最後まで広げて見られ、空なら <b>あらすじを再取得</b> で探し直します。</li>
+                <li>セットの表紙とあらすじは、下の <b>📚 シリーズ · セット</b> にある <b>🎨 表紙 &amp; あらすじ一括取得</b> で1巻から順に入れていきます。</li>
+              </ul>
+            </article>
+          </div>
+          <div class="two-col" style="margin-top:16px">
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/bulk.jpg" width="480" height="1039" loading="lazy" alt="セット一括登録画面 — シリーズ名と開始巻数から終了巻数までを入力する欄が表示されている。"></div>
+              <figcaption>セット一括登録</figcaption>
+            </figure>
+            <figure style="margin:0">
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="本の詳細画面 — あらすじが長く広がり、情報の修正ボタンが表示されている。"></div>
+              <figcaption>本の詳細 · あらすじを広げる</figcaption>
+            </figure>
           </div>
         </div>
 
@@ -483,7 +434,7 @@ manual: `
           <div class="grid g2">
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>カバーフロー</h3><small>3Dの立体の本が並び立つ表示</small></div></div>
-              <p>3Dの立体の本（表紙 · 背表紙 · ページの厚み）が並び立つ表示です。中央の本を基準に左右へめくり、軽く押すと1冊、強く弾くと最大12冊まで慣性で進みます。端の巻から外へ押すと、ゴムのように跳ね返って戻ります。</p>
+              <p>3Dの立体の本（表紙 · 背表紙 · ページの厚み）が並び立つ表示です。中央の本を基準に左右へめくり、軽く押すと1冊、強く弾くと最大12冊まで慣性で進みます。端の巻から外へ押すと、ゴムのように跳ね返って戻ります。表紙左の丸の中の数字はセットの巻数、右上の ★ は星評価です。</p>
             </article>
             <article class="card view-card">
               <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>本棚</h3><small>背表紙が差し込まれた本棚</small></div></div>
