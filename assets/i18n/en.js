@@ -187,6 +187,84 @@ tutorial: `
           <p class="lead">From choosing a language on first launch to adding books, switching views, and managing covers and descriptions — follow along screen by screen and try it step by step. Inside the app, a 5-step tutorial points at the real buttons to guide you.</p>
         </div>
 
+        <!-- 🎬 Tutorial videos (5) -->
+        <section class="video-sec" aria-labelledby="vid-title">
+          <div class="video-head">
+            <span class="eyebrow">🎬 Watch first</span>
+            <h2 id="vid-title">Some things take longer to explain — <em>30 seconds of video is enough.</em></h2>
+            <p class="video-lead">From backup &amp; restore to search &amp; filter, adding &amp; editing books, series &amp; sets, and four languages · five views — five short clips recorded straight from the real app. Press the play button on any of them to watch.</p>
+          </div>
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
+                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                  Your browser can’t play this video. <a href="assets/videos/t1_backup_restore.mp4">Download the video file</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
+                <h3>Backup &amp; Restore</h3>
+                <p>Export a backup ZIP in Settings, check where it was saved, then load it back on an empty new device — 12 books and 13 covers return just as they were, in <b>35 seconds</b>.</p>
+                <p class="video-note">The Android folder picker arrives in a future update (v1.1).</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="Search &amp; Filter — 31-second tutorial video">
+                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
+                  Your browser can’t play this video. <a href="assets/videos/t2_search_filter.mp4">Download the video file</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <h3>Search &amp; Filter</h3>
+                <p>Open the filter panel to narrow the shelf by genre and reading status, then type “모비” in the search bar to find Moby Dick — <b>31 seconds</b>.</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="Add &amp; Edit Books — 33-second tutorial video">
+                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
+                  Your browser can’t play this video. <a href="assets/videos/t3_add_edit.mp4">Download the video file</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
+                <h3>Add &amp; Edit Books</h3>
+                <p>Use the + button to add a new book, “달빛 산책” (Moonlit Walk), with its author and rating — then open its details, change the rating to 5, and save, in <b>33 seconds</b>.</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="Series &amp; Sets — 26-second tutorial video">
+                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
+                  Your browser can’t play this video. <a href="assets/videos/t4_series.mp4">Download the video file</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
+                <h3>Series &amp; Sets</h3>
+                <p>Look through the volume list of the three-book set “별빛 서고 연대기”, open volume 2, and see how to move a whole set — <b>26 seconds</b>.</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="Four Languages &amp; Five Views — 34-second tutorial video">
+                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
+                  Your browser can’t play this video. <a href="assets/videos/t5_lang_views.mp4">Download the video file</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
+                <h3>Four Languages &amp; Five Views</h3>
+                <p>Switch through Bookshelf · Hardcover 1 · Hardcover 2 · List views, then hop from 한국어 → English → 日本語 → 中文 with the flags at the top — <b>34 seconds</b>.</p>
+              </div>
+            </article>
+          </div>
+          <p class="video-foot">Every clip is recorded from the real app · no sound, on-screen captions only · the app UI shown is in Korean.</p>
+        </section>
+
         <div class="step">
           <div class="step-num" aria-hidden="true">01</div>
           <div class="step-body">

@@ -187,6 +187,84 @@ tutorial: `
           <p class="lead">从首次启动的语言选择，到登记书籍、切换视图、管理封面 · 简介 — 跟着画面一步步试试看。应用里也有 5 步教程，会指着真实的按钮为你带路。</p>
         </div>
 
+        <!-- 🎬 教程视频 5 段 -->
+        <section class="video-sec" aria-labelledby="vid-title">
+          <div class="video-head">
+            <span class="eyebrow">🎬 先看视频</span>
+            <h2 id="vid-title">说起来很长的事，<em>看 30 秒视频就懂。</em></h2>
+            <p class="video-lead">从备份 · 恢复，到搜索 · 筛选、添加 · 编辑书籍、系列 · 套装、四种语言 · 五种视图 — 五段短片都直接取自真实的应用画面。按下想看那一段的播放按钮即可。</p>
+          </div>
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
+                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                  此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore.mp4">下载视频文件</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
+                <h3>备份 · 恢复</h3>
+                <p>在设置中导出备份 ZIP、确认保存位置，再到空的设备上重新载入，12 本书 · 13 张封面原样回归的 <b>35 秒</b>。</p>
+                <p class="video-note">Android 的文件夹选择窗口将在后续更新（v1.1）中加入。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="搜索 · 筛选 — 31 秒教程视频">
+                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
+                  此浏览器无法播放视频。<a href="assets/videos/t2_search_filter.mp4">下载视频文件</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <h3>搜索 · 筛选</h3>
+                <p>展开筛选面板，按类型「소설」和状态「미완독」筛选，再在搜索框输入「모비」找到《모비 딕》的 <b>31 秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="添加 · 编辑书籍 — 33 秒教程视频">
+                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
+                  此浏览器无法播放视频。<a href="assets/videos/t3_add_edit.mp4">下载视频文件</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
+                <h3>添加 · 编辑书籍</h3>
+                <p>用 ＋ 按钮把新书《달빛 산책》连同书名 · 作者 · 评分一起登记，再在详情窗口把评分改为 5 分并保存的 <b>33 秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="系列 · 套装 — 26 秒教程视频">
+                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
+                  此浏览器无法播放视频。<a href="assets/videos/t4_series.mp4">下载视频文件</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
+                <h3>系列 · 套装</h3>
+                <p>浏览三卷套装《별빛 서고 연대기》的分卷列表，打开第 2 卷，再演示整套移动窗口的 <b>26 秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="四种语言 · 五种视图 — 34 秒教程视频">
+                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
+                  此浏览器无法播放视频。<a href="assets/videos/t5_lang_views.mp4">下载视频文件</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
+                <h3>四种语言 · 五种视图</h3>
+                <p>在书架 · 精装 1 · 精装 2 · 列表之间切换视图，再用顶部国旗在 한국어 → English → 日本語 → 中文 之间切换的 <b>34 秒</b>。</p>
+              </div>
+            </article>
+          </div>
+          <p class="video-foot">全部取自真实应用画面 · 无声音（仅画面字幕）· 应用界面语言为韩语。</p>
+        </section>
+
         <div class="step">
           <div class="step-num" aria-hidden="true">01</div>
           <div class="step-body">

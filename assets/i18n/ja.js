@@ -187,6 +187,84 @@ tutorial: `
           <p class="lead">初回起動の言語選択から、本の登録、表示の切り替え、表紙 · あらすじの管理まで — 画面をたどりながら少しずつやってみてください。アプリの中でも、実際のボタンを指し示す5ステップのチュートリアルが案内します。</p>
         </div>
 
+        <!-- 🎬 チュートリアル動画 5本 -->
+        <section class="video-sec" aria-labelledby="vid-title">
+          <div class="video-head">
+            <span class="eyebrow">🎬 まずは動画で</span>
+            <h2 id="vid-title">言葉で聞くと長いことも、<em>動画30秒でひと目で。</em></h2>
+            <p class="video-lead">バックアップ · 復元から、検索 · フィルター、本の登録 · 編集、シリーズ · セット、4言語 · 5つの表示まで — 実際のアプリ画面をそのまま収録した5本です。見たい項目の再生ボタンを押してください。</p>
+          </div>
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
+                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore.mp4">動画ファイルをダウンロード</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
+                <h3>バックアップ · 復元</h3>
+                <p>設定からバックアップ ZIP を書き出して保存先を確認し、空になった新しい端末で再び読み込んで 12冊 · 表紙13枚がそのまま戻る <b>35秒</b>。</p>
+                <p class="video-note">Android のフォルダ選択画面は今後のアップデート（v1.1）で追加されます。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="検索 · フィルター — 31秒のチュートリアル動画">
+                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t2_search_filter.mp4">動画ファイルをダウンロード</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <h3>検索 · フィルター</h3>
+                <p>フィルターを開いてジャンル「소설」と状態「미완독」で絞り込み、検索欄に「모비」と入力して『モビー・ディック』を見つける <b>31秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="本の登録 · 編集 — 33秒のチュートリアル動画">
+                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t3_add_edit.mp4">動画ファイルをダウンロード</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
+                <h3>本の登録 · 編集</h3>
+                <p>＋ ボタンから新刊『달빛 산책』をタイトル · 著者 · 評価つきで登録し、詳細画面で評価を5に直して保存する <b>33秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="シリーズ · セット — 26秒のチュートリアル動画">
+                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t4_series.mp4">動画ファイルをダウンロード</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
+                <h3>シリーズ · セット</h3>
+                <p>3巻セット『별빛 서고 연대기』の巻ごとの一覧を眺め、2巻を開いたあと、セットごと移動する画面までを見せる <b>26秒</b>。</p>
+              </div>
+            </article>
+            <article class="video-card">
+              <div class="video-frame">
+                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="4言語 · 5つの表示 — 34秒のチュートリアル動画">
+                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t5_lang_views.mp4">動画ファイルをダウンロード</a>
+                </video>
+              </div>
+              <div class="video-meta">
+                <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
+                <h3>4言語 · 5つの表示</h3>
+                <p>本棚 · ハードカバー 1 · ハードカバー 2 · リストと表示を切り替え、上の国旗で 한국어 → English → 日本語 → 中文 を行き来する <b>34秒</b>。</p>
+              </div>
+            </article>
+          </div>
+          <p class="video-foot">すべて実際のアプリ画面そのまま · 音声なし（画面キャプションのみ）· アプリの表示言語は韓国語です。</p>
+        </section>
+
         <div class="step">
           <div class="step-num" aria-hidden="true">01</div>
           <div class="step-body">
