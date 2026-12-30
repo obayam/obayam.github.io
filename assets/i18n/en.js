@@ -598,7 +598,9 @@ manual: `
           <div class="callout">
             <b>Switching devices? Back up first.</b> Since your library is stored on the device, before moving to a new phone or PC, export a <b>backup ZIP</b> from ⚙️ Settings → 💾 Backup / restore. Restore that file on the new device and books · covers · notes · reading records move over intact.
           </div>
-        </div>`,
+        </div>
+
+        <p class="manual-teaser">💡 Some books may be hiding a little fun fact once you add them to your shelf.</p>`,
 
 qna: `
         <div class="page-head">

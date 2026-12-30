@@ -598,7 +598,9 @@ manual: `
           <div class="callout">
             <b>换设备时先备份。</b> 书斋保存在设备里，所以在换到新手机或 PC 之前，请在 ⚙️ 设置 → 💾 备份 / 恢复 里导出<b>备份 ZIP</b>。在新设备上恢复那个文件，书籍 · 封面 · 笔记 · 读毕记录都会原样搬过去。
           </div>
-        </div>`,
+        </div>
+
+        <p class="manual-teaser">💡 有些书放进书架后，也许会藏着一点有趣的书籍冷知识。</p>`,
 
 qna: `
         <div class="page-head">
