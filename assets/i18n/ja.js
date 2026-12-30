@@ -43,9 +43,9 @@ about: `
               <p>表紙とタイトルを大きく、コントラストは鮮やかに見せます。深夜の書斎のような 🌙 ダークテーマと、紙の色の ☀️ ライトテーマから、楽なほうを選んで使えます。</p>
             </article>
             <article class="card">
-              <span class="card-ico" aria-hidden="true">🎞</span>
+              <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>5つの表示</h3>
-              <p>🎞 カバーフロー · 🪵 本棚 · 📋 リスト · 📖 ハードカバー 1 · 📕 ハードカバー 2。その日の気分や画面に合わせて、書斎の見た目を変えられます。</p>
+              <p>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2 — 5つの表示。その日の気分や画面に合わせて、書斎の見た目を変えられます。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -108,6 +108,32 @@ about: `
               <p>書斎全体をバックアップ ZIP ファイルひとつに書き出し、いつでもそのファイルに戻せます。復元する前に今の書斎を自動でもう一度保管しておくので、うっかり戻しても心配いりません。</p>
             </article>
           </div>
+        </div>
+
+        <div class="block" id="sec-taste">
+          <span class="kicker">MY OWN TASTE</span>
+          <h2>書店の枠を超えた、<em>あなただけの本棚</em></h2>
+          <p class="lead">自作カバーやお気に入りの写真も自由に登録！</p>
+          <div class="collage-grid">
+            <figure>
+              <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="推理傑作選コラージュ表紙 — 緋色の研究 · バスカビル家の犬 · シャーロック・ホームズの冒険 · 四つの署名 · 怪盗紳士ルパン">
+              <figcaption>推理傑作選コレクション</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_02_scifi_gothic.jpg" width="400" height="600" loading="lazy" alt="SF・ゴシック名作選コラージュ表紙 — 海底二万里 · 八十日間世界一周 · フランケンシュタイン · ドラキュラ">
+              <figcaption>SF・ゴシック名作選</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_03_korean_classics.jpg" width="400" height="600" loading="lazy" alt="韓国近代文学選コラージュ表紙 — 空と風と星と詩 · 翼 · 椿の花 · 運のよい日">
+              <figcaption>韓国近代文学選</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_04_global.jpg" width="400" height="600" loading="lazy" alt="World Classics コラージュ表紙 — The Adventures of Sherlock Holmes · Alice’s Adventures in Wonderland · The Time Machine · Pride and Prejudice · 吾輩は猫である">
+              <figcaption>World Classics · 4言語</figcaption>
+            </figure>
+          </div>
+          <div class="callout cyan" style="margin-top:18px"><b>セット内の <code>📚 各巻の表紙</code> を1タップ</b> — セット代表表紙ウィンドウで巻の表紙を1つ押すだけで代表表紙が変わります。複数のプラットフォームにまたがるセットは <b><code>XX 他N</code></b> バッジでひと目で、表示は <b>3Dギャラリー · 本棚 · リスト · ハードカバー 1·2</b> の5通り。</div>
+          <p class="small-note" style="margin-top:10px">上のコラージュ表紙4点は、すべて自作のパブリックドメイン（著作権切れ）作品の例示表紙です。自分の書斎でも、表紙をアップロードしたり、お気に入りの写真やURLに差し替えたりできます。</p>
         </div>
 
         <div class="block">
@@ -177,7 +203,7 @@ about: `
               <p>何度読み返したかを回数で重ね、いちばん多く読んだ本に王冠を付けて自慢してみてください。</p>
             </article>
           </div>
-          <p class="small-note">企画 · 開発: OBAYA · 正式リリース前の最後の仕上げ中です。正式 v1.0 リリースのニュースは、このホームページでいちばん先にお知らせします。</p>
+          <p class="small-note">企画 · 開発: OBAYA · 最新プレビュー v1.0.3 · 正式リリース前の最後の仕上げ中です。正式 v1.0 リリースのニュースは、このホームページでいちばん先にお知らせします。</p>
         </div>`,
 
 tutorial: `
@@ -353,11 +379,11 @@ manual: `
           </div>
           <div class="shot-gallery">
             <figure class="sg-phone">
-              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="スマホの縦画面のカバーフロー表示 — 3Dの本が並び、下の情報パネルに本の情報が表示されている。"></div>
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="スマホの縦画面の 3Dギャラリー 表示 — 3Dの本が並び、下の情報パネルに本の情報が表示されている。"></div>
               <figcaption><b>片手スマホモード</b> （縦）</figcaption>
             </figure>
             <figure class="sg-wide">
-              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットの横画面のカバーフロー表示 — 広いステージの右側に2段の情報パネルがあり、本の情報とボタンが表示されている。"></div>
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットの横画面の 3Dギャラリー 表示 — 広いステージの右側に2段の情報パネルがあり、本の情報とボタンが表示されている。"></div>
               <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
             </figure>
             <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
@@ -391,7 +417,7 @@ manual: `
               <figcaption>セット一括登録</figcaption>
             </figure>
             <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="本の詳細画面 — あらすじが長く広がり、情報の修正ボタンが表示されている。"></div>
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="本の詳細画面 — 表紙 · あらすじ · 読了回数と情報の修正ボタンが表示されている。"></div>
               <figcaption>本の詳細 · あらすじを広げる</figcaption>
             </figure>
           </div>
@@ -433,23 +459,23 @@ manual: `
           <h2>🖼 5つの表示</h2>
           <div class="grid g2">
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>カバーフロー</h3><small>3Dの立体の本が並び立つ表示</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span><div><h3>3Dギャラリー</h3><small>3Dの立体の本が並び立つ表示</small></div></div>
               <p>3Dの立体の本（表紙 · 背表紙 · ページの厚み）が並び立つ表示です。中央の本を基準に左右へめくり、軽く押すと1冊、強く弾くと最大12冊まで慣性で進みます。端の巻から外へ押すと、ゴムのように跳ね返って戻ります。表紙左の丸の中の数字はセットの巻数、右上の ★ は星評価です。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>本棚</h3><small>背表紙が差し込まれた本棚</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="3.4" y="3.2" width="4" height="12.4" rx="1.1" fill="currentColor"/><rect x="8.9" y="5" width="4" height="10.6" rx="1.1" fill="currentColor"/><rect x="14.4" y="4.1" width="4" height="11.5" rx="1.1" fill="currentColor"/><rect x="2.2" y="16.3" width="19.6" height="3.4" rx="1.7" fill="currentColor"/></svg></span><div><h3>本棚</h3><small>背表紙が差し込まれた本棚</small></div></div>
               <p>背表紙が本棚に差し込まれた姿で、たくさんの本をひと目で見られます。本を押すと選択され、下のバーから読了 · 修正 · 削除ができます。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📋</span><div><h3>リスト</h3><small>ひと目でざっと見る一覧</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="5.5" width="5.8" height="13" rx="1.5" fill="currentColor"/><rect x="10.9" y="5.5" width="10.3" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="10.65" width="7.9" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="15.8" width="10.3" height="2.7" rx="1.35" fill="currentColor"/></svg></span><div><h3>リスト</h3><small>ひと目でざっと見る一覧</small></div></div>
               <p>表紙のサムネイルとタイトル · 著者 · バッジを一覧に整理し、素早くざっと見ます。表紙のサムネイルを直接押すと拡大ポップアップが開きます。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📖</span><div><h3>ハードカバー 1</h3><small>開いた革製ハードカバー</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M11.25 6.5C9.4 4.7 6.8 4 3.8 4.3v13.9c3-.3 5.6.4 7.45 2.1z" fill="currentColor"/><path d="M12.75 6.5c1.85-1.8 4.45-2.5 7.45-2.2v13.9c-3-.3-5.6.4-7.45 2.1z" fill="currentColor"/></svg></span><div><h3>ハードカバー 1</h3><small>開いた革製ハードカバー</small></div></div>
               <p>左のページに表紙、右のページにタイトル · 著者 · 出版社 · 評価 · あらすじ（シリーズは構成案内）が広がります。ページを押すかスワイプすると、紙が中央から丸くしなってめくれます。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📕</span><div><h3>ハードカバー 2</h3><small>少し傾いて寝そべる厚いハードカバー</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="3.6" width="3.6" height="16.8" rx="1.3" fill="currentColor"/><rect x="7.9" y="3.6" width="13.3" height="16.8" rx="1.9" fill="currentColor"/></svg></span><div><h3>ハードカバー 2</h3><small>少し傾いて寝そべる厚いハードカバー</small></div></div>
               <p>斜めに寝そべった厚い立体のハードカバーです。左のページにはいま見ている本、右のページには次の本が置かれます。表紙を押すと、単巻は拡大ポップアップ、シリーズは巻リストが開きます。</p>
             </article>
             <article class="card view-card">
@@ -470,6 +496,17 @@ manual: `
               <figcaption>📕 ハードカバー 2 表示</figcaption>
             </figure>
           </div>
+          <div class="shot-gallery" style="margin-top:18px">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="スマホの表示方法ポップオーバー — 3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2、5つの表示の新しいアイコンと名前。"></div>
+              <figcaption><b>片手スマホモード</b> — 5つの表示の新しいアイコン</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="タブレット横画面の表示タブ — 3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2、新しいアイコン5種と3Dギャラリー画面。"></div>
+              <figcaption><b>タブレット・PCモード</b> — 表示タブ5種</figcaption>
+            </figure>
+            <p class="sg-note">表示アイコン <b>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2</b> — 太くシンプルな形で描き直しました。</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-series">
@@ -481,7 +518,9 @@ manual: `
             <li><b>✓ 読了バッジ</b> — 巻リスト右の 未読了 / ✓ 読了 / ✓ n回読了 バッジを押すと、すぐに読了状態が切り替わります。</li>
             <li><b>📋 選ぶ → ≫ 移動 · ＋ 追加</b> — ほかのリスト · 詳細 · 拡大ポップアップの 📋 ボタンで本を選んでおくと、画面下のクリップバーに数が表示されます。シリーズウィンドウで <b>≫ 移動</b> で移したり、<b>＋ 追加</b> でもう一巻入れられます。</li>
             <li><b>＋ 追加（続きから登録）</b> — シリーズウィンドウから開くとシリーズ名が自動で入り、すでにある巻数は飛ばして次の巻から続けて登録します。</li>
-            <li><b>🧩 整理</b> — 同じシリーズの重複した巻数や、&lsquo;（4,5巻）&rsquo; のように合本で入ってきたまとまりセットを見つけ、<b>一巻にまとめる</b> か <b>N・M巻に分ける</b> ができます。まとめる前に書斎を自動でもう一度保管しておきます。</li>
+            <li><b>🧩 整理</b> — 同じシリーズの重複した巻数や、&lsquo;（4,5巻）&rsquo; のように合本で入ってきたまとまりセットを見つけ、<b>一巻にまとめる</b> か <b>N・M巻に分ける</b> ができます。重複の判定は保守的で、タイトルが似ていても <b>著者が互いに違う</b> 本はまとめず、著者が空のときだけ候補に残します。まとめる前に書斎を自動でもう一度保管しておきます。</li>
+            <li><b>🖼️ セットの代表表紙・タイトル</b> — シリーズウィンドウの代表書籍カードを押して <b>✏️ セットの代表表紙・タイトル</b> ウィンドウを開きます。<b>📚 各巻の表紙</b> を1回押すとセット内の本の表紙グリッドが開き、巻を1つタップするとその表紙が代表表紙になります。既定の状態では <b>デフォルト表紙</b> バッジが見え、自分で指定した表紙・新しく選んだ表紙があるときだけ <b>↺ デフォルトに戻す</b> ボタンが表示されます。<b>🔍 検索</b> · <b>🖼️ 写真</b> · <b>🔗 URL</b> でも変えられます。</li>
+            <li><b>🔀 複数プラットフォームにまたがるセット</b> — 예스24 9巻 + 教保文庫 9巻のように複数のプラットフォームにまたがるセットは、カードバッジに <b>예스24 他1</b> のように表示され、シリーズウィンドウの上にプラットフォーム別の巻数が出ます。自分で選んだ代表表紙がなければ <b>巻数の多いプラットフォーム → 五十音・あいうえお順</b> で代表プラットフォームと代表本を決めます（代表表紙を指定していれば、いつでもその表紙が優先）。</li>
             <li><b>🎨 表紙 &amp; あらすじ一括取得</b> — 1巻から順に、その巻に合う表紙とあらすじを探して入れます。確実な候補だけを自動で入れ、終わると <b>成功した巻</b> と <b>スキップ／失敗した巻</b> を整理して見せます。いちばん上の代表巻を先に選んでおくと、その版を基準に残りをまとめて探します。</li>
             <li><b>✏️ 情報の修正</b> — タイトル · 著者 · 出版社 · ジャンル · 所持 · プラットフォーム · シリーズまとめ · 巻数 · 評価 · メモ · コメント · 引用句を直します。タイトルに &lsquo;3巻&rsquo; が入っていれば、巻数も合わせてくれます。</li>
             <li>詳細 · 修正 · シリーズウィンドウの <b>✕</b> は、もといた場所とスクロール位置をそのまま返してくれます。詳細 → 情報の修正 → ✕ で詳細へ、詳細で ✕ するとシリーズへ戻ります。</li>
@@ -530,7 +569,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 情報</h3>
-              <p>アプリ名とバージョン、利用中の版（Full · Lite）、書誌の出典、そして <b>プライバシーポリシー</b> · <b>利用規約</b> のリンクを確認できます。</p>
+              <p>アプリ名とバージョン（<b>最新 v1.0.3</b>）、利用中の版（Full · Lite）、書誌の出典、そして <b>プライバシーポリシー</b> · <b>利用規約</b> のリンクを確認できます。</p>
             </article>
           </div>
           <p class="small-note">設定ウィンドウ右上の <b>✕</b> 閉じるボタンでも閉じられます。</p>

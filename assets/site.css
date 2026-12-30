@@ -1232,3 +1232,36 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
   padding-bottom: 1px;
 }
 .manual-video-link a:hover { border-bottom-color: var(--link); }
+
+/* ==========================================================================
+   v1.0.3 (2026-12-30) — 내 취향의 서재 · 콜라주 표지 4종 · 보기 아이콘 SVG
+   ========================================================================== */
+.collage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: clamp(12px, 1.6vw, 18px);
+  margin-top: 18px;
+}
+.collage-grid figure { margin: 0; min-width: 0; }
+.collage-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line-2);
+  box-shadow: 0 18px 34px -22px rgba(0, 0, 0, .95);
+}
+.collage-grid figcaption {
+  margin-top: 9px;
+  text-align: center;
+  font-size: .93rem;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.card-ico svg { width: 28px; height: 28px; display: block; }
+.view-ico svg { width: 30px; height: 30px; display: block; }
+@media (max-width: 480px) {
+  .collage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

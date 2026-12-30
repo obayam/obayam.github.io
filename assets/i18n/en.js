@@ -43,9 +43,9 @@ about: `
               <p>Covers and titles are shown big, with crisp contrast. Choose whichever feels easier: a deep-night library 🌙 Dark theme or a paper-white ☀️ Light theme.</p>
             </article>
             <article class="card">
-              <span class="card-ico" aria-hidden="true">🎞</span>
+              <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>Five views</h3>
-              <p>🎞 Cover Flow · 🪵 Bookshelf · 📋 List · 📖 Hardcover 1 · 📕 Hardcover 2. Change how your library looks to fit your mood and your screen that day.</p>
+              <p>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2 — five ways to see your library. Change how your library looks to fit your mood and your screen that day.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -108,6 +108,32 @@ about: `
               <p>Export your entire library as a single backup ZIP file and roll back to it anytime. Before restoring, the app automatically keeps one more copy of your current library, so a mistaken restore is nothing to worry about.</p>
             </article>
           </div>
+        </div>
+
+        <div class="block" id="sec-taste">
+          <span class="kicker">MY OWN TASTE</span>
+          <h2>Your library, <em>free from bookstore limits</em></h2>
+          <p class="lead">Upload your own custom covers or favorite photos freely!</p>
+          <div class="collage-grid">
+            <figure>
+              <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="Detective classics collage cover — A Study in Scarlet · The Hound of the Baskervilles · The Adventures of Sherlock Holmes · The Sign of the Four · Arsène Lupin, Gentleman Burglar">
+              <figcaption>Detective Classics Collection</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_02_scifi_gothic.jpg" width="400" height="600" loading="lazy" alt="Sci-fi and gothic classics collage cover — Twenty Thousand Leagues Under the Sea · Around the World in Eighty Days · Frankenstein · Dracula">
+              <figcaption>Sci-Fi &amp; Gothic Classics</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_03_korean_classics.jpg" width="400" height="600" loading="lazy" alt="Korean modern classics collage cover — Sky, Wind, Stars and Poetry · Wings · Camellia Blossoms · The Lucky Day">
+              <figcaption>Korean Modern Classics</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_04_global.jpg" width="400" height="600" loading="lazy" alt="World Classics collage cover — The Adventures of Sherlock Holmes · Alice’s Adventures in Wonderland · The Time Machine · Pride and Prejudice · I Am a Cat">
+              <figcaption>World Classics · 4 languages</figcaption>
+            </figure>
+          </div>
+          <div class="callout cyan" style="margin-top:18px"><b>One tap on <code>📚 Set covers</code> inside a set</b> — tap a single volume cover and the set cover changes. Sets spread across platforms show a <b><code>XX +N</code></b> badge, and the five views are <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b>.</div>
+          <p class="small-note" style="margin-top:10px">All four collage covers above are original example art for public-domain works (copyright expired). In your own library, you can upload a cover or swap it for a favorite photo or an image URL.</p>
         </div>
 
         <div class="block">
@@ -177,7 +203,7 @@ about: `
               <p>Stack up how many times you've reread it, and put a crown on your most-read book to show it off.</p>
             </article>
           </div>
-          <p class="small-note">Planning · development: OBAYA · Doing the final polish before the official release. News of the official v1.0 release will be announced here on this site first.</p>
+          <p class="small-note">Planning · development: OBAYA · Latest preview v1.0.3 · Doing the final polish before the official release. News of the official v1.0 release will be announced here on this site first.</p>
         </div>`,
 
 tutorial: `
@@ -353,11 +379,11 @@ manual: `
           </div>
           <div class="shot-gallery">
             <figure class="sg-phone">
-              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="Cover Flow view on a phone in portrait — 3D books lined up, with the book details in the info panel below."></div>
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="3D Gallery view on a phone in portrait — 3D books lined up, with the book details in the info panel below."></div>
               <figcaption><b>One-hand phone mode</b> (portrait)</figcaption>
             </figure>
             <figure class="sg-wide">
-              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="Cover Flow view on a tablet in landscape — a wide stage with a two-column info panel on the right showing details and buttons."></div>
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="3D Gallery view on a tablet in landscape — a wide stage with a two-column info panel on the right showing details and buttons."></div>
               <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
             </figure>
             <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
@@ -391,7 +417,7 @@ manual: `
               <figcaption>Add a whole set at once</figcaption>
             </figure>
             <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="Book detail screen — a long description laid out with an Edit info button."></div>
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="Book detail screen — cover, description, read count and the Edit info button."></div>
               <figcaption>Book detail · expand the description</figcaption>
             </figure>
           </div>
@@ -433,23 +459,23 @@ manual: `
           <h2>🖼 Five views</h2>
           <div class="grid g2">
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>Cover Flow</h3><small>3D books standing in a row</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span><div><h3>3D Gallery</h3><small>3D books standing in a row</small></div></div>
               <p>A view where 3D books (front cover · spine · page thickness) stand in a row. Flip left and right around the center book: a light push turns one, a hard flick glides up to 12 with inertia. Pushing outward past the end book springs back like a rubber band. The number in the circle on the cover's left is the set's volume count, and the ★ at top right is the rating.</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>Bookshelf</h3><small>Spines slotted on a shelf</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="3.4" y="3.2" width="4" height="12.4" rx="1.1" fill="currentColor"/><rect x="8.9" y="5" width="4" height="10.6" rx="1.1" fill="currentColor"/><rect x="14.4" y="4.1" width="4" height="11.5" rx="1.1" fill="currentColor"/><rect x="2.2" y="16.3" width="19.6" height="3.4" rx="1.7" fill="currentColor"/></svg></span><div><h3>Shelf</h3><small>Spines slotted on a shelf</small></div></div>
               <p>Spines slotted into a bookshelf, so you can see many books at a glance. Tap a book to select it, then read, edit, or delete from the bar below.</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📋</span><div><h3>List</h3><small>A list to scan at a glance</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="5.5" width="5.8" height="13" rx="1.5" fill="currentColor"/><rect x="10.9" y="5.5" width="10.3" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="10.65" width="7.9" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="15.8" width="10.3" height="2.7" rx="1.35" fill="currentColor"/></svg></span><div><h3>List</h3><small>A list to scan at a glance</small></div></div>
               <p>Cover thumbnails with title · author · badges arranged as a list for fast scanning. Tap a cover thumbnail directly to open the zoom popup.</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📖</span><div><h3>Hardcover 1</h3><small>An open leather hardcover</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M11.25 6.5C9.4 4.7 6.8 4 3.8 4.3v13.9c3-.3 5.6.4 7.45 2.1z" fill="currentColor"/><path d="M12.75 6.5c1.85-1.8 4.45-2.5 7.45-2.2v13.9c-3-.3-5.6.4-7.45 2.1z" fill="currentColor"/></svg></span><div><h3>Hardcover 1</h3><small>An open leather hardcover</small></div></div>
               <p>The left page holds the cover; the right page spreads out title · author · publisher · rating · description (for a series, a guide to the volumes). Tap or swipe the page and the paper curves over from the center.</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📕</span><div><h3>Hardcover 2</h3><small>A thick hardcover lying at a slant</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="3.6" width="3.6" height="16.8" rx="1.3" fill="currentColor"/><rect x="7.9" y="3.6" width="13.3" height="16.8" rx="1.9" fill="currentColor"/></svg></span><div><h3>Hardcover 2</h3><small>A thick hardcover lying at a slant</small></div></div>
               <p>A thick 3D hardcover lying at a slant. The left page holds the book you're viewing and the right page the next book. Tap a cover: a single book opens the zoom popup, a series opens the volume list.</p>
             </article>
             <article class="card view-card">
@@ -470,6 +496,17 @@ manual: `
               <figcaption>📕 Hardcover 2 view</figcaption>
             </figure>
           </div>
+          <div class="shot-gallery" style="margin-top:18px">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="The view menu on a phone — 3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2 with the five new icons and names."></div>
+              <figcaption><b>Phone view</b> — five new view icons</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="View tabs on a landscape tablet — 3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2, the five new icons and the 3D Gallery screen."></div>
+              <figcaption><b>Tablet · PC view</b> — five view tabs</figcaption>
+            </figure>
+            <p class="sg-note">New view icons for <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b> — drawn bold and simple.</p>
+          </div>
         </div>
 
         <div class="manual-sec" id="sec-series">
@@ -481,7 +518,9 @@ manual: `
             <li><b>✓ Read badge</b> — tap the Unread / ✓ Read / ✓ n reads badge on the right of the volume list to toggle reading status right away.</li>
             <li><b>📋 Pick → ≫ Move · ＋ Add</b> — pick books with the 📋 button in other lists · detail · zoom popup and the count shows on a clip bar at the bottom of the screen. In the series window, transfer them with <b>≫ Move</b> or put one more in with <b>＋ Add</b>.</li>
             <li><b>＋ Add (continue)</b> — opened from the series window, the series name is filled in automatically, existing volumes are skipped, and registration continues from the next volume.</li>
-            <li><b>🧩 Tidy up</b> — finds duplicate volumes in a series or a lump set that came in combined, like &lsquo;(vols. 4,5)&rsquo;, and lets you <b>merge into one volume</b> or <b>split into vols. N &amp; M</b>. Before merging, the library is automatically backed up once.</li>
+            <li><b>🧩 Tidy up</b> — finds duplicate volumes in a series or a lump set that came in combined, like &lsquo;(vols. 4,5)&rsquo;, and lets you <b>merge into one volume</b> or <b>split into vols. N &amp; M</b>. Duplicate detection is conservative — even when titles look alike, books with <b>different authors</b> are not grouped, and only an empty author stays a candidate. Before merging, the library is automatically backed up once.</li>
+            <li><b>🖼️ Set cover &amp; title</b> — tap the lead-book card in the series window to open <b>✏️ Set cover &amp; title</b>. One tap on <b>📚 Set covers</b> opens a grid of the covers inside the set; tap a volume and its cover becomes the set cover. While it is the default you see the <b>Default cover</b> badge, and the <b>↺ Reset to default</b> button appears only when you have picked or set a cover. You can also use <b>🔍 Search</b> · <b>🖼️ Photo</b> · <b>🔗 URL</b>.</li>
+            <li><b>🔀 Sets across platforms</b> — a set that spans several platforms (say 9 from Yes24 and 9 from Kyobo) shows a card badge like <b>Yes24 +1</b>, and the top of the series window lists the volume count for each platform. With no cover you picked yourself, the representative platform and book follow <b>most volumes first → alphabetical order</b> (a cover you set always wins).</li>
             <li><b>🎨 Bulk-fetch covers &amp; descriptions</b> — from volume 1 on, finds the cover and description that match each volume and fills them in. Only confident candidates are added automatically; when done, it lists the <b>succeeded volumes</b> and the <b>skipped/failed volumes</b>. Pick the lead volume at the top first and the rest are searched together based on that edition.</li>
             <li><b>✏️ Edit info</b> — change title · author · publisher · genre · ownership · platform · series grouping · volume count · rating · notes · comments · quotes. If the title contains &lsquo;vol. 3&rsquo;, the volume count is adjusted to match too.</li>
             <li>The <b>✕</b> in detail · edit · series windows returns you to exactly where you were, scroll position included. Detail → Edit info → ✕ returns to detail; ✕ from detail returns to the series.</li>
@@ -530,7 +569,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 Info</h3>
-              <p>Check the app name and version, the edition you're using (Full · Lite), bibliographic sources, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
+              <p>Check the app name and version (<b>latest v1.0.3</b>), the edition you're using (Full · Lite), bibliographic sources, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
             </article>
           </div>
           <p class="small-note">You can also close the window with the <b>✕</b> button at its top right.</p>

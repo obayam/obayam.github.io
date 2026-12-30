@@ -16,12 +16,12 @@ about: `
             </div>
           </div>
           <div class="hero-art">
-            <span class="ribbon">📖 精装 1 视图</span>
+            <span class="ribbon">📖 精装本 1 视图</span>
             <figure style="margin:0">
               <div class="photo-frame">
-                <img src="assets/shots/book1.jpg" width="1100" height="764" alt="我的个人书斋 精装 1 画面 — 打开的皮革精装书左页是封面，右页是书名和作者，右侧信息面板显示书籍信息和卷列表。">
+                <img src="assets/shots/book1.jpg" width="1100" height="764" alt="我的个人书斋 精装本 1 画面 — 打开的皮革精装书左页是封面，右页是书名和作者，右侧信息面板显示书籍信息和卷列表。">
               </div>
-              <figcaption>像翻阅打开的皮革精装书一样 — 📖 精装 1 视图</figcaption>
+              <figcaption>像翻阅打开的皮革精装书一样 — 📖 精装本 1 视图</figcaption>
             </figure>
           </div>
         </div>
@@ -43,9 +43,9 @@ about: `
               <p>封面和书名显示得大，对比更鲜明。像深夜书斋一样的 🌙 深色主题和纸张色的 ☀️ 浅色主题，挑顺眼的用就好。</p>
             </article>
             <article class="card">
-              <span class="card-ico" aria-hidden="true">🎞</span>
+              <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>五种视图</h3>
-              <p>🎞 封面流 · 🪵 书架 · 📋 列表 · 📖 精装 1 · 📕 精装 2。可以按当天的心情和屏幕随时换一种书斋的样子。</p>
+              <p>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2 — 五种视图。可以按当天的心情和屏幕随时换一种书斋的样子。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -108,6 +108,32 @@ about: `
               <p>把整个书斋导出为一个备份 ZIP 文件，随时可以用它还原。恢复前会自动再保存一次当前书斋，误操作也不用担心。</p>
             </article>
           </div>
+        </div>
+
+        <div class="block" id="sec-taste">
+          <span class="kicker">MY OWN TASTE</span>
+          <h2>跳出书店框架，<em>真正属于你的书架</em></h2>
+          <p class="lead">支持自由上传自制封面或喜欢的照片！</p>
+          <div class="collage-grid">
+            <figure>
+              <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="推理杰作选拼贴封面 — 血字的研究 · 巴斯克维尔的猎犬 · 福尔摩斯冒险史 · 四签名 · 怪盗绅士鲁邦">
+              <figcaption>推理杰作选合集</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_02_scifi_gothic.jpg" width="400" height="600" loading="lazy" alt="科幻·哥特名作选拼贴封面 — 海底两万里 · 八十天环游地球 · 弗兰肯斯坦 · 德古拉">
+              <figcaption>科幻·哥特名作选</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_03_korean_classics.jpg" width="400" height="600" loading="lazy" alt="韩国近代文学选拼贴封面 — 天空与风与星与诗 · 翅膀 · 山茶花 · 好运的一天">
+              <figcaption>韩国近代文学选</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/shots/promo_collage_04_global.jpg" width="400" height="600" loading="lazy" alt="World Classics 拼贴封面 — The Adventures of Sherlock Holmes · Alice’s Adventures in Wonderland · The Time Machine · Pride and Prejudice · 吾輩は猫である">
+              <figcaption>World Classics · 4 种语言</figcaption>
+            </figure>
+          </div>
+          <div class="callout cyan" style="margin-top:18px"><b>套装里的 <code>📚 卷别封面</code> 一键选择</b> — 在系列代表封面窗口点一下卷别封面，代表封面就会换掉。跨多个平台的套装用 <b><code>XX 等N处</code></b> 徽章一眼看清，视图有 <b>3D画廊 · 书架 · 列表 · 精装本 1·2</b> 五种。</div>
+          <p class="small-note" style="margin-top:10px">上面的四张拼贴封面都是自行绘制的公有领域（版权已过期）作品示例封面。在自己的书斋里，也可以直接上传封面，或换成喜欢的照片、图片 URL。</p>
         </div>
 
         <div class="block">
@@ -177,7 +203,7 @@ about: `
               <p>把重读了几次一次次累积起来，给读得最多的书戴上王冠，好好炫耀一下。</p>
             </article>
           </div>
-          <p class="small-note">策划 · 开发：OBAYA · 正在做正式发布前最后的打磨。正式 v1.0 发布消息会最先在本网站告诉大家。</p>
+          <p class="small-note">策划 · 开发：OBAYA · 最新预览 v1.0.3 · 正在做正式发布前最后的打磨。正式 v1.0 发布消息会最先在本网站告诉大家。</p>
         </div>`,
 
 tutorial: `
@@ -258,7 +284,7 @@ tutorial: `
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
                 <h3>四种语言 · 五种视图</h3>
-                <p>在书架 · 精装 1 · 精装 2 · 列表之间切换视图，再用顶部国旗在 한국어 → English → 日本語 → 中文 之间切换的 <b>34 秒</b>。</p>
+                <p>在书架 · 精装本 1 · 精装本 2 · 列表之间切换视图，再用顶部国旗在 한국어 → English → 日本語 → 中文 之间切换的 <b>34 秒</b>。</p>
               </div>
             </article>
           </div>
@@ -353,11 +379,11 @@ manual: `
           </div>
           <div class="shot-gallery">
             <figure class="sg-phone">
-              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="手机竖屏下的封面流视图 — 3D 立体书排成一列，下方信息栏显示书籍信息。"></div>
+              <div class="phone"><img src="assets/shots/mode-phone.jpg" width="480" height="1039" loading="lazy" alt="手机竖屏下的 3D画廊 视图 — 3D 立体书排成一列，下方信息栏显示书籍信息。"></div>
               <figcaption><b>单手手机模式</b> （竖屏）</figcaption>
             </figure>
             <figure class="sg-wide">
-              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板横屏下的封面流视图 — 宽阔的展示区右侧是双栏信息面板，显示书籍信息和按钮。"></div>
+              <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板横屏下的 3D画廊 视图 — 宽阔的展示区右侧是双栏信息面板，显示书籍信息和按钮。"></div>
               <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
             </figure>
             <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
@@ -391,7 +417,7 @@ manual: `
               <figcaption>整套批量登记</figcaption>
             </figure>
             <figure style="margin:0">
-              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="书籍详情画面 — 展开的长简介和修改信息按钮。"></div>
+              <div class="phone"><img src="assets/shots/desc.jpg" width="480" height="1039" loading="lazy" alt="书籍详情画面 — 封面 · 简介 · 已读次数和修改信息按钮。"></div>
               <figcaption>书籍详情 · 展开简介</figcaption>
             </figure>
           </div>
@@ -433,23 +459,23 @@ manual: `
           <h2>🖼 五种视图</h2>
           <div class="grid g2">
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🎞</span><div><h3>封面流</h3><small>3D 立体书排成排的视图</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span><div><h3>3D画廊</h3><small>3D 立体书排成排的视图</small></div></div>
               <p>3D 立体书（封面 · 书脊 · 书页厚度）排成一排的视图。以中间的书为基准左右翻动，轻轻推一格翻一本，用力一甩最多能靠惯性翻 12 本。在首尾卷往外推，会像橡皮筋一样弹回来。封面左侧圆圈里的数字是套装卷数，右上角的 ★ 是星级。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">🪵</span><div><h3>书架</h3><small>书脊插在书架里</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="3.4" y="3.2" width="4" height="12.4" rx="1.1" fill="currentColor"/><rect x="8.9" y="5" width="4" height="10.6" rx="1.1" fill="currentColor"/><rect x="14.4" y="4.1" width="4" height="11.5" rx="1.1" fill="currentColor"/><rect x="2.2" y="16.3" width="19.6" height="3.4" rx="1.7" fill="currentColor"/></svg></span><div><h3>书架</h3><small>书脊插在书架里</small></div></div>
               <p>书脊插在书架里的样子，一眼能看到很多书。点书即选中，在下方的操作栏里可以读毕 · 修改 · 删除。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📋</span><div><h3>列表</h3><small>一眼扫过的清单</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="5.5" width="5.8" height="13" rx="1.5" fill="currentColor"/><rect x="10.9" y="5.5" width="10.3" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="10.65" width="7.9" height="2.7" rx="1.35" fill="currentColor"/><rect x="10.9" y="15.8" width="10.3" height="2.7" rx="1.35" fill="currentColor"/></svg></span><div><h3>列表</h3><small>一眼扫过的清单</small></div></div>
               <p>封面缩略图和书名 · 作者 · 徽章排成列表，快速扫过。直接点封面缩略图会打开放大弹窗。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📖</span><div><h3>精装 1</h3><small>打开的皮革精装书</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M11.25 6.5C9.4 4.7 6.8 4 3.8 4.3v13.9c3-.3 5.6.4 7.45 2.1z" fill="currentColor"/><path d="M12.75 6.5c1.85-1.8 4.45-2.5 7.45-2.2v13.9c-3-.3-5.6.4-7.45 2.1z" fill="currentColor"/></svg></span><div><h3>精装本 1</h3><small>打开的皮革精装书</small></div></div>
               <p>左页是封面，右页展开书名 · 作者 · 出版社 · 星级 · 简介（系列则显示卷目说明）。点页面或在上面滑动，纸张会从中间弧形翻过去。</p>
             </article>
             <article class="card view-card">
-              <div class="view-top"><span class="view-ico" aria-hidden="true">📕</span><div><h3>精装 2</h3><small>微微斜躺的厚精装书</small></div></div>
+              <div class="view-top"><span class="view-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="2.8" y="3.6" width="3.6" height="16.8" rx="1.3" fill="currentColor"/><rect x="7.9" y="3.6" width="13.3" height="16.8" rx="1.9" fill="currentColor"/></svg></span><div><h3>精装本 2</h3><small>微微斜躺的厚精装书</small></div></div>
               <p>斜躺着的厚实立体精装书。左页是当前看的书，右页是下一本。点封面：单卷打开放大弹窗，系列打开卷列表。</p>
             </article>
             <article class="card view-card">
@@ -466,9 +492,20 @@ manual: `
               <figcaption>🪵 书架视图</figcaption>
             </figure>
             <figure style="margin:0">
-              <div class="photo-frame"><img src="assets/shots/book2.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的精装 2 视图 — 斜躺的立体精装书左页是封面，右页是下一本的封面。"></div>
-              <figcaption>📕 精装 2 视图</figcaption>
+              <div class="photo-frame"><img src="assets/shots/book2.jpg" width="1100" height="764" loading="lazy" alt="平板横屏的精装本 2 视图 — 斜躺的立体精装书左页是封面，右页是下一本的封面。"></div>
+              <figcaption>📕 精装本 2 视图</figcaption>
             </figure>
+          </div>
+          <div class="shot-gallery" style="margin-top:18px">
+            <figure class="sg-phone">
+              <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="手机的显示方式弹出菜单 — 3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2，五种视图的新图标和名称。"></div>
+              <figcaption><b>单手手机模式</b> — 五种视图新图标</figcaption>
+            </figure>
+            <figure class="sg-wide">
+              <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="平板横屏的视图标签 — 3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2，五种新图标和3D画廊画面。"></div>
+              <figcaption><b>平板·电脑模式</b> — 五种视图标签</figcaption>
+            </figure>
+            <p class="sg-note">视图图标 <b>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2</b> — 用粗而简单的图形重新绘制。</p>
           </div>
         </div>
 
@@ -481,7 +518,9 @@ manual: `
             <li><b>✓ 读毕徽章</b> — 点卷列表右侧的 未读毕 / ✓ 读毕 / ✓ n 次读毕 徽章，马上切换读毕状态。</li>
             <li><b>📋 暂存 → ≫ 移动 · ＋ 添加</b> — 在其他列表 · 详情 · 放大弹窗里用 📋 按钮暂存书籍，屏幕下方的暂存栏会显示数量。在系列窗口里用 <b>≫ 移动</b> 移过去，或用 <b>＋ 添加</b> 再加入一卷。</li>
             <li><b>＋ 添加（接着登记）</b> — 从系列窗口打开时，系列名会自动填好，跳过已有的卷数，从下一卷接着登记。</li>
-            <li><b>🧩 整理</b> — 找出同一系列的重复卷数，或像 &lsquo;（4,5卷）&rsquo; 那样作为合订本录入的整块套装，可以<b>合并为一卷</b>或<b>拆成 N·M 卷</b>。合并前会自动再保存一次书斋。</li>
+            <li><b>🧩 整理</b> — 找出同一系列的重复卷数，或像 &lsquo;（4,5卷）&rsquo; 那样作为合订本录入的整块套装，可以<b>合并为一卷</b>或<b>拆成 N·M 卷</b>。重复判定偏保守 —— 即使书名相近，<b>作者不同</b>也不并成一组，只有作者为空时才留在候选里。合并前会自动再保存一次书斋。</li>
+            <li><b>🖼️ 系列代表封面·标题</b> — 点系列窗口的代表书卡片，打开 <b>✏️ 系列代表封面·标题</b> 窗口。点一下 <b>📚 卷别封面</b>，就会展开套装内各书的封面网格，点一卷就把那张封面设为代表封面。默认状态显示 <b>默认封面</b> 徽章，只有自己指定过封面或新选了封面时，才出现 <b>↺ 恢复默认封面</b> 按钮。也可以用 <b>🔍 搜索</b> · <b>🖼️ 照片</b> · <b>🔗 URL</b>。</li>
+            <li><b>🔀 跨多个平台的套装</b> — 像 예스24 9 卷 + 教保文库 9 卷这样跨多个平台的套装，卡片徽章会显示成 <b>예스24 等1处</b>，系列窗口上方还会列出各平台的卷数。没有自己选的代表封面时，按 <b>卷数多的平台 → 字母·拼音顺序</b> 决定代表平台和代表书（自己指定了代表封面时，永远以那张封面优先）。</li>
             <li><b>🎨 批量获取封面 &amp; 简介</b> — 从第 1 卷起依次查找与各卷相符的封面和简介并填入。只自动填入有把握的候选；完成后整理显示<b>成功的卷</b>和<b>跳过/失败的卷</b>。先把最上面的主卷选好，就会以那个版本为基准一起查找其余各卷。</li>
             <li><b>✏️ 修改信息</b> — 修改书名 · 作者 · 出版社 · 分类 · 收藏 · 平台 · 系列归组 · 卷数 · 星级 · 笔记 · 评语 · 摘录。书名里有 &lsquo;3卷&rsquo; 时，也会顺便对上卷数。</li>
             <li>详情 · 修改 · 系列窗口的 <b>✕</b> 会回到原来的位置和滚动位置。详情 → 修改信息 → ✕ 回到详情，在详情点 ✕ 回到系列。</li>
@@ -530,7 +569,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 信息</h3>
-              <p>可以查看应用名称和版本、正在使用的版本（Full · Lite）、书目来源，以及<b>隐私政策</b> · <b>使用条款</b>链接。</p>
+              <p>可以查看应用名称和版本（<b>最新 v1.0.3</b>）、正在使用的版本（Full · Lite）、书目来源，以及<b>隐私政策</b> · <b>使用条款</b>链接。</p>
             </article>
           </div>
           <p class="small-note">点设置窗口右上角的 <b>✕</b> 关闭按钮也能关闭。</p>
