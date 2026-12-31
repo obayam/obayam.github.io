@@ -55,7 +55,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
               <h3>Series &amp; set management</h3>
-              <p>Books in the same series are grouped together automatically. Drag the ≡ handle to reorder and volume numbers 1, 2, 3… are reassigned right away; volumes you already own are skipped and adding continues from where you left off. Edit straight from the lead-book card, delete only the volumes you check, or merge a whole set into another set.</p>
+              <p>Books in the same series are grouped together automatically. Drag the ≡ handle to reorder and volume numbers 1, 2, 3… are reassigned right away; volumes you already own are skipped and adding continues from where you left off. Edit straight from the lead-book card, delete only the volumes you check, or merge a whole set into another set. Editions with the same title but different authors or publishers are split apart, and <b>🔢 Sort by title number</b> · <b>✏️ Edit selected</b> · <b>≡ group drag</b> tidy a set in one go.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🛒</span>
@@ -132,6 +132,17 @@ about: `
               <figcaption>World Classics · 4 languages</figcaption>
             </figure>
           </div>
+          <h3 class="edition-title">🌏 One classic in four languages — 4-language editions</h3>
+          <div class="edition-grid">
+            <figure>
+              <div class="photo-frame"><img src="assets/shots/promo_4lang_sanguo.jpg" width="1730" height="700" loading="lazy" alt="Romance of the Three Kingdoms — public-domain covers in Korean · English · Japanese · Chinese"></div>
+              <figcaption>Romance of the Three Kingdoms — 한국어 · English · 日本語 · 中文</figcaption>
+            </figure>
+            <figure>
+              <div class="photo-frame"><img src="assets/shots/promo_4lang_journeywest.jpg" width="1730" height="700" loading="lazy" alt="Journey to the West — public-domain covers in Korean · English · Japanese · Chinese"></div>
+              <figcaption>Journey to the West — 한국어 · English · 日本語 · 中文</figcaption>
+            </figure>
+          </div>
           <div class="callout cyan" style="margin-top:18px"><b>One tap on <code>📚 Set covers</code> inside a set</b> — tap a single volume cover and the set cover changes. Sets spread across platforms show a <b><code>XX +N</code></b> badge, and the five views are <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b>.</div>
           <p class="small-note" style="margin-top:10px">All four collage covers above are original example art for public-domain works (copyright expired). In your own library, you can upload a cover or swap it for a favorite photo or an image URL.</p>
         </div>
@@ -203,7 +214,7 @@ about: `
               <p>Stack up how many times you've reread it, and put a crown on your most-read book to show it off.</p>
             </article>
           </div>
-          <p class="small-note">Planning · development: OBAYA · Latest preview v1.0.3 · Doing the final polish before the official release. News of the official v1.0 release will be announced here on this site first.</p>
+          <p class="small-note">Planning · development: OBAYA · Latest preview v1.0.9 · Doing the final polish before the official release. News of the official v1.0 release will be announced here on this site first.</p>
         </div>`,
 
 tutorial: `
@@ -406,6 +417,7 @@ manual: `
               <h3>Change the cover · description</h3>
               <ul>
                 <li>Open a book, then in <b>✏️ Edit info</b> → <b>Change cover</b>, swap the cover the easiest way for you: <b>🔍 Search again</b>, <b>🖼️ Photo</b>, or <b>🔗 URL</b>.</li>
+                <li><b>🔎 Find on Google Images</b> — in Change cover and in the <b>✏️ Set cover &amp; title</b> window, one tap opens a Google Images search so you can pick the cover you want. The app never scrapes pages — it only opens a search address — and you bring back the picture you find with <b>🖼️ Photo</b> upload or <b>🔗 URL</b>. (On PC and the standalone app it opens right in the browser; in the mini-app the search address is copied for you to paste into your browser.)</li>
                 <li>In the detail panel, expand a description all the way with <b>More</b>; if it's empty, fetch it again with <b>Reload description</b>.</li>
                 <li>For a set's covers and descriptions, see <b>🎨 Bulk-fetch covers &amp; descriptions</b> under <b>📚 Series · sets</b> below — it fills them in order from volume 1.</li>
               </ul>
@@ -511,20 +523,24 @@ manual: `
 
         <div class="manual-sec" id="sec-series">
           <h2>📚 Series · set management</h2>
-          <p>Books in the same series appear as one card bundle; tap the card to open the series window. The lead-book card at the top shows the lead volume's cover · title · total volumes · number read.</p>
+          <p>Books in the same series appear as one card bundle; tap the card to open the series window. The lead-book card at the top shows the lead volume's cover · title · total volumes · number read. When <b>series name + lead author + publisher</b> differ, books with the same title are split into separate cards instead of being mixed together.</p>
           <ul>
             <li><b>≡ Drag to reorder</b> — press and hold the <b>≡</b> handle on the left of the volume list and drag to reorder; numbers <b>1, 2, 3…</b> are reassigned from the top and saved all at once. Reaching the screen edge scrolls by itself.</li>
+            <li><b>≡ Group drag with multiple selected</b> — check two or more volumes, then drag the <b>≡</b> handle of any checked one and all checked volumes move together as one block. Their relative order stays the same, numbers <b>1, 2, 3…</b> are reassigned, and <b>Undo</b> puts everything back in one tap.</li>
+            <li><b>🔢 Sort by title number</b> — one tap on <b>🔢 Sort by title number</b> in the series window reads the volume number in each title and puts them in order from volume 1. It understands numbers like <b>대망 13</b>, <b>Vol. 3</b>, <b>#12</b> or <b>신의 물방울 1.5권</b>, and is not fooled by digits inside the series name (1984, 20th Century Boys). Books without a number stay at the end in their previous order, and if it's already in number order nothing changes.</li>
+            <li><b>✏️ Edit selected (N)</b> — change the <b>genre · author · publisher · ownership · platform</b> of the volumes you checked in a set all at once. Only the fields you pick change; fields you leave blank stay as they are. Check several volumes and the button shows the count as <b>(N)</b>.</li>
+            <li><b>🧩 Same title, different editions split automatically</b> — when <b>series name + lead author + publisher</b> differ, even sets with the same title are not mixed but shown as separate cards. If 《대망》 is two editions by author, or 《사조영웅전》 by publisher, there are two cards. In <b>🔀 Move or merge the whole set</b> and <b>Move selected</b> you can also pick an edition; editions with the same name show the author (or publisher) after them like <b>대망 · 야마오카 소하치</b>. The chip for the current edition is left out, and only the books of the edition you pick are moved.</li>
             <li><b>▲ ▼ Number stepper</b> — raise or lower a volume's number one step at a time. Numbers already in use are skipped, and lowering below 0 sets it to unnumbered (&lsquo;—&rsquo;).</li>
             <li><b>✓ Read badge</b> — tap the Unread / ✓ Read / ✓ n reads badge on the right of the volume list to toggle reading status right away.</li>
             <li><b>📋 Pick → ≫ Move · ＋ Add</b> — pick books with the 📋 button in other lists · detail · zoom popup and the count shows on a clip bar at the bottom of the screen. In the series window, transfer them with <b>≫ Move</b> or put one more in with <b>＋ Add</b>.</li>
             <li><b>＋ Add (continue)</b> — opened from the series window, the series name is filled in automatically, existing volumes are skipped, and registration continues from the next volume.</li>
             <li><b>🧩 Tidy up</b> — finds duplicate volumes in a series or a lump set that came in combined, like &lsquo;(vols. 4,5)&rsquo;, and lets you <b>merge into one volume</b> or <b>split into vols. N &amp; M</b>. Duplicate detection is conservative — even when titles look alike, books with <b>different authors</b> are not grouped, and only an empty author stays a candidate. Before merging, the library is automatically backed up once.</li>
-            <li><b>🖼️ Set cover &amp; title</b> — tap the lead-book card in the series window to open <b>✏️ Set cover &amp; title</b>. One tap on <b>📚 Set covers</b> opens a grid of the covers inside the set; tap a volume and its cover becomes the set cover. While it is the default you see the <b>Default cover</b> badge, and the <b>↺ Reset to default</b> button appears only when you have picked or set a cover. You can also use <b>🔍 Search</b> · <b>🖼️ Photo</b> · <b>🔗 URL</b>.</li>
+            <li><b>🖼️ Set cover &amp; title</b> — tap the lead-book card in the series window to open <b>✏️ Set cover &amp; title</b>. One tap on <b>📚 Set covers</b> opens a grid of the covers inside the set; tap a volume and its cover becomes the set cover. While it is the default you see the <b>Default cover</b> badge, and the <b>↺ Reset to default</b> button appears only when you have picked or set a cover. You can also use <b>🔍 Search</b> · <b>🖼️ Photo</b> · <b>🔗 URL</b> · <b>🔎 Find on Google Images</b>.</li>
             <li><b>🔀 Sets across platforms</b> — a set that spans several platforms (say 9 from Yes24 and 9 from Kyobo) shows a card badge like <b>Yes24 +1</b>, and the top of the series window lists the volume count for each platform. With no cover you picked yourself, the representative platform and book follow <b>most volumes first → alphabetical order</b> (a cover you set always wins).</li>
             <li><b>🎨 Bulk-fetch covers &amp; descriptions</b> — from volume 1 on, finds the cover and description that match each volume and fills them in. Only confident candidates are added automatically; when done, it lists the <b>succeeded volumes</b> and the <b>skipped/failed volumes</b>. Pick the lead volume at the top first and the rest are searched together based on that edition.</li>
             <li><b>✏️ Edit info</b> — change title · author · publisher · genre · ownership · platform · series grouping · volume count · rating · notes · comments · quotes. If the title contains &lsquo;vol. 3&rsquo;, the volume count is adjusted to match too.</li>
             <li>The <b>✕</b> in detail · edit · series windows returns you to exactly where you were, scroll position included. Detail → Edit info → ✕ returns to detail; ✕ from detail returns to the series.</li>
-            <li><b>✏️ Edit lead book · ☑ Delete selected · 🔀 Move/merge whole set</b> — edit straight from the lead-book card in the series window, delete the volumes you checked all at once, and move or merge the whole set into another set. For books you haven't bought yet, just set ownership to <b>🛒 Wishlist</b>.</li>
+            <li><b>✏️ Edit lead book · ☑ Delete selected · 🔀 Move/merge whole set</b> — edit straight from the lead-book card in the series window, delete the volumes you checked all at once, and move or merge the whole set into another set. If there is another edition with the same name, the target chips show the author (or publisher) after the name like <b>대망 · 야마오카 소하치</b>, and only the books of the edition you pick move. For books you haven't bought yet, just set ownership to <b>🛒 Wishlist</b>.</li>
           </ul>
           <div class="shot-gallery">
             <figure class="sg-phone">
@@ -548,6 +564,10 @@ manual: `
               <p>Restart the 5-step guided tutorial from the beginning.</p>
             </article>
             <article class="card">
+              <h3>📘 Full Manual (obaya.co.kr)</h3>
+              <p>Open the latest manual on <b>obaya.co.kr</b> right from Settings. Tap &lsquo;Opens on obaya.co.kr ↗&rsquo; and it opens in a new window.</p>
+            </article>
+            <article class="card">
               <h3>☀️ Theme · 🌙 Dark · Auto</h3>
               <p>Choose <b>Auto</b> to follow your device settings, paper-white <b>Light</b>, or night-library <b>Dark</b>. Your choice is remembered.</p>
             </article>
@@ -569,7 +589,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 Info</h3>
-              <p>Check the app name and version (<b>latest v1.0.3</b>), the edition you're using (Full · Lite), bibliographic sources, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
+              <p>Check the app name and version (<b>latest v1.0.9</b>), the edition you're using (Full · Lite), bibliographic sources, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
             </article>
           </div>
           <p class="small-note">You can also close the window with the <b>✕</b> button at its top right.</p>

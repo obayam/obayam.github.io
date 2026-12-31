@@ -1281,3 +1281,32 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shado
 @media (max-width: 560px) {
   .manual-teaser { margin-top: 22px; font-size: .88rem; }
 }
+
+/* ==========================================================================
+   v1.0.9 (2026-12-31) — 4개국어 에디션 갤러리 (퍼블릭 도메인 홍보 표지)
+   ========================================================================== */
+.edition-title {
+  margin: 26px 0 0;
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: .01em;
+  word-break: keep-all;
+}
+.edition-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+.edition-grid figure { margin: 0; min-width: 0; }
+.edition-grid .photo-frame { border-radius: 16px; box-shadow: 0 18px 34px -22px rgba(0, 0, 0, .95); }
+.edition-grid figcaption {
+  margin-top: 9px;
+  text-align: center;
+  font-size: .93rem;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--muted);
+  word-break: keep-all;
+}
