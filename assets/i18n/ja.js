@@ -45,7 +45,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>5つの表示</h3>
-              <p>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2 — 5つの表示。その日の気分や画面に合わせて、書斎の見た目を変えられます。</p>
+              <p>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2、5つの表示。その日の気分や画面に合わせて、書斎の見た目を選べます。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -55,7 +55,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
               <h3>セット・シリーズ管理</h3>
-              <p>同じシリーズはひとまとめに整理されます。≡ のつまみをドラッグして順番を変えると、1, 2, 3… の巻番号がすぐに振り直され、すでに持っている巻は飛ばして続きから追加できます。代表書籍カードからそのまま修正し、チェックした巻だけを選んで消したり、セットごと別のセットにまとめたりもできます。同じタイトルでも著者・出版社が違う版は別々に分かれ、<b>🔢 タイトル番号順に並べる</b> · <b>✏️ 選択を一括編集</b> · <b>≡ まとめてドラッグ</b> でセットを一度に整理できます。</p>
+              <p>同じシリーズはひとまとめに整理されます。≡ のつまみをドラッグして順番を変えると、1, 2, 3… の巻番号がすぐに振り直され、すでに持っている巻は飛ばして続きから追加できます。<b>🔢 タイトル番号順に並べる</b> は1回で巻数を順にそろえ、<b>✏️ 選択を一括編集</b> はチェックした巻の情報をまとめて変え、<b>≡ まとめてドラッグ</b> は複数の巻を一度に動かせます。同じタイトルでも著者・出版社が違う版は別々に分かれます。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🛒</span>
@@ -69,8 +69,13 @@ about: `
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🏆</span>
-              <h3>トロフィー · 殿堂</h3>
-              <p>本を登録して読了するほど、段階ごとのトロフィーと称号が一つずつ開きます。上部の 🏆 殿堂では、集めたトロフィーを すべて · 獲得順 · 進捗順 · 分野別 で眺め、お気に入りのトロフィーを代表称号に設定できます。</p>
+              <h3>トロフィー · 名誉の殿堂</h3>
+              <p>本を登録して読了するほど、24種類のトロフィーと称号が一つずつ開きます。上部の 🏆 名誉の殿堂では、集めたトロフィーを すべて · 獲得順 · 進捗順 · 分野別 で眺め、お気に入りのトロフィーを代表称号に設定できます。新しいトロフィーを手に入れると、数字チップの上に赤い <b>NEW</b> バッジが付きます。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">💡</span>
+              <h3>本の豆知識</h3>
+              <p>書斎に入れた本にまつわる豆知識50種が待っています。その本を入れると電球がつき、ついた電球を押すとお話が読めます。消えた電球は押すとヒントが見られ、新しく発見した豆知識があると 💡 ボタンに赤い <b>NEW</b> バッジが付きます。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🎬</span>
@@ -113,7 +118,7 @@ about: `
         <div class="block" id="sec-taste">
           <span class="kicker">MY OWN TASTE</span>
           <h2>書店の枠を超えた、<em>あなただけの本棚</em></h2>
-          <p class="lead">自作カバーやお気に入りの写真も自由に登録！</p>
+          <p class="lead">自作の表紙も、お気に入りの写真も、自由に登録できます。</p>
           <div class="collage-grid">
             <figure>
               <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="推理傑作選コラージュ表紙 — 緋色の研究 · バスカビル家の犬 · シャーロック・ホームズの冒険 · 四つの署名 · 怪盗紳士ルパン">
@@ -143,7 +148,7 @@ about: `
               <figcaption>西遊記 — 한국어 · English · 日本語 · 中文</figcaption>
             </figure>
           </div>
-          <div class="callout cyan" style="margin-top:18px"><b>セット内の <code>📚 各巻の表紙</code> を1タップ</b> — セット代表表紙ウィンドウで巻の表紙を1つ押すだけで代表表紙が変わります。複数のプラットフォームにまたがるセットは <b><code>XX 他N</code></b> バッジでひと目で、表示は <b>3Dギャラリー · 本棚 · リスト · ハードカバー 1·2</b> の5通り。</div>
+          <div class="callout cyan" style="margin-top:18px"><b>セットの代表表紙を <code>📚 各巻の表紙</code> からワンタップ</b> — セット代表表紙ウィンドウで好きな巻の表紙を押すと、その表紙がセットの代表表紙になります。複数のプラットフォームにまたがるセットは、カードの <b><code>YES24 他1</code></b> のようなバッジでひと目で分かります。</div>
           <p class="small-note" style="margin-top:10px">上のコラージュ表紙4点は、すべて自作のパブリックドメイン（著作権切れ）作品の例示表紙です。自分の書斎でも、表紙をアップロードしたり、お気に入りの写真やURLに差し替えたりできます。</p>
         </div>
 
@@ -189,7 +194,7 @@ about: `
             </article>
           </div>
           <div class="callout" style="margin-top:18px">
-            <b>いまは My Library for Book ひとつに集中し、正式 v1.0 リリースの準備をしています。</b>残りのシリーズは順に発表していく予定です。 &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
+            <b>いまは My Library for Book ひとつに集中し、正式リリースの準備をしています。</b>残りのシリーズは順に発表していく予定です。 &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
           </div>
         </div>
 
@@ -203,7 +208,7 @@ about: `
             </article>
             <article class="card">
               <h3>📖 電子書籍と紙の本が入り混じっている方</h3>
-              <p>E-Book · PDF · 紙の本まで、どこで買った本でもひとつの書斎に集まります。RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · 教保文庫 · Aladin · Vflat など使っているプラットフォームも一緒に表示します。</p>
+              <p>E-Book · PDF · 紙の本まで、どこで買った本でもひとつの書斎に集まります。RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · 教保文庫 · Aladin · Vflat など使っているプラットフォームも一緒に表示します。同じ本をもう一度買う前に、自分の書斎でまず確かめてみてください。</p>
             </article>
             <article class="card">
               <h3>📚 シリーズを集める方</h3>
@@ -214,7 +219,7 @@ about: `
               <p>何度読み返したかを回数で重ね、いちばん多く読んだ本に王冠を付けて自慢してみてください。</p>
             </article>
           </div>
-          <p class="small-note">企画 · 開発: OBAYA · 最新プレビュー v1.0.9 · 正式リリース前の最後の仕上げ中です。正式 v1.0 リリースのニュースは、このホームページでいちばん先にお知らせします。</p>
+          <p class="small-note">企画 · 開発: OBAYA · 最新バージョン v1.0.10 · 正式リリースの準備をしています。リリースのニュースは、このホームページでいちばん先にお知らせします。</p>
         </div>`,
 
 tutorial: `
@@ -242,8 +247,7 @@ tutorial: `
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
                 <h3>バックアップ · 復元</h3>
-                <p>設定からバックアップ ZIP を書き出して保存先を確認し、空になった新しい端末で再び読み込んで 12冊 · 表紙13枚がそのまま戻る <b>35秒</b>。</p>
-                <p class="video-note">Android のフォルダ選択画面は今後のアップデート（v1.1）で追加されます。</p>
+                <p>設定からバックアップ ZIP を書き出して保存先を確認し、空の新しい端末でそのファイルを再び読み込んで 12冊 · 表紙13枚がそのまま戻る流れを <b>35秒</b> にまとめました。</p>
               </div>
             </article>
             <article class="video-card">
@@ -299,7 +303,7 @@ tutorial: `
               </div>
             </article>
           </div>
-          <p class="video-foot">すべて実際のアプリ画面そのまま · 音声なし（画面キャプションのみ）· アプリの表示言語は韓国語です。</p>
+          <p class="video-foot">すべて実際のアプリ画面をそのまま収め、音声なしの画面キャプションで案内しています。 · アプリの表示言語は韓国語です。</p>
         </section>
 
         <div class="tut-cta">
@@ -328,6 +332,7 @@ manual: `
           <button type="button" data-scroll="sec-series">📚 シリーズ · セット</button>
           <button type="button" data-scroll="sec-settings">⚙️ 設定</button>
           <button type="button" data-scroll="sec-read">👑 読了 · 映像化</button>
+          <button type="button" data-scroll="sec-hall">🏆 名誉の殿堂 · 💡 本の豆知識</button>
           <button type="button" data-scroll="sec-data">💾 保存 · バックアップ</button>
         </nav>
 
@@ -395,9 +400,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットの横画面の 3Dギャラリー 表示 — 広いステージの右側に2段の情報パネルがあり、本の情報とボタンが表示されている。"></div>
-              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+              <figcaption><b>タブレット・PC ワイドモード</b>（横・縦対応）</figcaption>
             </figure>
-            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+            <p class="sg-note">どの機器を使っても<b>機能は同じ</b>で、画面の大きさに合わせて<b>いちばん心地よい配置</b>で開きます。</p>
           </div>
         </div>
 
@@ -417,7 +422,7 @@ manual: `
               <h3>表紙 · あらすじを変える</h3>
               <ul>
                 <li>本を開いてから <b>✏️ 情報の修正</b> の <b>表紙を変える</b> で、<b>🔍 もう一度検索</b> · <b>🖼️ 写真</b> · <b>🔗 URL</b> のうち楽な方法で表紙を変えます。</li>
-                <li><b>🔎 Google 画像で探す</b> — 表紙を変える画面と <b>✏️ セットの代表表紙・タイトル</b> ウィンドウで、ボタン1回で Google 画像検索を開き、好みの表紙を探せます。外部ページを取り込まず検索アドレスだけを開く方式なので安心です — 見つけた画像は <b>🖼️ 写真</b> アップロードか <b>🔗 URL</b> で入れます。（PC・単体アプリではブラウザですぐ開き、ミニアプリでは検索アドレスをコピーするのでブラウザに貼り付けて開きます。）</li>
+                <li><b>🔎 Google 画像で探す</b> — 表紙を変える画面と <b>✏️ セットの代表表紙・タイトル</b> ウィンドウで、ボタン1回で Google 画像検索を開き、好みの表紙を探せます。見つけた画像は <b>🖼️ 写真</b> アップロードか <b>🔗 URL</b> で入れます。PC では新しいウィンドウですぐ開き、スマホでは検索アドレスをコピーするのでブラウザに貼り付けて開いてください。</li>
                 <li>詳細パネルのあらすじは <b>もっと見る</b> で最後まで広げて見られ、空なら <b>あらすじを再取得</b> で探し直します。</li>
                 <li>セットの表紙とあらすじは、下の <b>📚 シリーズ · セット</b> にある <b>🎨 表紙 &amp; あらすじ一括取得</b> で1巻から順に入れていきます。</li>
               </ul>
@@ -461,9 +466,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットで広げたフィルター — 5行のフィルターチップが一望でき、「小説」が選ばれている。"></div>
-              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+              <figcaption><b>タブレット・PC ワイドモード</b>（横・縦対応）</figcaption>
             </figure>
-            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+            <p class="sg-note">どの機器を使っても<b>機能は同じ</b>で、画面の大きさに合わせて<b>いちばん心地よい配置</b>で開きます。</p>
           </div>
         </div>
 
@@ -511,13 +516,13 @@ manual: `
           <div class="shot-gallery" style="margin-top:18px">
             <figure class="sg-phone">
               <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="スマホの表示方法ポップオーバー — 3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2、5つの表示の新しいアイコンと名前。"></div>
-              <figcaption><b>片手スマホモード</b> — 5つの表示の新しいアイコン</figcaption>
+              <figcaption><b>片手スマホモード</b>（縦） — 5つの表示</figcaption>
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="タブレット横画面の表示タブ — 3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2、新しいアイコン5種と3Dギャラリー画面。"></div>
-              <figcaption><b>タブレット・PCモード</b> — 表示タブ5種</figcaption>
+              <figcaption><b>タブレット・PC ワイドモード</b>（横・縦対応） — 表示タブ</figcaption>
             </figure>
-            <p class="sg-note">表示アイコン <b>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2</b> — 太くシンプルな形で描き直しました。</p>
+            <p class="sg-note">表示アイコン <b>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2</b> — 太くシンプルな形なので、どの画面でもひと目で見分けられます。</p>
           </div>
         </div>
 
@@ -540,7 +545,7 @@ manual: `
             <li><b>🎨 表紙 &amp; あらすじ一括取得</b> — 1巻から順に、その巻に合う表紙とあらすじを探して入れます。確実な候補だけを自動で入れ、終わると <b>成功した巻</b> と <b>スキップ／失敗した巻</b> を整理して見せます。いちばん上の代表巻を先に選んでおくと、その版を基準に残りをまとめて探します。</li>
             <li><b>✏️ 情報の修正</b> — タイトル · 著者 · 出版社 · ジャンル · 所持 · プラットフォーム · シリーズまとめ · 巻数 · 評価 · メモ · コメント · 引用句を直します。タイトルに &lsquo;3巻&rsquo; が入っていれば、巻数も合わせてくれます。</li>
             <li>詳細 · 修正 · シリーズウィンドウの <b>✕</b> は、もといた場所とスクロール位置をそのまま返してくれます。詳細 → 情報の修正 → ✕ で詳細へ、詳細で ✕ するとシリーズへ戻ります。</li>
-            <li><b>✏️ 代表書籍の修正 · ☑ 選択削除 · 🔀 セットごと移動・まとめ</b> — シリーズウィンドウの代表書籍カードからそのまま修正し、チェックボックスで選んだ巻は一度に消し、セット全体を別のセットへ移したりまとめたりできます。同じ名前の別の版があるときは、移動先のチップに <b>대망 · 야마오카 소하치</b> のように著者（または出版社）が付き、選んだ版の本だけが移ります。まだ買っていない本は所持の区分 <b>🛒 ウィッシュ</b> に入れておけばOKです。</li>
+            <li><b>✏️ 代表書籍の修正 · ☑ 選択削除 · 🔀 セットごと移動・まとめ</b> — シリーズウィンドウの代表書籍カードからそのまま修正し、チェックボックスで選んだ巻は <b>選択削除</b> でまとめて消せます。ボタンには <b>26~58・32冊を削除？</b> のように消す範囲と冊数が表示され、画面下のトーストでも <b>もう一度押すと26~58巻（計32冊）を削除します</b> と知らせます。もう一度押すとチェックした巻だけが消え、しばらくすると元の <b>選択削除 (N)</b> ボタンに戻ります。セット全体を別のセットへ移したりまとめたりすることもできます。同じ名前の別の版があるときは、移動先のチップに <b>대망 · 야마오카 소하치</b> のように著者（または出版社）が付き、選んだ版の本だけが移ります。まだ買っていない本は所持の区分 <b>🛒 ウィッシュ</b> に入れておけばOKです。</li>
           </ul>
           <div class="shot-gallery">
             <figure class="sg-phone">
@@ -549,9 +554,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="タブレットのシリーズ画面 — 巻数▲▼ステッパーと✓読了バッジ付きの巻一覧が1画面に広がる。"></div>
-              <figcaption><b>タブレット・PCモード</b> （横・縦対応）</figcaption>
+              <figcaption><b>タブレット・PC ワイドモード</b>（横・縦対応）</figcaption>
             </figure>
-            <p class="sg-note">どの機器で開いても <b>機能は100%同じ</b>。画面サイズに合わせて、心地よく整うだけです。</p>
+            <p class="sg-note">どの機器を使っても<b>機能は同じ</b>で、画面の大きさに合わせて<b>いちばん心地よい配置</b>で開きます。</p>
           </div>
         </div>
 
@@ -581,7 +586,7 @@ manual: `
             </article>
             <article class="card">
               <h3>💾 バックアップ／復元</h3>
-              <p>書斎全体を <b>バックアップ ZIP</b> ファイルひとつに書き出し、そのファイルで戻します。復元する前に今の書斎を自動でもう一度保管しておきます。<b>☁️ Google Drive バックアップ</b> は接続準備中です。</p>
+              <p>書斎全体を <b>バックアップ ZIP</b> ファイルひとつに書き出し、いつでもそのファイルに戻せます。復元する前に今の書斎を自動でもう一度保管しておきます。<b>☁️ Google Drive バックアップ</b> は準備中です。</p>
             </article>
             <article class="card">
               <h3>🔧 詳細オプション — Google Books API キー（任意 · BYOK）</h3>
@@ -589,7 +594,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 情報</h3>
-              <p>アプリ名とバージョン（<b>最新 v1.0.9</b>）、利用中の版（Full · Lite）、書誌の出典、そして <b>プライバシーポリシー</b> · <b>利用規約</b> のリンクを確認できます。</p>
+              <p>アプリ名とバージョン（<b>最新 v1.0.10</b>）、利用中の版（Full · Lite）、本の情報の出典、そして <b>プライバシーポリシー</b> · <b>利用規約</b> のリンクを確認できます。</p>
             </article>
           </div>
           <p class="small-note">設定ウィンドウ右上の <b>✕</b> 閉じるボタンでも閉じられます。</p>
@@ -606,21 +611,56 @@ manual: `
           </ul>
         </div>
 
+        <div class="manual-sec" id="sec-hall">
+          <h2>🏆 名誉の殿堂 · 💡 本の豆知識</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>🏆 名誉の殿堂</h3>
+              <ul>
+                <li>本を登録して読了するほど、24種類のトロフィーが一つずつ開きます。上部の <b>🏆 名誉の殿堂</b> ボタンの数字チップは、これまでに集めた数を表示します。（例：19/24）</li>
+                <li>ウィンドウでは <b>すべて · 獲得順 · 進捗順 · 分野別</b> に並べて見られ、獲得したトロフィーを押すと代表称号に設定できます。</li>
+                <li>まだ獲得していない隠しトロフィーは <b>???</b> と隠されていて、押すと条件を確認できます。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>💡 本の豆知識</h3>
+              <ul>
+                <li>50冊の本にまつわる豆知識が入っています。その本を書斎に入れると電球がつき、ついた電球を押すとお話が読めます。</li>
+                <li>消えた電球は押すとジャンルと年代のヒントが見られます。タイトルと著者は <b>???</b> と隠しています。</li>
+                <li>上部の <b>💡</b> ボタンの数字チップは、見つけたお話の数です。（例：25/50）</li>
+                <li>本の詳細ウィンドウや情報パネルからも <b>💡 本の豆知識を見る</b> ですぐ開けます。</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callout cyan" style="margin-top:16px">
+            <b>🔴 NEW バッジ</b> — 新しいトロフィーや豆知識を手に入れると、🏆 · 💡 ボタンの数字チップの右上に赤い <b>NEW</b> バッジが付きます。お知らせバナーやトーストを見逃しても、ウィンドウを開いて確認して閉じるまでそのまま残り、ウィンドウの中の新しい項目にも小さな <b>NEW</b> タグが付きます。
+          </div>
+        </div>
+
         <div class="manual-sec" id="sec-data">
           <h2>💾 保存 · データ · バックアップ</h2>
           <ul>
-            <li><b>保存場所</b> — 書斎データは端末の中にだけ保存されます。本の情報データベースと表紙画像ファイルは、自分のスマホ · タブレット · PC のアプリ保存領域に保管され、アカウント登録やログインは要りません。PC は保存場所を選ぶ画面で好きなフォルダを選べ、Android はマイファイル → ドキュメント → My Library for Book/ フォルダに保存されます。Android のフォルダ選択 · 共有シートは今後のアップデートで追加する予定です。</li>
-            <li><b>外部照会</b> — 本の検索 · 表紙 · あらすじを探すとき、入力したタイトル · 著者 · ISBN を Open Library · 日本の国立国会図書館（NDL）· openBD に送ります。Google Books は無料 API キーを入れたときだけ一緒に探します。メモやコメントが端末の外へ出ることはありません。</li>
-            <li><b>表紙の読み込み</b> — 表紙は一度にすべて読み込まず、見える分だけ読み込みます。大きすぎる表紙は自動で縮小して素早く見せます。一度見た表紙は表紙の端末キャッシュに保存しておき、次にすぐ表示できます。</li>
+            <li><b>保存場所</b> — 書斎データは端末の中にだけ保存されます。本の情報と表紙画像ファイルは、自分のスマホ · タブレット · PC のアプリ保存領域に保管され、アカウント登録やログインは要りません。PC は保存場所を選ぶ画面で好きなフォルダを選べ、Android はマイファイル → ドキュメント → My Library for Book/ フォルダに保存されます。</li>
+            <li><b>本の情報の読み込み</b> — 本の検索 · 表紙 · あらすじを探すとき、入力したタイトル · 著者 · ISBN を Open Library · 日本の国立国会図書館（NDL）· openBD に送って結果を受け取ります。Google Books は無料 API キーを入れたときだけ一緒に探します。メモやコメントが端末の外へ出ることはありません。</li>
+            <li><b>表紙の読み込み</b> — 表紙は画面に見える分だけ一つずつ読み込みます。大きすぎる表紙は自動で縮小して素早く見せ、一度見た表紙は端末に保存しておいて次にすぐ表示します。</li>
             <li><b>バックアップ · 復元</b> — ⚙️ 設定 → 💾 バックアップ／復元で、書斎全体を <b>バックアップ ZIP</b> ファイルひとつに書き出し、いつでもそのファイルに戻せます。復元する前に今の書斎を自動でもう一度保管し、ファイルが壊れていたり形式が合わなかったりしたら書斎に触れずに止まります。<b>Google Drive バックアップ</b> は準備中です。</li>
             <li><b>インターネットがないとき</b> — すでに保存された書斎と表紙はオフラインでも開けます。新しい本の検索、表紙 · あらすじの自動照会にはインターネットが必要です。</li>
           </ul>
           <div class="callout">
             <b>端末を替えるときはバックアップから。</b> 書斎は端末の中に保存されるので、新しいスマホや PC に移す前に ⚙️ 設定 → 💾 バックアップ／復元で <b>バックアップ ZIP</b> を書き出しておいてください。新しい端末でそのファイルを復元すれば、本 · 表紙 · メモ · 読了記録がそのまま移ります。
           </div>
-        </div>
 
-        <p class="manual-teaser">💡 本棚に登録すると、ちょっとした本の豆知識が待っている本があるかもしれません。</p>`,
+          <figure class="manual-video">
+            <div class="video-frame">
+              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
+                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore.mp4">動画ファイルをダウンロード</a>
+              </video>
+            </div>
+            <figcaption><b>🎬 動画で見る — バックアップ · 復元（0:35）</b>設定からバックアップ ZIP を書き出し、新しい端末で再び読み込む流れをそのまま収めました。</figcaption>
+          </figure>
+        </div>
+`,
 
 qna: `
         <div class="page-head">
@@ -660,7 +700,7 @@ qna: `
           <details class="qa">
             <summary>表紙 · あらすじを見せるのに著作権の問題はありませんか？</summary>
             <div class="qa-body">
-              <p>出版社や書店が公開した <b>書誌情報（表紙 · タイトル · 著者 · あらすじ）</b> を、自分の個人書斎を整理する目的で見せているものです。アプリは本の本文を保存したり提供したりしません。</p>
+              <p>出版社や書店が公開した <b>本の情報（表紙 · タイトル · 著者 · あらすじ）</b> を、自分の個人書斎を整理する目的で見せているものです。アプリは本の本文を保存したり提供したりしません。</p>
               <p>表紙画像とあらすじの権利は、それぞれの出版社 · 権利者にあります。アプリは、本を買っていない人が内容を読めるようにするサービスではありません。</p>
             </div>
           </details>
@@ -703,6 +743,103 @@ qna: `
               <p><a href="#/bug" style="color:var(--link);font-weight:700">🐞 バグ報告</a> ページに内容を書いて、<b>メールで送る</b> · <b>内容をコピー</b> · <b>GitHub Issue</b> のうち楽な方法で送ってください。送っていただいた内容は、次のアップデートで必ず確認します。</p>
             </div>
           </details>
-        </div>`
+        </div>`,
 
+updates: `
+        <div class="page-head">
+          <span class="eyebrow">📰 更新情報</span>
+          <h1 id="title-updates">新しくなったことを、<em>バージョンごとに。</em></h1>
+          <p class="lead">My Library for Book に新しく加わった機能と変わった点を、バージョンごとにまとめました。いま使っているアプリのバージョンは <b>⚙️ 設定 → 📄 情報</b> で確認できます。</p>
+          <div class="dn-meta">
+            <span class="pill gold">最新バージョン v1.0.10</span>
+            <span class="pill cyan">2027-01-02 更新</span>
+          </div>
+        </div>
+
+        <nav class="toc" aria-label="更新情報の目次">
+          <button type="button" data-scroll="up-latest">🆕 最新の更新</button>
+          <button type="button" data-scroll="up-timeline">🕰️ これまでの更新</button>
+        </nav>
+
+        <div class="dn-sec" id="up-latest">
+          <span class="kicker">LATEST UPDATE</span>
+          <h2>🆕 v1.0.10 — 見逃さないように、間違えて消さないように</h2>
+          <p class="dn-intro">2027-01-02 · 新しく手に入れたトロフィーや豆知識を見逃さないように、そして削除する前にもう一度確かめられるように整えました。</p>
+          <div class="dn-arch-grid">
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill gold">🏆 名誉の殿堂</span><span class="pill cyan">💡 本の豆知識</span></div>
+              <h3>数字チップの上の赤い <code>NEW</code> バッジ</h3>
+              <p>新しいトロフィーや豆知識を手に入れると、上部の 🏆 · 💡 ボタンの数字チップの右上に赤い <b>NEW</b> バッジが付きます。達成バナーやトーストを見逃しても、ウィンドウを開いて確認して閉じるまでそのまま残り、ウィンドウの中の新しい項目にも小さな <b>NEW</b> タグが付きます。初回起動時は、これまでの記録が新着のように表示されません。</p>
+            </article>
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill cyan">☑ 選択削除</span></div>
+              <h3>削除する前に範囲と冊数をひと目で</h3>
+              <p>セットでチェックした巻を削除するとき、ボタンに <b>26~58・32冊を削除？</b> のように削除する範囲と冊数が表示され、画面下のトーストにも <b>もう一度押すと26~58巻（計32冊）を削除します</b> と知らせます。もう一度押すとチェックした巻だけが削除され、しばらくすると元のボタンに戻ります。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="dn-sec" id="up-timeline">
+          <span class="kicker">RELEASE NOTES</span>
+          <h2>🕰️ これまでの更新</h2>
+          <p class="dn-intro">最近のバージョンで変わった点を、新しい順にまとめました。</p>
+          <div class="dn-timeline">
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.9</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>セットを一度に整える三つの道具</h3>
+              <ul>
+                <li><b>🔢 タイトル番号順に並べる</b> — ボタン1回でタイトルの中の巻数を見つけ、1巻から順に並べます。<b>대망 13</b> · <b>Vol. 3</b> · <b>#12</b> · <b>신의 물방울 1.5권</b> のような数字を見分け、シリーズ名の中の数字（1984 · 20世紀少年）にはだまされません。</li>
+                <li><b>✏️ 選択を一括編集</b> — チェックした巻のジャンル · 著者 · 出版社 · 所持区分 · プラットフォームを一度に変えます。</li>
+                <li><b>≡ まとめてドラッグ</b> — チェックした複数の巻をひとまとめにドラッグして移動。番号は 1, 2, 3… と振り直され、元に戻す1回で元どおりになります。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.8</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>同じ名前の別の版もお手のもの · Google 画像で表紙探し</h3>
+              <ul>
+                <li><b>同じ名前の別の版を移動</b> — 《대망》のように名前が同じでも、著者 · 出版社が違えばそれぞれ選んで移動できます。</li>
+                <li><b>🔎 Google 画像で探す</b> — 表紙を変える画面とセットの代表表紙ウィンドウから、ボタン1回で Google 画像検索を開き、好みの表紙を選べます。</li>
+                <li>セットの <b>選択削除 (N)</b> ボタンが、いまチェックしている冊数だけを表示するように整えました。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.7</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>スマホ画面をもっと端正に</h3>
+              <ul>
+                <li>スマホで長いタイトルと 👑 王冠バッジが重ならないよう、王冠バッジが1行を丸ごと使うように整えました。</li>
+                <li>巻リストの <b>✓ 読了 · 🗑 · ★ 評価</b> の列が、どの行でも同じ位置にそろうようにしました。</li>
+                <li>選ぶ → 移動 · 複製 で移すとき、同じ名前の別の版が混ざらないように著者 · 出版社を合わせて移します。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.6</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>同じ名前でも別の本は別々に — 版の分け方</h3>
+              <ul>
+                <li>シリーズ名 · 著者 · 出版社が違う本は、タイトルが同じでも別々のセットカードに分かれます。たとえば《대망》が著者によって2つの版なら、カードも2枚です。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.5</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>💡 本の豆知識、書斎に入れると電球がつきます</h3>
+              <ul>
+                <li>書斎に入れた本にまつわる <b>本の豆知識50種</b> に出会えます。ついた電球を押すとお話が読め、消えた電球は押すとジャンル · 年代のヒントが見られます。</li>
+                <li>設定から <b>📘 詳しいマニュアル（obaya.co.kr）</b> をすぐ開けます。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.4</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>💡 本の豆知識 初登場</h3>
+              <ul>
+                <li>古典文学50編にまつわる小さなお話を書斎につなげました。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.3</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>5つの表示に新しい装いを</h3>
+              <ul>
+                <li><b>3Dギャラリー · 本棚 · リスト · ハードカバー 1 · ハードカバー 2</b> の5つの表示アイコンを、太くシンプルな形で描き直しました。</li>
+              </ul>
+            </article>
+          </div>
+        </div>`
 };

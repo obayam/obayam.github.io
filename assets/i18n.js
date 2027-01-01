@@ -6,8 +6,8 @@
    - 첫 방문(저장값 없음): 비밀의 문이 열려 #app 이 보이기 시작하면
      감지 언어를 미리 강조한 언어 선택 모달을 띄운다 (고르면 저장 + 즉시 적용)
    - 헤더의 KO | EN | JA | ZH 스위처로 언제든 변경 (저장 + 즉시 적용)
-   - 고객 화면(헤더 · 어플소개 · 튜토리얼 · 매뉴얼 · QnA · 푸터)만 번역.
-     #cover(한국어 + 영어), 버그리포트 · 개발자 노트(한국어 원문)는 그대로.
+   - 고객 화면(헤더 · 어플소개 · 튜토리얼 · 매뉴얼 · QnA · 업데이트 소식 · 푸터)만 번역.
+     #cover(한국어 + 영어), 버그리포트(한국어 원문)는 그대로.
    - <html lang> 을 바꾸면 site.js 의 MutationObserver 가
      data-legal 링크(/legal/privacy.html#<lang> · /legal/terms.html#<lang>)도 따라 바꾼다.
    ========================================================================== */
@@ -17,7 +17,7 @@
   var LANGS = ['ko', 'en', 'ja', 'zh'];
   var STORE_KEY = 'obaya_lang';
   var DATA = window.OBAYA_I18N || {};
-  var SECTIONS = ['about', 'tutorial', 'manual', 'qna'];
+  var SECTIONS = ['about', 'tutorial', 'manual', 'qna', 'updates'];
 
   /* 한국어 원문은 index.html 의 마크업 그대로 (처음 실행 때 보관해 둔다) */
   var KO_HTML = {};
@@ -29,13 +29,13 @@
       note: '🔒 출시 전 비공개 미리보기',
       tabsAria: '홈페이지 메뉴',
       legalAria: '법적 고지',
-      footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book(마이라이브러리) — 출시 전 비공개 미리보기',
+      footerCopy: '© 2027 <b>obaya.co.kr</b> · My Library for Book(마이라이브러리) v1.0.10 — 출시 전 미리보기',
       top: '↑ 맨 위로',
       switchAria: '언어 선택',
       koNote: '',
       brAttach: '📎 캡처 사진은 바로 첨부해 주시고, 영상이나 큰 파일은 메일함 용량 제한 때문에 유튜브 일부 공개·클라우드 링크로 보내 주시면 더 빨라요.',
-      tabs: { about: '📚 어플소개', tutorial: '🧭 튜토리얼', manual: '📖 매뉴얼', qna: '💬 QnA', bug: '🐞 버그리포트', devnote: '📝 개발자 노트' },
-      titles: { about: '어플소개', tutorial: '튜토리얼', manual: '매뉴얼', qna: 'QnA', bug: '버그리포트', devnote: '개발자 노트' },
+      tabs: { about: '📚 어플소개', tutorial: '🧭 튜토리얼', manual: '📖 매뉴얼', qna: '💬 QnA', bug: '🐞 버그리포트', updates: '📰 업데이트 소식' },
+      titles: { about: '어플소개', tutorial: '튜토리얼', manual: '매뉴얼', qna: 'QnA', bug: '버그리포트', updates: '업데이트 소식' },
       picker: { title: '언어를 선택하세요', sub: '보고 싶은 언어로 홈페이지를 볼 수 있어요. 언제든 상단에서 바꿀 수 있어요.', rec: '추천', aria: '언어 선택' }
     },
     en: {
@@ -44,13 +44,13 @@
       note: '🔒 Pre-launch preview',
       tabsAria: 'Site menu',
       legalAria: 'Legal',
-      footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book — pre-launch private preview',
+      footerCopy: '© 2027 <b>obaya.co.kr</b> · My Library for Book v1.0.10 — pre-launch preview',
       top: '↑ Back to top',
       switchAria: 'Language',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> This page is currently in Korean only.',
       brAttach: '📎 Screenshot photos can be attached right away. For videos or large files, our mailbox has a size limit, so sending them as a YouTube unlisted link or a cloud link helps us look into them faster.',
-      tabs: { about: '📚 About', tutorial: '🧭 Tutorial', manual: '📖 Manual', qna: '💬 Q&A', bug: '🐞 Bug Report', devnote: '📝 Dev Notes' },
-      titles: { about: 'About', tutorial: 'Tutorial', manual: 'Manual', qna: 'Q&A', bug: 'Bug Report', devnote: 'Dev Notes' },
+      tabs: { about: '📚 About', tutorial: '🧭 Tutorial', manual: '📖 Manual', qna: '💬 Q&A', bug: '🐞 Bug Report', updates: '📰 Updates' },
+      titles: { about: 'About', tutorial: 'Tutorial', manual: 'Manual', qna: 'Q&A', bug: 'Bug Report', updates: 'Updates' },
       picker: { title: 'Choose your language', sub: 'Pick the language you’d like to read this site in. You can switch anytime from the header.', rec: 'Suggested', aria: 'Choose language' }
     },
     ja: {
@@ -59,13 +59,13 @@
       note: '🔒 リリース前プレビュー',
       tabsAria: 'サイトメニュー',
       legalAria: '法的情報',
-      footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book（マイライブラリ）— リリース前の非公開プレビュー',
+      footerCopy: '© 2027 <b>obaya.co.kr</b> · My Library for Book（マイライブラリ）v1.0.10 — リリース前プレビュー',
       top: '↑ ページ上部へ',
       switchAria: '言語',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> このページは現在、韓国語のみで提供しています。',
       brAttach: '📎 スクリーンショット写真はそのまま添付してください。動画や大きめのファイルは、メールボックスの容量制限があるため、YouTube の限定公開リンクやクラウドのリンクで送っていただけると、より早く確認できます。',
-      tabs: { about: '📚 アプリ紹介', tutorial: '🧭 チュートリアル', manual: '📖 マニュアル', qna: '💬 Q&A', bug: '🐞 バグ報告', devnote: '📝 開発ノート' },
-      titles: { about: 'アプリ紹介', tutorial: 'チュートリアル', manual: 'マニュアル', qna: 'Q&A', bug: 'バグ報告', devnote: '開発ノート' },
+      tabs: { about: '📚 アプリ紹介', tutorial: '🧭 チュートリアル', manual: '📖 マニュアル', qna: '💬 Q&A', bug: '🐞 バグ報告', updates: '📰 更新情報' },
+      titles: { about: 'アプリ紹介', tutorial: 'チュートリアル', manual: 'マニュアル', qna: 'Q&A', bug: 'バグ報告', updates: '更新情報' },
       picker: { title: '言語を選んでください', sub: 'ホームページを表示する言語をお選びください。ヘッダーからいつでも変更できます。', rec: 'おすすめ', aria: '言語を選択' }
     },
     zh: {
@@ -74,13 +74,13 @@
       note: '🔒 发布前预览',
       tabsAria: '网站菜单',
       legalAria: '法律信息',
-      footerCopy: '© 2026 <b>obaya.co.kr</b> · My Library for Book（我的个人书斋）— 发布前的非公开预览',
+      footerCopy: '© 2027 <b>obaya.co.kr</b> · My Library for Book（我的个人书斋）v1.0.10 — 发布前预览',
       top: '↑ 回到顶部',
       switchAria: '语言',
       koNote: '<span class="flag flag-kr" role="img" aria-label="한국어"></span> 此页面目前仅提供韩语版本。',
       brAttach: '📎 截图照片可以直接作为附件发送。视频或较大的文件，由于邮箱有容量限制，请通过 YouTube 不公开链接或云盘链接发送，这样我们能更快收到并查看。',
-      tabs: { about: '📚 应用介绍', tutorial: '🧭 教程', manual: '📖 手册', qna: '💬 问答', bug: '🐞 问题反馈', devnote: '📝 开发者笔记' },
-      titles: { about: '应用介绍', tutorial: '教程', manual: '手册', qna: '问答', bug: '问题反馈', devnote: '开发者笔记' },
+      tabs: { about: '📚 应用介绍', tutorial: '🧭 教程', manual: '📖 手册', qna: '💬 问答', bug: '🐞 问题反馈', updates: '📰 更新动态' },
+      titles: { about: '应用介绍', tutorial: '教程', manual: '手册', qna: '问答', bug: '问题反馈', updates: '更新动态' },
       picker: { title: '请选择语言', sub: '请选择主页的显示语言，之后可随时在顶部切换。', rec: '推荐', aria: '选择语言' }
     }
   };
@@ -130,7 +130,7 @@
   /* ------------------------------------------------------------------
      적용
      ------------------------------------------------------------------ */
-  var TABS = ['about', 'tutorial', 'manual', 'qna', 'bug', 'devnote'];
+  var TABS = ['about', 'tutorial', 'manual', 'qna', 'bug', 'updates'];
 
   function applyLang(lang) {
     lang = LANGS.indexOf(lang) !== -1 ? lang : 'en';
@@ -177,8 +177,8 @@
       wrap.innerHTML = html;
     });
 
-    /* 한국어 전용 페이지(버그리포트 · 개발자 노트) 안내 배지 */
-    ['bug', 'devnote'].forEach(function (name) {
+    /* 한국어 전용 페이지(버그리포트) 안내 배지 */
+    ['bug'].forEach(function (name) {
       var head = document.querySelector('#page-' + name + ' .page-head');
       if (!head) return;
       var old = head.querySelector('.ko-note');

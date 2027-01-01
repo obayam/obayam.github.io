@@ -45,7 +45,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>Five views</h3>
-              <p>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2 — five ways to see your library. Change how your library looks to fit your mood and your screen that day.</p>
+              <p>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2, five ways to see your library. Pick the look that fits your mood and your screen that day.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -55,7 +55,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
               <h3>Series &amp; set management</h3>
-              <p>Books in the same series are grouped together automatically. Drag the ≡ handle to reorder and volume numbers 1, 2, 3… are reassigned right away; volumes you already own are skipped and adding continues from where you left off. Edit straight from the lead-book card, delete only the volumes you check, or merge a whole set into another set. Editions with the same title but different authors or publishers are split apart, and <b>🔢 Sort by title number</b> · <b>✏️ Edit selected</b> · <b>≡ group drag</b> tidy a set in one go.</p>
+              <p>Books in the same series are grouped together automatically. Drag the ≡ handle to reorder and volume numbers 1, 2, 3… are reassigned right away; volumes you already own are skipped and adding continues from where you left off. One tap of <b>🔢 Sort by title number</b> lines the volumes up in order, <b>✏️ Edit selected</b> changes the details of several checked volumes at once, and <b>≡ group drag</b> moves them together as one block. Editions with the same title but different authors or publishers are kept apart.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🛒</span>
@@ -70,7 +70,12 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">🏆</span>
               <h3>Trophies · Hall of Fame</h3>
-              <p>Every book you add and finish unlocks another tier of trophies and titles. In the 🏆 Hall of Fame at the top, browse the trophies you've collected by All · Earliest earned · Progress · Category, and set any trophy you like as your displayed title.</p>
+              <p>Every book you add and finish unlocks one of 24 trophies and titles. In the 🏆 Hall of Fame at the top, browse the trophies you've collected by All · Earliest earned · Progress · Category, and set any trophy you like as your displayed title. When you earn a new one, a red <b>NEW</b> badge appears on the number chip.</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">💡</span>
+              <h3>Fun Facts</h3>
+              <p>Fifty little stories wait behind the books in your library. Add one of those books and its bulb lights up — tap a lit bulb to read the story. Tap a dim bulb for a hint, and when you discover something new a red <b>NEW</b> badge appears on the 💡 button.</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🎬</span>
@@ -113,7 +118,7 @@ about: `
         <div class="block" id="sec-taste">
           <span class="kicker">MY OWN TASTE</span>
           <h2>Your library, <em>free from bookstore limits</em></h2>
-          <p class="lead">Upload your own custom covers or favorite photos freely!</p>
+          <p class="lead">Put your own custom covers and favorite photos on your books, your way.</p>
           <div class="collage-grid">
             <figure>
               <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="Detective classics collage cover — A Study in Scarlet · The Hound of the Baskervilles · The Adventures of Sherlock Holmes · The Sign of the Four · Arsène Lupin, Gentleman Burglar">
@@ -143,7 +148,7 @@ about: `
               <figcaption>Journey to the West — 한국어 · English · 日本語 · 中文</figcaption>
             </figure>
           </div>
-          <div class="callout cyan" style="margin-top:18px"><b>One tap on <code>📚 Set covers</code> inside a set</b> — tap a single volume cover and the set cover changes. Sets spread across platforms show a <b><code>XX +N</code></b> badge, and the five views are <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b>.</div>
+          <div class="callout cyan" style="margin-top:18px"><b>The set cover, in one tap from <code>📚 Set covers</code></b> — in the set cover window, tap the cover of the volume you want and it becomes the set's cover. A set spread across platforms is easy to spot from the card badge, like <b><code>YES24 +1</code></b>.</div>
           <p class="small-note" style="margin-top:10px">All four collage covers above are original example art for public-domain works (copyright expired). In your own library, you can upload a cover or swap it for a favorite photo or an image URL.</p>
         </div>
 
@@ -189,7 +194,7 @@ about: `
             </article>
           </div>
           <div class="callout" style="margin-top:18px">
-            <b>Right now we're focused on My Library for Book alone, preparing the official v1.0 release.</b> The other series will be introduced one by one. &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
+            <b>Right now we're focused on My Library for Book alone, preparing for the official release.</b> The other series will be introduced one by one. &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
           </div>
         </div>
 
@@ -203,7 +208,7 @@ about: `
             </article>
             <article class="card">
               <h3>📖 When e-books and paper books are mixed</h3>
-              <p>E-Book · PDF · paper — wherever you bought it, your books gather in one library. Tag the platforms you use, like RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · Kyobo Book Centre · Aladin · Vflat.</p>
+              <p>E-Book · PDF · paper — wherever you bought it, your books gather in one library. Tag the platforms you use, like RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · Kyobo Book Centre · Aladin · Vflat. Before buying the same book again, check your shelf first.</p>
             </article>
             <article class="card">
               <h3>📚 When you collect series</h3>
@@ -214,7 +219,7 @@ about: `
               <p>Stack up how many times you've reread it, and put a crown on your most-read book to show it off.</p>
             </article>
           </div>
-          <p class="small-note">Planning · development: OBAYA · Latest preview v1.0.9 · Doing the final polish before the official release. News of the official v1.0 release will be announced here on this site first.</p>
+          <p class="small-note">Planning · development: OBAYA · Latest version v1.0.10 · Getting ready for the official release. Release news will be announced here on this site first.</p>
         </div>`,
 
 tutorial: `
@@ -242,8 +247,7 @@ tutorial: `
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
                 <h3>Backup &amp; Restore</h3>
-                <p>Export a backup ZIP in Settings, check where it was saved, then load it back on an empty new device — 12 books and 13 covers return just as they were, in <b>35 seconds</b>.</p>
-                <p class="video-note">The Android folder picker arrives in a future update (v1.1).</p>
+                <p>Export a backup ZIP in Settings, check where it was saved, then load it back on an empty new device — in <b>35 seconds</b>, all 12 books and 13 covers come back just as they were.</p>
               </div>
             </article>
             <article class="video-card">
@@ -299,7 +303,7 @@ tutorial: `
               </div>
             </article>
           </div>
-          <p class="video-foot">Every clip is recorded from the real app · no sound, on-screen captions only · the app UI shown is in Korean.</p>
+          <p class="video-foot">Every clip is recorded from the real app and explained with on-screen captions, no sound. · The app UI shown is in Korean.</p>
         </section>
 
         <div class="tut-cta">
@@ -328,6 +332,7 @@ manual: `
           <button type="button" data-scroll="sec-series">📚 Series · sets</button>
           <button type="button" data-scroll="sec-settings">⚙️ Settings</button>
           <button type="button" data-scroll="sec-read">👑 Reads · adaptations</button>
+          <button type="button" data-scroll="sec-hall">🏆 Hall of Fame · 💡 Fun Facts</button>
           <button type="button" data-scroll="sec-data">💾 Storage · backup</button>
         </nav>
 
@@ -395,9 +400,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="3D Gallery view on a tablet in landscape — a wide stage with a two-column info panel on the right showing details and buttons."></div>
-              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+              <figcaption><b>Tablet &amp; PC wide mode</b> (landscape &amp; portrait)</figcaption>
             </figure>
-            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+            <p class="sg-note">Whatever device you use, <b>the features are the same</b> — it opens in <b>the most comfortable layout</b> for your screen.</p>
           </div>
         </div>
 
@@ -417,7 +422,7 @@ manual: `
               <h3>Change the cover · description</h3>
               <ul>
                 <li>Open a book, then in <b>✏️ Edit info</b> → <b>Change cover</b>, swap the cover the easiest way for you: <b>🔍 Search again</b>, <b>🖼️ Photo</b>, or <b>🔗 URL</b>.</li>
-                <li><b>🔎 Find on Google Images</b> — in Change cover and in the <b>✏️ Set cover &amp; title</b> window, one tap opens a Google Images search so you can pick the cover you want. The app never scrapes pages — it only opens a search address — and you bring back the picture you find with <b>🖼️ Photo</b> upload or <b>🔗 URL</b>. (On PC and the standalone app it opens right in the browser; in the mini-app the search address is copied for you to paste into your browser.)</li>
+                <li><b>🔎 Find on Google Images</b> — in Change cover and in the <b>✏️ Set cover &amp; title</b> window, one tap opens a Google Images search so you can pick the cover you want. Bring the picture you find into your library with <b>🖼️ Photo</b> upload or <b>🔗 URL</b>. On PC the search opens in a new window right away; on a phone the search address is copied for you, so paste it into your browser.</li>
                 <li>In the detail panel, expand a description all the way with <b>More</b>; if it's empty, fetch it again with <b>Reload description</b>.</li>
                 <li>For a set's covers and descriptions, see <b>🎨 Bulk-fetch covers &amp; descriptions</b> under <b>📚 Series · sets</b> below — it fills them in order from volume 1.</li>
               </ul>
@@ -461,9 +466,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="Filters spread out on a tablet — all five rows of filter chips visible at once, with 'Fiction' selected."></div>
-              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+              <figcaption><b>Tablet &amp; PC wide mode</b> (landscape &amp; portrait)</figcaption>
             </figure>
-            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+            <p class="sg-note">Whatever device you use, <b>the features are the same</b> — it opens in <b>the most comfortable layout</b> for your screen.</p>
           </div>
         </div>
 
@@ -511,13 +516,13 @@ manual: `
           <div class="shot-gallery" style="margin-top:18px">
             <figure class="sg-phone">
               <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="The view menu on a phone — 3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2 with the five new icons and names."></div>
-              <figcaption><b>Phone view</b> — five new view icons</figcaption>
+              <figcaption><b>One-hand phone mode</b> (portrait) — five views</figcaption>
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="View tabs on a landscape tablet — 3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2, the five new icons and the 3D Gallery screen."></div>
-              <figcaption><b>Tablet · PC view</b> — five view tabs</figcaption>
+              <figcaption><b>Tablet &amp; PC wide mode</b> (landscape &amp; portrait) — view tabs</figcaption>
             </figure>
-            <p class="sg-note">New view icons for <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b> — drawn bold and simple.</p>
+            <p class="sg-note">View icons for <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b> — bold, simple shapes that tell the views apart at a glance on any screen.</p>
           </div>
         </div>
 
@@ -540,7 +545,7 @@ manual: `
             <li><b>🎨 Bulk-fetch covers &amp; descriptions</b> — from volume 1 on, finds the cover and description that match each volume and fills them in. Only confident candidates are added automatically; when done, it lists the <b>succeeded volumes</b> and the <b>skipped/failed volumes</b>. Pick the lead volume at the top first and the rest are searched together based on that edition.</li>
             <li><b>✏️ Edit info</b> — change title · author · publisher · genre · ownership · platform · series grouping · volume count · rating · notes · comments · quotes. If the title contains &lsquo;vol. 3&rsquo;, the volume count is adjusted to match too.</li>
             <li>The <b>✕</b> in detail · edit · series windows returns you to exactly where you were, scroll position included. Detail → Edit info → ✕ returns to detail; ✕ from detail returns to the series.</li>
-            <li><b>✏️ Edit lead book · ☑ Delete selected · 🔀 Move/merge whole set</b> — edit straight from the lead-book card in the series window, delete the volumes you checked all at once, and move or merge the whole set into another set. If there is another edition with the same name, the target chips show the author (or publisher) after the name like <b>대망 · 야마오카 소하치</b>, and only the books of the edition you pick move. For books you haven't bought yet, just set ownership to <b>🛒 Wishlist</b>.</li>
+            <li><b>✏️ Edit lead book · ☑ Delete selected · 🔀 Move/merge whole set</b> — edit straight from the lead-book card in the series window, delete the volumes you checked together with <b>Delete selected</b>, and move or merge the whole set into another set. The button shows the range and count you are about to delete, like <b>Delete 26~58 · 32 books?</b>, and the toast at the bottom confirms it too: <b>Tap again to delete 26~58 (32 books)</b>. Tap once more to delete only the checked volumes; after a moment the button switches back. If there is another edition with the same name, the target chips show the author (or publisher) after the name like <b>대망 · 야마오카 소하치</b>, and only the books of the edition you pick move. For books you haven't bought yet, just set ownership to <b>🛒 Wishlist</b>.</li>
           </ul>
           <div class="shot-gallery">
             <figure class="sg-phone">
@@ -549,9 +554,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="Series window on a tablet — the volume list with ▲▼ volume steppers and ✓ read badges spreads out on one screen."></div>
-              <figcaption><b>Tablet &amp; PC mode</b> (landscape &amp; portrait)</figcaption>
+              <figcaption><b>Tablet &amp; PC wide mode</b> (landscape &amp; portrait)</figcaption>
             </figure>
-            <p class="sg-note">Open it on any device — <b>the features are 100% the same</b>; only the screen size adjusts to fit you comfortably.</p>
+            <p class="sg-note">Whatever device you use, <b>the features are the same</b> — it opens in <b>the most comfortable layout</b> for your screen.</p>
           </div>
         </div>
 
@@ -581,7 +586,7 @@ manual: `
             </article>
             <article class="card">
               <h3>💾 Backup / restore</h3>
-              <p>Export your whole library as one <b>backup ZIP</b> file and roll back with it. Before restoring, the current library is automatically kept once more. <b>☁️ Google Drive backup</b> is being connected.</p>
+              <p>Export your whole library as one <b>backup ZIP</b> file and roll back to it anytime. Before restoring, the current library is automatically kept once more. <b>☁️ Google Drive backup</b> is in preparation.</p>
             </article>
             <article class="card">
               <h3>🔧 Advanced options — Google Books API key (optional · BYOK)</h3>
@@ -589,7 +594,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 Info</h3>
-              <p>Check the app name and version (<b>latest v1.0.9</b>), the edition you're using (Full · Lite), bibliographic sources, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
+              <p>Check the app name and version (<b>latest v1.0.10</b>), the edition you're using (Full · Lite), where book details come from, and links to the <b>Privacy Policy</b> and <b>Terms of Service</b>.</p>
             </article>
           </div>
           <p class="small-note">You can also close the window with the <b>✕</b> button at its top right.</p>
@@ -606,21 +611,56 @@ manual: `
           </ul>
         </div>
 
+        <div class="manual-sec" id="sec-hall">
+          <h2>🏆 Hall of Fame · 💡 Fun Facts</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>🏆 Hall of Fame</h3>
+              <ul>
+                <li>Every book you add and finish unlocks one of 24 trophies. The number chip on the <b>🏆 Hall of Fame</b> button at the top shows how many you've collected so far. (e.g. 19/24)</li>
+                <li>In the window you can sort them by <b>All · Earned first · Progress · By category</b>, and tap an earned trophy to set it as your displayed title.</li>
+                <li>Hidden trophies you haven't earned yet stay masked as <b>???</b> — tap one to see its condition.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>💡 Fun Facts</h3>
+              <ul>
+                <li>Fifty little stories wait behind the books. Add one of those books to your library and its bulb lights up — tap a lit bulb to read the story.</li>
+                <li>Tap a dim bulb to see a hint: its genre and year. The title and author stay masked as <b>???</b>.</li>
+                <li>The number chip on the <b>💡</b> button at the top counts the stories you've found. (e.g. 25/50)</li>
+                <li>You can also open it right from the book detail window or info panel with <b>💡 View fun fact</b>.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callout cyan" style="margin-top:16px">
+            <b>🔴 NEW badge</b> — When you earn a new trophy or unlock a new fun fact, a red <b>NEW</b> badge sits at the top right of the number chip on the 🏆 · 💡 buttons. Even if you miss the banner or toast, it stays until you open the window, check, and close it — and new items inside the window get a small <b>NEW</b> tag too.
+          </div>
+        </div>
+
         <div class="manual-sec" id="sec-data">
           <h2>💾 Storage · data · backup</h2>
           <ul>
-            <li><b>Where it's stored</b> — library data is stored only on your device. The book database and cover image files are kept in the app storage of your phone · tablet · PC, and no account signup or login is needed. On PC, you can choose any folder in the save-location window; on Android, backups are saved in My Files → Documents → My Library for Book/. Choosing a folder on Android and the share sheet are coming in a future update.</li>
-            <li><b>External lookups</b> — when searching books · covers · descriptions, the title · author · ISBN you enter is sent to Open Library · Japan's National Diet Library (NDL) · openBD. Google Books is searched together only when you add a free API key. Your notes and comments never leave the device.</li>
-            <li><b>Cover loading</b> — covers aren't loaded all at once but as they come into view. Oversized covers are shrunk automatically so they show quickly. Covers you've seen once can be saved in the cover device cache and shown right away next time.</li>
+            <li><b>Where it's stored</b> — library data is stored only on your device. Book details and cover image files are kept in the app storage of your phone · tablet · PC, and no account signup or login is needed. On PC, you can choose any folder in the save-location window; on Android, backups are saved in My Files → Documents → My Library for Book/.</li>
+            <li><b>Fetching book details</b> — when searching books · covers · descriptions, the title · author · ISBN you enter is sent to Open Library · Japan's National Diet Library (NDL) · openBD for results. Google Books is searched together only when you add a free API key. Your notes and comments never leave the device.</li>
+            <li><b>Cover loading</b> — covers load one by one as they come into view. Oversized covers are shrunk automatically so they show quickly, and covers you've seen once are saved on the device and shown right away next time.</li>
             <li><b>Backup · restore</b> — in ⚙️ Settings → 💾 Backup / restore, export the whole library as one <b>backup ZIP</b> file and roll back to it anytime. Before restoring, the current library is automatically kept once more, and if the file is damaged or in the wrong format, it stops without touching your library. <b>Google Drive backup</b> is in preparation.</li>
             <li><b>Without internet</b> — your saved library and covers open even without internet. Searching for new books and automatically fetching covers · descriptions need internet.</li>
           </ul>
           <div class="callout">
             <b>Switching devices? Back up first.</b> Since your library is stored on the device, before moving to a new phone or PC, export a <b>backup ZIP</b> from ⚙️ Settings → 💾 Backup / restore. Restore that file on the new device and books · covers · notes · reading records move over intact.
           </div>
-        </div>
 
-        <p class="manual-teaser">💡 Some books may be hiding a little fun fact once you add them to your shelf.</p>`,
+          <figure class="manual-video">
+            <div class="video-frame">
+              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
+                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                Your browser can’t play this video. <a href="assets/videos/t1_backup_restore.mp4">Download the video file</a>
+              </video>
+            </div>
+            <figcaption><b>🎬 Watch it on video — Backup &amp; Restore (0:35)</b>Export a backup ZIP in Settings and load it back on a new device, start to finish.</figcaption>
+          </figure>
+        </div>
+`,
 
 qna: `
         <div class="page-head">
@@ -660,7 +700,7 @@ qna: `
           <details class="qa">
             <summary>Is there any copyright issue with showing covers and descriptions?</summary>
             <div class="qa-body">
-              <p>These are <b>bibliographic details (cover · title · author · description)</b> published by publishers and bookstores, shown for the purpose of organizing your own personal library. The app does not store or provide the body text of books.</p>
+              <p>These are <b>book details (cover · title · author · description)</b> published by publishers and bookstores, shown for the purpose of organizing your own personal library. The app does not store or provide the body text of books.</p>
               <p>Rights in cover images and descriptions belong to each publisher and rights holder. The app is not a service that lets someone who hasn't bought a book read its content.</p>
             </div>
           </details>
@@ -703,6 +743,103 @@ qna: `
               <p>Write it on the <a href="#/bug" style="color:var(--link);font-weight:700">🐞 Bug report</a> page and send it whichever way is easiest — <b>Send by email</b>, <b>Copy contents</b>, or <b>GitHub issue</b>. We'll be sure to check what you send for the next update.</p>
             </div>
           </details>
-        </div>`
+        </div>`,
 
+updates: `
+        <div class="page-head">
+          <span class="eyebrow">📰 Updates</span>
+          <h1 id="title-updates">What's new, <em>version by version.</em></h1>
+          <p class="lead">Every feature and change newly added to My Library for Book, gathered by version. To check the version you're using, open <b>⚙️ Settings → 📄 Info</b>.</p>
+          <div class="dn-meta">
+            <span class="pill gold">Latest version v1.0.10</span>
+            <span class="pill cyan">Updated 2027-01-02</span>
+          </div>
+        </div>
+
+        <nav class="toc" aria-label="Updates contents">
+          <button type="button" data-scroll="up-latest">🆕 Latest update</button>
+          <button type="button" data-scroll="up-timeline">🕰️ Earlier updates</button>
+        </nav>
+
+        <div class="dn-sec" id="up-latest">
+          <span class="kicker">LATEST UPDATE</span>
+          <h2>🆕 v1.0.10 — Nothing missed, nothing deleted by mistake</h2>
+          <p class="dn-intro">2027-01-02 · So you never miss a new trophy or fun fact — and get one more clear check before deleting.</p>
+          <div class="dn-arch-grid">
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill gold">🏆 Hall of Fame</span><span class="pill cyan">💡 Fun Facts</span></div>
+              <h3>A red <code>NEW</code> badge on the number chip</h3>
+              <p>When you earn a new trophy or unlock a fun fact, a red <b>NEW</b> badge appears at the top right of the number chip on the 🏆 · 💡 buttons at the top. Even if you miss the unlock banner or toast, it stays until you open the window, check it, and close it — and each new item inside the window gets a small <b>NEW</b> tag too. On first launch, past records don't pop up as new.</p>
+            </article>
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill cyan">☑ Delete selected</span></div>
+              <h3>See the range and count before you delete</h3>
+              <p>When you delete checked volumes in a set, the button shows the range and count, like <b>Delete 26~58 · 32 books?</b>, and the toast at the bottom says <b>Tap again to delete 26~58 (32 books)</b>. Tap once more to delete only the checked volumes; after a moment the button switches back.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="dn-sec" id="up-timeline">
+          <span class="kicker">RELEASE NOTES</span>
+          <h2>🕰️ Earlier updates</h2>
+          <p class="dn-intro">What changed in recent versions, newest first.</p>
+          <div class="dn-timeline">
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.9</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>Three tools to tidy a set in one go</h3>
+              <ul>
+                <li><b>🔢 Sort by title number</b> — one tap reads the volume number in each title and puts them in order from volume 1. It recognises numbers like <b>대망 13</b> · <b>Vol. 3</b> · <b>#12</b> · <b>신의 물방울 1.5권</b>, and isn't fooled by numbers in the series name (1984 · 20th Century Boys).</li>
+                <li><b>✏️ Edit selected</b> — change the genre · author · publisher · ownership · platform of the checked volumes all at once.</li>
+                <li><b>≡ Group drag</b> — drag several checked volumes together as one block; they are renumbered 1, 2, 3… right away, and one tap of Undo puts them back.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.8</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>Same name, different editions — handled · find covers on Google Images</h3>
+              <ul>
+                <li><b>Move between editions with the same name</b> — even when the name matches, like 《대망》, you can pick each edition by author · publisher and move books separately.</li>
+                <li><b>🔎 Find on Google Images</b> — from Change cover and the set cover window, one tap opens a Google Images search so you can pick the cover you want.</li>
+                <li>The set's <b>Delete selected (N)</b> button now shows only the number of volumes you have checked.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.7</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>Neater screens on your phone</h3>
+              <ul>
+                <li>On phones, the 👑 crown badge now takes a full line of its own so it never crowds a long title.</li>
+                <li>In the volume list, the <b>✓ Read · 🗑 · ★ rating</b> columns now sit in the same place on every row.</li>
+                <li>When moving books with Pick → Move · Copy, the author · publisher follow the target edition so another edition with the same name never gets mixed in.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.6</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>Same name, different book — editions kept apart</h3>
+              <ul>
+                <li>Books with a different series name · author · publisher now get their own set card even when the title matches. If 《대망》 has two editions by different authors, you'll see two cards.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.5</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>💡 Fun Facts — add the book and its bulb lights up</h3>
+              <ul>
+                <li>Meet <b>50 fun facts</b> tied to the books in your library. Tap a lit bulb to read the story; tap a dim one to see a genre · year hint.</li>
+                <li>Open the <b>📘 Detailed manual (obaya.co.kr)</b> right from Settings.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.4</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>💡 Fun Facts debut</h3>
+              <ul>
+                <li>Little stories behind 50 classic works are now linked to your library.</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.3</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>Five views got a new look</h3>
+              <ul>
+                <li>New bold, simple icons for the five views: <b>3D Gallery · Shelf · List · Hardcover 1 · Hardcover 2</b>.</li>
+              </ul>
+            </article>
+          </div>
+        </div>`
 };

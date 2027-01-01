@@ -45,7 +45,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="8.4" y="3.4" width="7.2" height="17.2" rx="1.5" fill="currentColor"/><path d="M6.5 4.4 2.9 7.2v9.6l3.6 2.8z" fill="currentColor"/><path d="M17.5 4.4l3.6 2.8v9.6l-3.6 2.8z" fill="currentColor"/></svg></span>
               <h3>五种视图</h3>
-              <p>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2 — 五种视图。可以按当天的心情和屏幕随时换一种书斋的样子。</p>
+              <p>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2，五种视图。可以按当天的心情和屏幕挑一种书斋的样子。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🌐</span>
@@ -55,7 +55,7 @@ about: `
             <article class="card">
               <span class="card-ico" aria-hidden="true">📚</span>
               <h3>套装 · 系列管理</h3>
-              <p>同一系列会自动归为一组。拖动 ≡ 手柄调整顺序，1、2、3… 卷号马上重新编号；已经有的卷会跳过，从下一卷接着添加。可以直接在主书卡片上修改，只删除勾选的卷，也可以把整套并入另一套。即使书名相同，作者·出版社不同的版本也会分开，用 <b>🔢 按书名数字排序</b> · <b>✏️ 批量修改所选</b> · <b>≡ 整组拖动</b> 一次整理套装。</p>
+              <p>同一系列会自动归为一组。拖动 ≡ 手柄调整顺序，1、2、3… 卷号马上重新编号；已经有的卷会跳过，从下一卷接着添加。<b>🔢 按书名数字排序</b> 点一下就能按卷数排好，<b>✏️ 批量修改所选</b> 一次修改勾选各卷的信息，<b>≡ 整组拖动</b> 可以把几卷一起搬动。即使书名相同，作者·出版社不同的版本也会分开。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🛒</span>
@@ -69,8 +69,13 @@ about: `
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🏆</span>
-              <h3>奖杯 · 荣誉殿堂</h3>
-              <p>登记和读完的书越多，就会逐个解锁不同等级的奖杯和称号。在顶部的 🏆 荣誉殿堂里，可以按 全部 · 获得顺序 · 进度 · 分类 查看收集到的奖杯，并把喜欢的奖杯设为展示称号。</p>
+              <h3>奖杯 · 名人堂</h3>
+              <p>登记和读完的书越多，就会逐个解锁 24 种奖杯和称号。在顶部的 🏆 名人堂里，可以按 全部 · 获得顺序 · 进度 · 分类 查看收集到的奖杯，并把喜欢的奖杯设为展示称号。获得新奖杯时，数字标签上会出现红色 <b>NEW</b> 徽章。</p>
+            </article>
+            <article class="card">
+              <span class="card-ico" aria-hidden="true">💡</span>
+              <h3>书籍冷知识</h3>
+              <p>书斋里的书背后藏着 50 条趣味小故事。把书放进来，灯泡就会亮起，点击亮起的灯泡就能读故事。点熄灭的灯泡可以看提示；发现了新冷知识时，💡 按钮上会出现红色 <b>NEW</b> 徽章。</p>
             </article>
             <article class="card">
               <span class="card-ico" aria-hidden="true">🎬</span>
@@ -113,7 +118,7 @@ about: `
         <div class="block" id="sec-taste">
           <span class="kicker">MY OWN TASTE</span>
           <h2>跳出书店框架，<em>真正属于你的书架</em></h2>
-          <p class="lead">支持自由上传自制封面或喜欢的照片！</p>
+          <p class="lead">自制封面、喜欢的照片，都可以自由放上你的书。</p>
           <div class="collage-grid">
             <figure>
               <img src="assets/shots/promo_collage_01_detective.jpg" width="400" height="600" loading="lazy" alt="推理杰作选拼贴封面 — 血字的研究 · 巴斯克维尔的猎犬 · 福尔摩斯冒险史 · 四签名 · 怪盗绅士鲁邦">
@@ -143,7 +148,7 @@ about: `
               <figcaption>西游记 — 한국어 · English · 日本語 · 中文</figcaption>
             </figure>
           </div>
-          <div class="callout cyan" style="margin-top:18px"><b>套装里的 <code>📚 卷别封面</code> 一键选择</b> — 在系列代表封面窗口点一下卷别封面，代表封面就会换掉。跨多个平台的套装用 <b><code>XX 等N处</code></b> 徽章一眼看清，视图有 <b>3D画廊 · 书架 · 列表 · 精装本 1·2</b> 五种。</div>
+          <div class="callout cyan" style="margin-top:18px"><b>套装代表封面，从 <code>📚 卷别封面</code> 一点就换</b> — 在系列代表封面窗口里点一下想要的卷封面，它就成了套装代表封面。跨多个平台的套装，看卡片上的 <b><code>YES24 等1处</code></b> 这样的小标就能一眼知道。</div>
           <p class="small-note" style="margin-top:10px">上面的四张拼贴封面都是自行绘制的公有领域（版权已过期）作品示例封面。在自己的书斋里，也可以直接上传封面，或换成喜欢的照片、图片 URL。</p>
         </div>
 
@@ -189,7 +194,7 @@ about: `
             </article>
           </div>
           <div class="callout" style="margin-top:18px">
-            <b>目前只专注于 My Library for Book 一个，正在准备正式 v1.0 发布。</b>其余系列会依次推出。 &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
+            <b>目前只专注于 My Library for Book 一个，正在准备正式发布。</b>其余系列会依次推出。 &mdash; My Library for Music · Movie · Game · Model Kit · Coming Soon © 2027 OBAYA
           </div>
         </div>
 
@@ -203,7 +208,7 @@ about: `
             </article>
             <article class="card">
               <h3>📖 电子书和纸质书混在一起的人</h3>
-              <p>E-Book · PDF · 纸质书，不管在哪里买的，你的书都聚在同一个书斋里。RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · 教保文库 · Aladin · Vflat 等正在使用的平台也会一并标出。</p>
+              <p>E-Book · PDF · 纸质书，不管在哪里买的，你的书都聚在同一个书斋里。RIDI Books · YES24 · KakaoPage · Naver Series · Millie's Library · 教保文库 · Aladin · Vflat 等正在使用的平台也会一并标出。再买同一本书之前，先在自己的书斋里确认一下吧。</p>
             </article>
             <article class="card">
               <h3>📚 收集系列的人</h3>
@@ -214,7 +219,7 @@ about: `
               <p>把重读了几次一次次累积起来，给读得最多的书戴上王冠，好好炫耀一下。</p>
             </article>
           </div>
-          <p class="small-note">策划 · 开发：OBAYA · 最新预览 v1.0.9 · 正在做正式发布前最后的打磨。正式 v1.0 发布消息会最先在本网站告诉大家。</p>
+          <p class="small-note">策划 · 开发：OBAYA · 最新版本 v1.0.10 · 正在准备正式发布。发布消息会最先在本网站告诉大家。</p>
         </div>`,
 
 tutorial: `
@@ -242,8 +247,7 @@ tutorial: `
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#1</span><span class="video-len">⏱ 0:35</span></div>
                 <h3>备份 · 恢复</h3>
-                <p>在设置中导出备份 ZIP、确认保存位置，再到空的设备上重新载入，12 本书 · 13 张封面原样回归的 <b>35 秒</b>。</p>
-                <p class="video-note">Android 的文件夹选择窗口将在后续更新（v1.1）中加入。</p>
+                <p>在设置中导出备份 ZIP、确认保存位置，再到空的新设备上重新载入那个文件，12 本书 · 13 张封面原样回归的整个过程，用 <b>35 秒</b> 说完。</p>
               </div>
             </article>
             <article class="video-card">
@@ -299,7 +303,7 @@ tutorial: `
               </div>
             </article>
           </div>
-          <p class="video-foot">全部取自真实应用画面 · 无声音（仅画面字幕）· 应用界面语言为韩语。</p>
+          <p class="video-foot">全部取自真实应用画面，无声音，用画面字幕说明。 · 应用界面语言为韩语。</p>
         </section>
 
         <div class="tut-cta">
@@ -328,6 +332,7 @@ manual: `
           <button type="button" data-scroll="sec-series">📚 系列 · 套装</button>
           <button type="button" data-scroll="sec-settings">⚙️ 设置</button>
           <button type="button" data-scroll="sec-read">👑 读毕 · 影视化</button>
+          <button type="button" data-scroll="sec-hall">🏆 名人堂 · 💡 书籍冷知识</button>
           <button type="button" data-scroll="sec-data">💾 保存 · 备份</button>
         </nav>
 
@@ -395,9 +400,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/mode-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板横屏下的 3D画廊 视图 — 宽阔的展示区右侧是双栏信息面板，显示书籍信息和按钮。"></div>
-              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+              <figcaption><b>平板 · 电脑宽屏模式</b>（支持横竖屏）</figcaption>
             </figure>
-            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+            <p class="sg-note">不管用什么设备，<b>功能都一样</b>，会按屏幕大小以<b>最舒服的布局</b>打开。</p>
           </div>
         </div>
 
@@ -417,7 +422,7 @@ manual: `
               <h3>更换封面 · 简介</h3>
               <ul>
                 <li>打开书后，在 <b>✏️ 修改信息</b> 的 <b>更换封面</b> 里，选方便的方式更换封面：<b>🔍 重新搜索</b> · <b>🖼️ 照片</b> · <b>🔗 URL</b>。</li>
-                <li><b>🔎 在谷歌图片中查找</b> — 在更换封面和 <b>✏️ 系列代表封面·标题</b> 窗口里，点一下按钮就打开谷歌图片搜索，挑选喜欢的封面。应用不抓取外部页面，只打开搜索地址，安全可靠 —— 找到的图片用 <b>🖼️ 照片</b>上传或 <b>🔗 URL</b> 添加。（PC·单机应用会直接在浏览器中打开，迷你应用会复制搜索地址，粘贴到浏览器中打开即可。）</li>
+                <li><b>🔎 在谷歌图片中查找</b> — 在更换封面和 <b>✏️ 系列代表封面·标题</b> 窗口里，点一下按钮就打开谷歌图片搜索，挑选喜欢的封面。找到的图片用 <b>🖼️ 照片</b>上传或 <b>🔗 URL</b> 添加。PC 上会在新窗口直接打开，手机上会复制搜索地址，粘贴到浏览器里打开即可。</li>
                 <li>详情面板里的简介点<b>展开</b>可以看全；如果是空的，点<b>重新获取简介</b>再找一次。</li>
                 <li>套装的封面和简介，可以在下面 <b>📚 系列 · 套装</b> 的 <b>🎨 批量获取封面 &amp; 简介</b> 里从第 1 卷起依次填入。</li>
               </ul>
@@ -461,9 +466,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/filter-tablet.jpg" width="1100" height="688" loading="lazy" alt="在平板上展开的筛选 — 五行筛选标签一目了然，“小说”已被选中。"></div>
-              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+              <figcaption><b>平板 · 电脑宽屏模式</b>（支持横竖屏）</figcaption>
             </figure>
-            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+            <p class="sg-note">不管用什么设备，<b>功能都一样</b>，会按屏幕大小以<b>最舒服的布局</b>打开。</p>
           </div>
         </div>
 
@@ -511,13 +516,13 @@ manual: `
           <div class="shot-gallery" style="margin-top:18px">
             <figure class="sg-phone">
               <div class="phone"><img src="assets/shots/v103_icons_phone.png" width="780" height="1688" loading="lazy" alt="手机的显示方式弹出菜单 — 3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2，五种视图的新图标和名称。"></div>
-              <figcaption><b>单手手机模式</b> — 五种视图新图标</figcaption>
+              <figcaption><b>单手手机模式</b>（竖屏） — 五种视图</figcaption>
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/v103_icons_tablet.png" width="2048" height="1280" loading="lazy" alt="平板横屏的视图标签 — 3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2，五种新图标和3D画廊画面。"></div>
-              <figcaption><b>平板·电脑模式</b> — 五种视图标签</figcaption>
+              <figcaption><b>平板 · 电脑宽屏模式</b>（支持横竖屏） — 视图标签</figcaption>
             </figure>
-            <p class="sg-note">视图图标 <b>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2</b> — 用粗而简单的图形重新绘制。</p>
+            <p class="sg-note">视图图标 <b>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2</b> — 粗而简单的图形，在任何屏幕上都能一眼分辨。</p>
           </div>
         </div>
 
@@ -540,7 +545,7 @@ manual: `
             <li><b>🎨 批量获取封面 &amp; 简介</b> — 从第 1 卷起依次查找与各卷相符的封面和简介并填入。只自动填入有把握的候选；完成后整理显示<b>成功的卷</b>和<b>跳过/失败的卷</b>。先把最上面的主卷选好，就会以那个版本为基准一起查找其余各卷。</li>
             <li><b>✏️ 修改信息</b> — 修改书名 · 作者 · 出版社 · 分类 · 收藏 · 平台 · 系列归组 · 卷数 · 星级 · 笔记 · 评语 · 摘录。书名里有 &lsquo;3卷&rsquo; 时，也会顺便对上卷数。</li>
             <li>详情 · 修改 · 系列窗口的 <b>✕</b> 会回到原来的位置和滚动位置。详情 → 修改信息 → ✕ 回到详情，在详情点 ✕ 回到系列。</li>
-            <li><b>✏️ 修改主书 · ☑ 删除所选 · 🔀 整套移动/合并</b> — 在系列窗口的主书卡片上直接修改，用复选框勾选的卷一次删除，也能把整套移到另一套或合并进去。如果有同名的其他版本，目标标签会像 <b>대망 · 야마오카 소하치</b> 一样附上作者（或出版社），只移动所选版本的卷。还没买的书，把收藏类型设为 <b>🛒 心愿单</b> 就行。</li>
+            <li><b>✏️ 修改主书 · ☑ 删除所选 · 🔀 整套移动/合并</b> — 在系列窗口的主书卡片上直接修改，用复选框勾选的卷可以用<b>删除所选</b>一次删掉。按钮会像 <b>删除 26~58 · 32 本？</b> 一样显示要删除的范围和本数，底部的提示也会写明 <b>再点一次将删除第 26~58 卷（共 32 本）</b>。再点一次就只删除勾选的卷，过一会儿按钮会恢复原样。也能把整套移到另一套或合并进去。如果有同名的其他版本，目标标签会像 <b>대망 · 야마오카 소하치</b> 一样附上作者（或出版社），只移动所选版本的卷。还没买的书，把收藏类型设为 <b>🛒 心愿单</b> 就行。</li>
           </ul>
           <div class="shot-gallery">
             <figure class="sg-phone">
@@ -549,9 +554,9 @@ manual: `
             </figure>
             <figure class="sg-wide">
               <div class="photo-frame"><img src="assets/shots/series-tablet.jpg" width="1100" height="688" loading="lazy" alt="平板上的系列窗口 — 带卷号▲▼步进器和 ✓已读 标记的卷列表在同一屏展开。"></div>
-              <figcaption><b>平板·电脑模式</b> （支持横竖屏）</figcaption>
+              <figcaption><b>平板 · 电脑宽屏模式</b>（支持横竖屏）</figcaption>
             </figure>
-            <p class="sg-note">无论用哪种设备打开，<b>功能都100%相同</b>，只是界面会随屏幕大小贴心调整。</p>
+            <p class="sg-note">不管用什么设备，<b>功能都一样</b>，会按屏幕大小以<b>最舒服的布局</b>打开。</p>
           </div>
         </div>
 
@@ -581,7 +586,7 @@ manual: `
             </article>
             <article class="card">
               <h3>💾 备份 / 恢复</h3>
-              <p>把整个书斋导出为一个<b>备份 ZIP</b> 文件，并用它还原。恢复前会自动再保存一次当前书斋。<b>☁️ Google Drive 备份</b>正在准备接入。</p>
+              <p>把整个书斋导出为一个<b>备份 ZIP</b> 文件，随时可以用它还原。恢复前会自动再保存一次当前书斋。<b>☁️ Google Drive 备份</b>正在准备中。</p>
             </article>
             <article class="card">
               <h3>🔧 高级选项 — Google Books API 密钥（可选 · BYOK）</h3>
@@ -589,7 +594,7 @@ manual: `
             </article>
             <article class="card">
               <h3>📄 信息</h3>
-              <p>可以查看应用名称和版本（<b>最新 v1.0.9</b>）、正在使用的版本（Full · Lite）、书目来源，以及<b>隐私政策</b> · <b>使用条款</b>链接。</p>
+              <p>可以查看应用名称和版本（<b>最新 v1.0.10</b>）、正在使用的版本（Full · Lite）、书籍信息来源，以及<b>隐私政策</b> · <b>使用条款</b>链接。</p>
             </article>
           </div>
           <p class="small-note">点设置窗口右上角的 <b>✕</b> 关闭按钮也能关闭。</p>
@@ -606,21 +611,56 @@ manual: `
           </ul>
         </div>
 
+        <div class="manual-sec" id="sec-hall">
+          <h2>🏆 名人堂 · 💡 书籍冷知识</h2>
+          <div class="grid g2">
+            <article class="card">
+              <h3>🏆 名人堂</h3>
+              <ul>
+                <li>登记并读完的书越多，24 种奖杯就会一个个解锁。顶部 <b>🏆 名人堂</b> 按钮上的数字标签会显示到目前为止收集的数量。（例：19/24）</li>
+                <li>在窗口里可以按 <b>全部 · 获得顺序 · 进度 · 分类</b> 查看，点击已获得的奖杯就能设为展示称号。</li>
+                <li>还没获得的隐藏奖杯会显示为 <b>???</b>，点一下即可查看条件。</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>💡 书籍冷知识</h3>
+              <ul>
+                <li>里面装着 50 本书背后的趣味故事。把那些书加入书斋，灯泡就会亮起，点击亮起的灯泡就能读故事。</li>
+                <li>点熄灭的灯泡可以看分类和年份提示，书名和作者显示为 <b>???</b>。</li>
+                <li>顶部 <b>💡</b> 按钮上的数字标签是已发现的故事数。（例：25/50）</li>
+                <li>在书籍详情窗口或信息面板里，也可以用 <b>💡 查看冷知识</b> 直接打开。</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callout cyan" style="margin-top:16px">
+            <b>🔴 NEW 徽章</b> — 获得新奖杯或解锁新冷知识时，🏆 · 💡 按钮的数字标签右上角会出现红色 <b>NEW</b> 徽章。就算错过了横幅或提示，它也会一直保留到打开窗口确认并关闭为止；窗口里的新条目也会带上小小的 <b>NEW</b> 标签。
+          </div>
+        </div>
+
         <div class="manual-sec" id="sec-data">
           <h2>💾 保存 · 数据 · 备份</h2>
           <ul>
-            <li><b>保存位置</b> — 书斋数据只保存在设备里。书籍信息数据库和封面图片文件存放在你的手机 · 平板 · PC 的应用存储空间里，不需要注册账号或登录。PC 可以在保存位置选择窗口中选择想要的文件夹，Android 会保存到我的文件 → 文档 → My Library for Book/ 文件夹。Android 的文件夹选择 · 分享面板将在后续更新中加入。</li>
-            <li><b>外部查询</b> — 查找书籍 · 封面 · 简介时，把输入的书名 · 作者 · ISBN 发送到 Open Library · 日本国立国会图书馆（NDL）· openBD。Google Books 只在填入免费 API 密钥时一起查找。你的笔记和评语不会离开设备。</li>
-            <li><b>封面加载</b> — 封面不会一次全部加载，而是看到哪里加载到哪里。过大的封面会自动缩小，显示更快。看过的封面可以存进封面设备缓存，下次马上显示。</li>
+            <li><b>保存位置</b> — 书斋数据只保存在设备里。书籍信息和封面图片文件存放在你的手机 · 平板 · PC 的应用存储空间里，不需要注册账号或登录。PC 可以在保存位置选择窗口中选择想要的文件夹，Android 会保存到我的文件 → 文档 → My Library for Book/ 文件夹。</li>
+            <li><b>读取书籍信息</b> — 查找书籍 · 封面 · 简介时，把输入的书名 · 作者 · ISBN 发送到 Open Library · 日本国立国会图书馆（NDL）· openBD 并接收结果。Google Books 只在填入免费 API 密钥时一起查找。你的笔记和评语不会离开设备。</li>
+            <li><b>封面加载</b> — 封面看到哪里加载到哪里，一张一张读取。过大的封面会自动缩小，显示更快；看过的封面会保存在设备上，下次马上显示。</li>
             <li><b>备份 · 恢复</b> — 在 ⚙️ 设置 → 💾 备份 / 恢复 里，把整个书斋导出为一个<b>备份 ZIP</b> 文件，随时可以还原。恢复前会自动再保存一次当前书斋；如果文件损坏或格式不符，会不动书斋直接停下。<b>Google Drive 备份</b>正在准备中。</li>
             <li><b>没有网络时</b> — 已经保存的书斋和封面没有网络也能打开。搜索新书、自动查询封面 · 简介需要网络。</li>
           </ul>
           <div class="callout">
             <b>换设备时先备份。</b> 书斋保存在设备里，所以在换到新手机或 PC 之前，请在 ⚙️ 设置 → 💾 备份 / 恢复 里导出<b>备份 ZIP</b>。在新设备上恢复那个文件，书籍 · 封面 · 笔记 · 读毕记录都会原样搬过去。
           </div>
-        </div>
 
-        <p class="manual-teaser">💡 有些书放进书架后，也许会藏着一点有趣的书籍冷知识。</p>`,
+          <figure class="manual-video">
+            <div class="video-frame">
+              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
+                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
+                此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore.mp4">下载视频文件</a>
+              </video>
+            </div>
+            <figcaption><b>🎬 看视频 — 备份 · 恢复（0:35）</b>在设置里导出备份 ZIP，再到新设备重新载入的整个过程都录了下来。</figcaption>
+          </figure>
+        </div>
+`,
 
 qna: `
         <div class="page-head">
@@ -660,7 +700,7 @@ qna: `
           <details class="qa">
             <summary>显示封面 · 简介不会有版权问题吗？</summary>
             <div class="qa-body">
-              <p>这些是出版社和书店公开的<b>书目信息（封面 · 书名 · 作者 · 简介）</b>，目的是整理自己的个人书斋。应用不会保存或提供书籍的正文。</p>
+              <p>这些是出版社和书店公开的<b>书籍信息（封面 · 书名 · 作者 · 简介）</b>，目的是整理自己的个人书斋。应用不会保存或提供书籍的正文。</p>
               <p>封面图片和简介的权利属于各家出版社 · 权利人。本应用不是让没有买书的人阅读内容的服务。</p>
             </div>
           </details>
@@ -703,6 +743,103 @@ qna: `
               <p>在 <a href="#/bug" style="color:var(--link);font-weight:700">🐞 问题反馈</a> 页面写下内容，用<b>发送邮件</b> · <b>复制内容</b> · <b>GitHub Issue</b> 中方便的方式发给我们。你发来的内容我们一定会在下次更新时确认。</p>
             </div>
           </details>
-        </div>`
+        </div>`,
 
+updates: `
+        <div class="page-head">
+          <span class="eyebrow">📰 更新动态</span>
+          <h1 id="title-updates">新的变化，<em>按版本一览。</em></h1>
+          <p class="lead">这里按版本整理了 My Library for Book 新加入的功能和变化。想查看正在使用的应用版本，请打开 <b>⚙️ 设置 → 📄 信息</b>。</p>
+          <div class="dn-meta">
+            <span class="pill gold">最新版本 v1.0.10</span>
+            <span class="pill cyan">2027-01-02 更新</span>
+          </div>
+        </div>
+
+        <nav class="toc" aria-label="更新动态目录">
+          <button type="button" data-scroll="up-latest">🆕 最新更新</button>
+          <button type="button" data-scroll="up-timeline">🕰️ 往期更新</button>
+        </nav>
+
+        <div class="dn-sec" id="up-latest">
+          <span class="kicker">LATEST UPDATE</span>
+          <h2>🆕 v1.0.10 — 不错过，也不误删</h2>
+          <p class="dn-intro">2027-01-02 · 为了不错过新获得的奖杯和冷知识，也为了删除前再多确认一次，做了这次打磨。</p>
+          <div class="dn-arch-grid">
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill gold">🏆 名人堂</span><span class="pill cyan">💡 书籍冷知识</span></div>
+              <h3>数字标签右上角的红色 <code>NEW</code> 徽章</h3>
+              <p>获得新奖杯或解锁新冷知识时，顶部 🏆 · 💡 按钮的数字标签右上角会出现红色 <b>NEW</b> 徽章。就算错过了成就横幅或提示，也会一直保留到打开窗口确认并关闭为止；窗口里的新条目也会带上小小的 <b>NEW</b> 标签。首次启动时，以往的记录不会像新消息一样弹出。</p>
+            </article>
+            <article class="card dn-arch">
+              <div class="dn-tags"><span class="pill cyan">☑ 删除所选</span></div>
+              <h3>删除前一眼看清范围和本数</h3>
+              <p>删除套装里勾选的卷时，按钮会像 <b>删除 26~58 · 32 本？</b> 一样显示要删除的范围和本数，底部提示也会说明 <b>再点一次将删除第 26~58 卷（共 32 本）</b>。再点一次就只删除勾选的卷，过一会儿按钮会恢复原样。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="dn-sec" id="up-timeline">
+          <span class="kicker">RELEASE NOTES</span>
+          <h2>🕰️ 往期更新</h2>
+          <p class="dn-intro">最近几个版本的变化，按时间从新到旧排列。</p>
+          <div class="dn-timeline">
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.9</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>一次整理套装的三件工具</h3>
+              <ul>
+                <li><b>🔢 按书名数字排序</b> — 点一下按钮，读出书名里的卷数，从第 1 卷依次排好。能认出 <b>대망 13</b> · <b>Vol. 3</b> · <b>#12</b> · <b>신의 물방울 1.5권</b> 这样的数字，不会被系列名里的数字（1984 · 20世纪少年）骗到。</li>
+                <li><b>✏️ 批量修改所选</b> — 一次修改勾选各卷的分类 · 作者 · 出版社 · 收藏类型 · 平台。</li>
+                <li><b>≡ 整组拖动</b> — 把勾选的几卷作为一组拖动移动，卷号马上重新编为 1、2、3…，点一下撤销就能恢复原样。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.8</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>同名不同版也能轻松搬 · 在谷歌图片里找封面</h3>
+              <ul>
+                <li><b>移动同名不同版</b> — 像《대망》这样书名相同，但只要作者 · 出版社不同，就能分别选中、分别移动。</li>
+                <li><b>🔎 在谷歌图片中查找</b> — 在更换封面和系列代表封面窗口里，点一下按钮就打开谷歌图片搜索，挑选喜欢的封面。</li>
+                <li>套装的 <b>删除所选 (N)</b> 按钮现在只显示当前勾选的卷数。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.7</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>手机画面更整齐</h3>
+              <ul>
+                <li>手机上 👑 王冠徽章会独占一整行，不再和很长的书名挤在一起。</li>
+                <li>卷列表里的 <b>✓ 读毕 · 🗑 · ★ 评分</b> 栏，每一行都对齐在同一个位置。</li>
+                <li>用“暂存 → 移动 · 复制”搬书时，作者 · 出版社也会跟着目标版本对齐，同名不同版不会混在一起。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.6</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>同名不同书，各归各的 — 版本分开</h3>
+              <ul>
+                <li>系列名 · 作者 · 出版社不同的书，即使书名相同也会分成不同的套装卡片。比如《대망》按作者分成两个版本，就会有两张卡片。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.5</span><span class="dn-ver-date">2026-12-31</span></div>
+              <h3>💡 书籍冷知识 — 把书放进书斋，灯泡就会亮起</h3>
+              <ul>
+                <li>书斋里的书背后藏着 <b>50 条书籍冷知识</b>。点亮的灯泡可以读故事，熄灭的灯泡点一下可以看分类 · 年代提示。</li>
+                <li>在设置里可以直接打开 <b>📘 详细手册（obaya.co.kr）</b>。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.4</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>💡 书籍冷知识 首次登场</h3>
+              <ul>
+                <li>把 50 部古典文学背后的小故事和书斋连在了一起。</li>
+              </ul>
+            </article>
+            <article class="dn-ver">
+              <div class="dn-ver-head"><span class="dn-ver-badge">v1.0.3</span><span class="dn-ver-date">2026-12-30</span></div>
+              <h3>五种视图换了新装</h3>
+              <ul>
+                <li>把 <b>3D画廊 · 书架 · 列表 · 精装本 1 · 精装本 2</b> 五种视图的图标重新画成粗而简单的图形。</li>
+              </ul>
+            </article>
+          </div>
+        </div>`
 };

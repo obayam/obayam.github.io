@@ -9,16 +9,15 @@
 (function () {
   'use strict';
 
-  /* 'devnote'(개발자 노트)는 내부 아카이브 — 추후 일반 공개할 때 이 라우트만 별도 잠금 예정.
-     ([data-internal="true"] 가 붙은 탭·섹션만 잠그면 된다.) */
-  var ROUTES = ['about', 'tutorial', 'manual', 'qna', 'bug', 'devnote'];
+  /* 'updates'(업데이트 소식) — 버전별 릴리즈 노트. 예전 주소 #/devnote 도 같은 페이지로 안내한다. */
+  var ROUTES = ['about', 'tutorial', 'manual', 'qna', 'bug', 'updates'];
   var TITLES = {
     about: '어플소개',
     tutorial: '튜토리얼',
     manual: '매뉴얼',
     qna: 'QnA',
     bug: '버그리포트',
-    devnote: '개발자 노트'
+    updates: '업데이트 소식'
   };
   var COVER_TITLE = 'OBAYA · obaya.co.kr';
   var GATE_KEY = 'obaya_gate_open';
@@ -71,6 +70,7 @@
 
   function parseRoute() {
     var h = (location.hash || '').replace(/^#\/?/, '').split('?')[0];
+    if (h === 'devnote') h = 'updates'; /* 옛 주소 호환 */
     return ROUTES.indexOf(h) !== -1 ? h : null;
   }
 
@@ -284,7 +284,7 @@
   }
 
   /* ------------------------------------------------------------------
-     라우팅 (#/about #/tutorial #/manual #/qna #/bug #/devnote)
+     라우팅 (#/about #/tutorial #/manual #/qna #/bug #/updates)
      ------------------------------------------------------------------ */
   function handleHash() {
     if (!gateIsOpen()) {
@@ -583,7 +583,7 @@
     }
     openApp(startRoute);
   } else {
-    /* 해시 주소(#/about · #/devnote 등)로 직접 들어와도 공사중 화면을 지키고 해시를 조용히 지운다 */
+    /* 해시 주소(#/about · #/updates 등)로 직접 들어와도 공사중 화면을 지키고 해시를 조용히 지운다 */
     stripHash();
     document.body.classList.add('locked');
   }
