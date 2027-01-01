@@ -239,9 +239,10 @@ tutorial: `
           <div class="video-grid">
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
-                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                  このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore.mp4">動画ファイルをダウンロード</a>
+                <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
+                  <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_ja.vtt" srclang="ja" label="日本語" default>
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore_en.mp4">動画ファイルをダウンロード</a>
                 </video>
               </div>
               <div class="video-meta">
@@ -252,58 +253,62 @@ tutorial: `
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="検索 · フィルター — 31秒のチュートリアル動画">
-                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
-                  このブラウザでは動画を再生できません。<a href="assets/videos/t2_search_filter.mp4">動画ファイルをダウンロード</a>
+                <video data-vid="t2" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_en_poster.jpg" aria-label="検索 · フィルター — 32秒のチュートリアル動画">
+                  <source src="assets/videos/t2_search_filter_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t2_ja.vtt" srclang="ja" label="日本語" default>
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t2_search_filter_en.mp4">動画ファイルをダウンロード</a>
                 </video>
               </div>
               <div class="video-meta">
-                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:32</span></div>
                 <h3>検索 · フィルター</h3>
-                <p>フィルターを開いてジャンル「소설」と状態「미완독」で絞り込み、検索欄に「모비」と入力して『モビー・ディック』を見つける <b>31秒</b>。</p>
+                <p>フィルターを開いてジャンル「Novel」と状態「Unread」で絞り込み、検索欄に「Moby」と入力して『Moby-Dick』を見つける <b>32秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="本の登録 · 編集 — 33秒のチュートリアル動画">
-                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
-                  このブラウザでは動画を再生できません。<a href="assets/videos/t3_add_edit.mp4">動画ファイルをダウンロード</a>
+                <video data-vid="t3" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_en_poster.jpg" aria-label="本の登録 · 編集 — 33秒のチュートリアル動画">
+                  <source src="assets/videos/t3_add_edit_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t3_ja.vtt" srclang="ja" label="日本語" default>
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t3_add_edit_en.mp4">動画ファイルをダウンロード</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
                 <h3>本の登録 · 編集</h3>
-                <p>＋ ボタンから新刊『달빛 산책』をタイトル · 著者 · 評価つきで登録し、詳細画面で評価を5に直して保存する <b>33秒</b>。</p>
+                <p>＋ ボタンから新刊『Moonlit Walk』をタイトル · 著者 · 評価つきで登録し、詳細画面で評価を5に直して保存する <b>33秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="シリーズ · セット — 26秒のチュートリアル動画">
-                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
-                  このブラウザでは動画を再生できません。<a href="assets/videos/t4_series.mp4">動画ファイルをダウンロード</a>
+                <video data-vid="t4" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_en_poster.jpg" aria-label="シリーズ · セット — 26秒のチュートリアル動画">
+                  <source src="assets/videos/t4_series_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t4_ja.vtt" srclang="ja" label="日本語" default>
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t4_series_en.mp4">動画ファイルをダウンロード</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
                 <h3>シリーズ · セット</h3>
-                <p>3巻セット『별빛 서고 연대기』の巻ごとの一覧を眺め、2巻を開いたあと、セットごと移動する画面までを見せる <b>26秒</b>。</p>
+                <p>3巻セット『The Starlit Archive』の巻ごとの一覧を眺め、2巻を開いたあと、セットごと移動する画面までを見せる <b>26秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="4言語 · 5つの表示 — 34秒のチュートリアル動画">
-                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
-                  このブラウザでは動画を再生できません。<a href="assets/videos/t5_lang_views.mp4">動画ファイルをダウンロード</a>
+                <video data-vid="t5" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_en_poster.jpg" aria-label="4言語 · 5つの表示 — 34秒のチュートリアル動画">
+                  <source src="assets/videos/t5_lang_views_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t5_ja.vtt" srclang="ja" label="日本語" default>
+                  このブラウザでは動画を再生できません。<a href="assets/videos/t5_lang_views_en.mp4">動画ファイルをダウンロード</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
                 <h3>4言語 · 5つの表示</h3>
-                <p>本棚 · ハードカバー 1 · ハードカバー 2 · リストと表示を切り替え、上の国旗で 한국어 → English → 日本語 → 中文 を行き来する <b>34秒</b>。</p>
+                <p>Shelf · ハードカバー 1 · ハードカバー 2 · List と表示を切り替え、上の国旗で English → 日本語 → 中文 → 한국어 → English を行き来する <b>34秒</b>。</p>
               </div>
             </article>
           </div>
-          <p class="video-foot">すべて実際のアプリ画面をそのまま収め、音声なしの画面キャプションで案内しています。 · アプリの表示言語は韓国語です。</p>
+          <p class="video-foot">すべて実際のアプリ画面をそのまま収め、音声なしの字幕（CC）で案内しています。字幕はプレーヤーの CC ボタンでオン・オフできます。 · アプリの表示言語は英語です。</p>
         </section>
 
         <div class="tut-cta">
@@ -652,9 +657,10 @@ manual: `
 
           <figure class="manual-video">
             <div class="video-frame">
-              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
-                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore.mp4">動画ファイルをダウンロード</a>
+              <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="バックアップ · 復元 — 35秒のチュートリアル動画">
+                <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_ja.vtt" srclang="ja" label="日本語" default>
+                このブラウザでは動画を再生できません。<a href="assets/videos/t1_backup_restore_en.mp4">動画ファイルをダウンロード</a>
               </video>
             </div>
             <figcaption><b>🎬 動画で見る — バックアップ · 復元（0:35）</b>設定からバックアップ ZIP を書き出し、新しい端末で再び読み込む流れをそのまま収めました。</figcaption>

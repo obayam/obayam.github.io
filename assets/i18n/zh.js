@@ -239,9 +239,10 @@ tutorial: `
           <div class="video-grid">
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
-                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                  此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore.mp4">下载视频文件</a>
+                <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
+                  <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_zh.vtt" srclang="zh" label="中文" default>
+                  此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore_en.mp4">下载视频文件</a>
                 </video>
               </div>
               <div class="video-meta">
@@ -252,58 +253,62 @@ tutorial: `
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="搜索 · 筛选 — 31 秒教程视频">
-                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
-                  此浏览器无法播放视频。<a href="assets/videos/t2_search_filter.mp4">下载视频文件</a>
+                <video data-vid="t2" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_en_poster.jpg" aria-label="搜索 · 筛选 — 32 秒教程视频">
+                  <source src="assets/videos/t2_search_filter_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t2_zh.vtt" srclang="zh" label="中文" default>
+                  此浏览器无法播放视频。<a href="assets/videos/t2_search_filter_en.mp4">下载视频文件</a>
                 </video>
               </div>
               <div class="video-meta">
-                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:32</span></div>
                 <h3>搜索 · 筛选</h3>
-                <p>展开筛选面板，按类型「소설」和状态「미완독」筛选，再在搜索框输入「모비」找到《모비 딕》的 <b>31 秒</b>。</p>
+                <p>展开筛选面板，按类型「Novel」和状态「Unread」筛选，再在搜索框输入「Moby」找到《Moby-Dick》的 <b>32 秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="添加 · 编辑书籍 — 33 秒教程视频">
-                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
-                  此浏览器无法播放视频。<a href="assets/videos/t3_add_edit.mp4">下载视频文件</a>
+                <video data-vid="t3" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_en_poster.jpg" aria-label="添加 · 编辑书籍 — 33 秒教程视频">
+                  <source src="assets/videos/t3_add_edit_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t3_zh.vtt" srclang="zh" label="中文" default>
+                  此浏览器无法播放视频。<a href="assets/videos/t3_add_edit_en.mp4">下载视频文件</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
                 <h3>添加 · 编辑书籍</h3>
-                <p>用 ＋ 按钮把新书《달빛 산책》连同书名 · 作者 · 评分一起登记，再在详情窗口把评分改为 5 分并保存的 <b>33 秒</b>。</p>
+                <p>用 ＋ 按钮把新书《Moonlit Walk》连同书名 · 作者 · 评分一起登记，再在详情窗口把评分改为 5 分并保存的 <b>33 秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="系列 · 套装 — 26 秒教程视频">
-                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
-                  此浏览器无法播放视频。<a href="assets/videos/t4_series.mp4">下载视频文件</a>
+                <video data-vid="t4" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_en_poster.jpg" aria-label="系列 · 套装 — 26 秒教程视频">
+                  <source src="assets/videos/t4_series_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t4_zh.vtt" srclang="zh" label="中文" default>
+                  此浏览器无法播放视频。<a href="assets/videos/t4_series_en.mp4">下载视频文件</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
                 <h3>系列 · 套装</h3>
-                <p>浏览三卷套装《별빛 서고 연대기》的分卷列表，打开第 2 卷，再演示整套移动窗口的 <b>26 秒</b>。</p>
+                <p>浏览三卷套装《The Starlit Archive》的分卷列表，打开第 2 卷，再演示整套移动窗口的 <b>26 秒</b>。</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="四种语言 · 五种视图 — 34 秒教程视频">
-                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
-                  此浏览器无法播放视频。<a href="assets/videos/t5_lang_views.mp4">下载视频文件</a>
+                <video data-vid="t5" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_en_poster.jpg" aria-label="四种语言 · 五种视图 — 34 秒教程视频">
+                  <source src="assets/videos/t5_lang_views_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t5_zh.vtt" srclang="zh" label="中文" default>
+                  此浏览器无法播放视频。<a href="assets/videos/t5_lang_views_en.mp4">下载视频文件</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
                 <h3>四种语言 · 五种视图</h3>
-                <p>在书架 · 精装本 1 · 精装本 2 · 列表之间切换视图，再用顶部国旗在 한국어 → English → 日本語 → 中文 之间切换的 <b>34 秒</b>。</p>
+                <p>在 Shelf · 精装本 1 · 精装本 2 · List 之间切换视图，再用顶部国旗在 English → 日本語 → 中文 → 한국어 → English 之间切换的 <b>34 秒</b>。</p>
               </div>
             </article>
           </div>
-          <p class="video-foot">全部取自真实应用画面，无声音，用画面字幕说明。 · 应用界面语言为韩语。</p>
+          <p class="video-foot">全部取自真实应用画面，无声音，以字幕（CC）说明，字幕可用播放器的 CC 按钮开关。 · 应用界面语言为英语。</p>
         </section>
 
         <div class="tut-cta">
@@ -652,9 +657,10 @@ manual: `
 
           <figure class="manual-video">
             <div class="video-frame">
-              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
-                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore.mp4">下载视频文件</a>
+              <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="备份 · 恢复 — 35 秒教程视频">
+                <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_zh.vtt" srclang="zh" label="中文" default>
+                此浏览器无法播放视频。<a href="assets/videos/t1_backup_restore_en.mp4">下载视频文件</a>
               </video>
             </div>
             <figcaption><b>🎬 看视频 — 备份 · 恢复（0:35）</b>在设置里导出备份 ZIP，再到新设备重新载入的整个过程都录了下来。</figcaption>

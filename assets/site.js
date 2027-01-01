@@ -588,3 +588,118 @@
     document.body.classList.add('locked');
   }
 })();
+
+/* ==========================================================================
+   v1.0.10 (2027-01-02) — 튜토리얼·매뉴얼 영상의 언어별 소스·자막 자동 전환
+   - KO: 기존 한국어 영상(t*.mp4, 화면 자막 포함) — 자막 트랙 없음
+   - EN / JA / ZH: 영어 UI 클린 영상(t*_en.mp4) + 해당 언어 .vtt 트랙을
+     default · showing 으로 자동 활성화한다.
+   - i18n.js 가 페이지 .wrap 의 innerHTML 을 갈아 끼운 뒤(obaya:langchange)와
+     첫 로드 · 해시 라우팅(튜토리얼/매뉴얼) 때마다 새 <video> 에 다시 적용한다.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var SLUG = {
+    t1: 't1_backup_restore',
+    t2: 't2_search_filter',
+    t3: 't3_add_edit',
+    t4: 't4_series',
+    t5: 't5_lang_views'
+  };
+  var SUB_LABEL = { en: 'English', ja: '日本語', zh: '中文' };
+  var SUB_SRCLANG = { en: 'en', ja: 'ja', zh: 'zh' };
+
+  function siteLang() {
+    var raw = String(document.documentElement.getAttribute('lang') || 'ko').toLowerCase();
+    if (raw.indexOf('zh') === 0) return 'zh';
+    if (raw === 'jp' || raw.indexOf('ja') === 0) return 'ja';
+    if (raw.indexOf('en') === 0) return 'en';
+    return 'ko';
+  }
+
+  function setShowing(video) {
+    var tracks = video.textTracks;
+    for (var i = 0; i < tracks.length; i++) {
+      tracks[i].mode = (i === tracks.length - 1) ? 'showing' : 'disabled';
+    }
+  }
+
+  function ensureTrack(video, lang) {
+    var vid = video.getAttribute('data-vid');
+    var wantSrc = 'assets/videos/subtitles/' + vid + '_' + lang + '.vtt';
+    var tracks = video.querySelectorAll('track');
+    var keep = null;
+    for (var i = 0; i < tracks.length; i++) {
+      var t = tracks[i];
+      if (!keep && (t.getAttribute('src') === wantSrc || (t.getAttribute('srclang') === SUB_SRCLANG[lang]))) keep = t;
+      else if (t.parentNode) t.parentNode.removeChild(t);
+    }
+    if (!keep) {
+      keep = document.createElement('track');
+      keep.setAttribute('kind', 'subtitles');
+      keep.setAttribute('src', wantSrc);
+      keep.setAttribute('srclang', SUB_SRCLANG[lang]);
+      keep.setAttribute('label', SUB_LABEL[lang]);
+      video.appendChild(keep);
+    }
+    keep.setAttribute('kind', 'subtitles');
+    keep.setAttribute('src', wantSrc);
+    keep.setAttribute('srclang', SUB_SRCLANG[lang]);
+    keep.setAttribute('label', SUB_LABEL[lang]);
+    keep.default = true;
+  }
+
+  function applyVideoLang() {
+    var lang = siteLang();
+    var vids = document.querySelectorAll('#page-tutorial .video-card video, #page-manual .manual-video video');
+    for (var i = 0; i < vids.length; i++) {
+      var video = vids[i];
+      var vid = video.getAttribute('data-vid');
+      if (!vid || !SLUG[vid]) continue;
+      var slug = SLUG[vid];
+      var tracks = video.querySelectorAll('track');
+      if (lang === 'ko') {
+        /* 한국어 영상은 화면 자막이 박혀 있고 CC 트랙이 없다 — 남아 있으면 정리 */
+        for (var k = tracks.length - 1; k >= 0; k--) {
+          if (tracks[k].parentNode) tracks[k].parentNode.removeChild(tracks[k]);
+        }
+        var src = video.querySelector('source');
+        if (src && src.getAttribute('src') !== 'assets/videos/' + slug + '.mp4') {
+          src.setAttribute('src', 'assets/videos/' + slug + '.mp4');
+          video.setAttribute('poster', 'assets/videos/' + slug + '_poster.jpg');
+          video.load();
+        }
+        continue;
+      }
+      /* EN / JA / ZH — 영어 UI 클린 영상 + 해당 언어 자막 */
+      var srcEl = video.querySelector('source');
+      var wantMp4 = 'assets/videos/' + slug + '_en.mp4';
+      if (!srcEl) {
+        srcEl = document.createElement('source');
+        srcEl.setAttribute('type', 'video/mp4');
+        video.insertBefore(srcEl, video.firstChild);
+      }
+      if (srcEl.getAttribute('src') !== wantMp4) srcEl.setAttribute('src', wantMp4);
+      video.setAttribute('poster', 'assets/videos/' + slug + '_en_poster.jpg');
+      ensureTrack(video, lang);
+      video.load();
+      setShowing(video);
+      if (!video.__obayaSubs) {
+        video.__obayaSubs = true;
+        video.addEventListener('loadedmetadata', function () { if (siteLang() !== 'ko') setShowing(this); });
+        video.addEventListener('canplay', function () { if (siteLang() !== 'ko') setShowing(this); });
+      }
+    }
+  }
+
+  window.__obayaApplyVideoLang = applyVideoLang;
+  window.addEventListener('obaya:langchange', function () {
+    applyVideoLang();
+    window.setTimeout(applyVideoLang, 60);
+  });
+  window.addEventListener('hashchange', function () { window.setTimeout(applyVideoLang, 30); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyVideoLang);
+  else applyVideoLang();
+  applyVideoLang();
+})();

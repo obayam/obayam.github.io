@@ -239,9 +239,10 @@ tutorial: `
           <div class="video-grid">
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
-                  <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                  Your browser can’t play this video. <a href="assets/videos/t1_backup_restore.mp4">Download the video file</a>
+                <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
+                  <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_en.vtt" srclang="en" label="English" default>
+                  Your browser can’t play this video. <a href="assets/videos/t1_backup_restore_en.mp4">Download the video file</a>
                 </video>
               </div>
               <div class="video-meta">
@@ -252,58 +253,62 @@ tutorial: `
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_poster.jpg" aria-label="Search &amp; Filter — 31-second tutorial video">
-                  <source src="assets/videos/t2_search_filter.mp4" type="video/mp4">
-                  Your browser can’t play this video. <a href="assets/videos/t2_search_filter.mp4">Download the video file</a>
+                <video data-vid="t2" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t2_search_filter_en_poster.jpg" aria-label="Search &amp; Filter — 32-second tutorial video">
+                  <source src="assets/videos/t2_search_filter_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t2_en.vtt" srclang="en" label="English" default>
+                  Your browser can’t play this video. <a href="assets/videos/t2_search_filter_en.mp4">Download the video file</a>
                 </video>
               </div>
               <div class="video-meta">
-                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:31</span></div>
+                <div class="video-top"><span class="pill cyan">#2</span><span class="video-len">⏱ 0:32</span></div>
                 <h3>Search &amp; Filter</h3>
-                <p>Open the filter panel to narrow the shelf by genre and reading status, then type “모비” in the search bar to find Moby Dick — <b>31 seconds</b>.</p>
+                <p>Open the filter panel to narrow the shelf by genre and reading status, then type “Moby” in the search bar to find Moby-Dick — <b>32 seconds</b>.</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_poster.jpg" aria-label="Add &amp; Edit Books — 33-second tutorial video">
-                  <source src="assets/videos/t3_add_edit.mp4" type="video/mp4">
-                  Your browser can’t play this video. <a href="assets/videos/t3_add_edit.mp4">Download the video file</a>
+                <video data-vid="t3" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t3_add_edit_en_poster.jpg" aria-label="Add &amp; Edit Books — 33-second tutorial video">
+                  <source src="assets/videos/t3_add_edit_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t3_en.vtt" srclang="en" label="English" default>
+                  Your browser can’t play this video. <a href="assets/videos/t3_add_edit_en.mp4">Download the video file</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#3</span><span class="video-len">⏱ 0:33</span></div>
                 <h3>Add &amp; Edit Books</h3>
-                <p>Use the + button to add a new book, “달빛 산책” (Moonlit Walk), with its author and rating — then open its details, change the rating to 5, and save, in <b>33 seconds</b>.</p>
+                <p>Use the + button to add “Moonlit Walk” with its author and rating — then open its details, change the rating to 5, and save, in <b>33 seconds</b>.</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_poster.jpg" aria-label="Series &amp; Sets — 26-second tutorial video">
-                  <source src="assets/videos/t4_series.mp4" type="video/mp4">
-                  Your browser can’t play this video. <a href="assets/videos/t4_series.mp4">Download the video file</a>
+                <video data-vid="t4" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t4_series_en_poster.jpg" aria-label="Series &amp; Sets — 26-second tutorial video">
+                  <source src="assets/videos/t4_series_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t4_en.vtt" srclang="en" label="English" default>
+                  Your browser can’t play this video. <a href="assets/videos/t4_series_en.mp4">Download the video file</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#4</span><span class="video-len">⏱ 0:26</span></div>
                 <h3>Series &amp; Sets</h3>
-                <p>Look through the volume list of the three-book set “별빛 서고 연대기”, open volume 2, and see how to move a whole set — <b>26 seconds</b>.</p>
+                <p>Look through the volume list of the three-book set “The Starlit Archive”, open volume 2, and see how to move a whole set — <b>26 seconds</b>.</p>
               </div>
             </article>
             <article class="video-card">
               <div class="video-frame">
-                <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_poster.jpg" aria-label="Four Languages &amp; Five Views — 34-second tutorial video">
-                  <source src="assets/videos/t5_lang_views.mp4" type="video/mp4">
-                  Your browser can’t play this video. <a href="assets/videos/t5_lang_views.mp4">Download the video file</a>
+                <video data-vid="t5" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t5_lang_views_en_poster.jpg" aria-label="Four Languages &amp; Five Views — 34-second tutorial video">
+                  <source src="assets/videos/t5_lang_views_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t5_en.vtt" srclang="en" label="English" default>
+                  Your browser can’t play this video. <a href="assets/videos/t5_lang_views_en.mp4">Download the video file</a>
                 </video>
               </div>
               <div class="video-meta">
                 <div class="video-top"><span class="pill cyan">#5</span><span class="video-len">⏱ 0:34</span></div>
                 <h3>Four Languages &amp; Five Views</h3>
-                <p>Switch through Bookshelf · Hardcover 1 · Hardcover 2 · List views, then hop from 한국어 → English → 日本語 → 中文 with the flags at the top — <b>34 seconds</b>.</p>
+                <p>Switch through Shelf · Hardcover 1 · Hardcover 2 · List views, then hop from English → 日本語 → 中文 → 한국어 → English with the flags at the top — <b>34 seconds</b>.</p>
               </div>
             </article>
           </div>
-          <p class="video-foot">Every clip is recorded from the real app and explained with on-screen captions, no sound. · The app UI shown is in Korean.</p>
+          <p class="video-foot">Every clip is recorded from the real app with no sound and explained with subtitles (CC) — you can switch them on or off with the CC button in the player. · The app screen is shown in English.</p>
         </section>
 
         <div class="tut-cta">
@@ -652,9 +657,10 @@ manual: `
 
           <figure class="manual-video">
             <div class="video-frame">
-              <video controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
-                <source src="assets/videos/t1_backup_restore.mp4" type="video/mp4">
-                Your browser can’t play this video. <a href="assets/videos/t1_backup_restore.mp4">Download the video file</a>
+              <video data-vid="t1" controls playsinline preload="none" muted width="780" height="1688" poster="assets/videos/t1_backup_restore_en_poster.jpg" aria-label="Backup &amp; Restore — 35-second tutorial video">
+                <source src="assets/videos/t1_backup_restore_en.mp4" type="video/mp4">
+                  <track kind="subtitles" src="assets/videos/subtitles/t1_en.vtt" srclang="en" label="English" default>
+                Your browser can’t play this video. <a href="assets/videos/t1_backup_restore_en.mp4">Download the video file</a>
               </video>
             </div>
             <figcaption><b>🎬 Watch it on video — Backup &amp; Restore (0:35)</b>Export a backup ZIP in Settings and load it back on a new device, start to finish.</figcaption>
