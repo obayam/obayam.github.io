@@ -625,29 +625,29 @@
     }
   }
 
+  /* 해당 언어 트랙 하나만 남기고 정리 — 새로 만들었거나 값을 바꿨으면 true */
   function ensureTrack(video, lang) {
     var vid = video.getAttribute('data-vid');
     var wantSrc = 'assets/videos/subtitles/' + vid + '_' + lang + '.vtt';
     var tracks = video.querySelectorAll('track');
-    var keep = null;
+    var keep = null, changed = false;
     for (var i = 0; i < tracks.length; i++) {
       var t = tracks[i];
-      if (!keep && (t.getAttribute('src') === wantSrc || (t.getAttribute('srclang') === SUB_SRCLANG[lang]))) keep = t;
-      else if (t.parentNode) t.parentNode.removeChild(t);
+      if (!keep && (t.getAttribute('src') === wantSrc || t.getAttribute('srclang') === SUB_SRCLANG[lang])) keep = t;
+      else if (t.parentNode) { t.parentNode.removeChild(t); changed = true; }
     }
     if (!keep) {
       keep = document.createElement('track');
       keep.setAttribute('kind', 'subtitles');
-      keep.setAttribute('src', wantSrc);
-      keep.setAttribute('srclang', SUB_SRCLANG[lang]);
-      keep.setAttribute('label', SUB_LABEL[lang]);
       video.appendChild(keep);
+      changed = true;
     }
-    keep.setAttribute('kind', 'subtitles');
-    keep.setAttribute('src', wantSrc);
-    keep.setAttribute('srclang', SUB_SRCLANG[lang]);
-    keep.setAttribute('label', SUB_LABEL[lang]);
+    if (keep.getAttribute('src') !== wantSrc) { keep.setAttribute('src', wantSrc); changed = true; }
+    if (keep.getAttribute('srclang') !== SUB_SRCLANG[lang]) { keep.setAttribute('srclang', SUB_SRCLANG[lang]); changed = true; }
+    if (keep.getAttribute('label') !== SUB_LABEL[lang]) { keep.setAttribute('label', SUB_LABEL[lang]); changed = true; }
+    if (keep.getAttribute('kind') !== 'subtitles') { keep.setAttribute('kind', 'subtitles'); changed = true; }
     keep.default = true;
+    return changed;
   }
 
   function applyVideoLang() {
@@ -658,32 +658,36 @@
       var vid = video.getAttribute('data-vid');
       if (!vid || !SLUG[vid]) continue;
       var slug = SLUG[vid];
+      var srcEl = video.querySelector('source');
       var tracks = video.querySelectorAll('track');
       if (lang === 'ko') {
         /* 한국어 영상은 화면 자막이 박혀 있고 CC 트랙이 없다 — 남아 있으면 정리 */
+        var removed = false;
         for (var k = tracks.length - 1; k >= 0; k--) {
-          if (tracks[k].parentNode) tracks[k].parentNode.removeChild(tracks[k]);
+          if (tracks[k].parentNode) { tracks[k].parentNode.removeChild(tracks[k]); removed = true; }
         }
-        var src = video.querySelector('source');
-        if (src && src.getAttribute('src') !== 'assets/videos/' + slug + '.mp4') {
-          src.setAttribute('src', 'assets/videos/' + slug + '.mp4');
+        if (srcEl && srcEl.getAttribute('src') !== 'assets/videos/' + slug + '.mp4') {
+          srcEl.setAttribute('src', 'assets/videos/' + slug + '.mp4');
           video.setAttribute('poster', 'assets/videos/' + slug + '_poster.jpg');
-          video.load();
+          removed = true;
         }
+        if (removed) video.load();
         continue;
       }
       /* EN / JA / ZH — 영어 UI 클린 영상 + 해당 언어 자막 */
-      var srcEl = video.querySelector('source');
+      var changed = false;
       var wantMp4 = 'assets/videos/' + slug + '_en.mp4';
       if (!srcEl) {
         srcEl = document.createElement('source');
         srcEl.setAttribute('type', 'video/mp4');
         video.insertBefore(srcEl, video.firstChild);
+        changed = true;
       }
-      if (srcEl.getAttribute('src') !== wantMp4) srcEl.setAttribute('src', wantMp4);
-      video.setAttribute('poster', 'assets/videos/' + slug + '_en_poster.jpg');
-      ensureTrack(video, lang);
-      video.load();
+      if (srcEl.getAttribute('src') !== wantMp4) { srcEl.setAttribute('src', wantMp4); changed = true; }
+      var wantPoster = 'assets/videos/' + slug + '_en_poster.jpg';
+      if (video.getAttribute('poster') !== wantPoster) { video.setAttribute('poster', wantPoster); changed = true; }
+      if (ensureTrack(video, lang)) changed = true;
+      if (changed) video.load();
       setShowing(video);
       if (!video.__obayaSubs) {
         video.__obayaSubs = true;
@@ -694,12 +698,8 @@
   }
 
   window.__obayaApplyVideoLang = applyVideoLang;
-  window.addEventListener('obaya:langchange', function () {
-    applyVideoLang();
-    window.setTimeout(applyVideoLang, 60);
-  });
+  window.addEventListener('obaya:langchange', applyVideoLang);
   window.addEventListener('hashchange', function () { window.setTimeout(applyVideoLang, 30); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyVideoLang);
   else applyVideoLang();
-  applyVideoLang();
 })();
